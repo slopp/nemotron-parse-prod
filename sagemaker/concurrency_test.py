@@ -6,12 +6,21 @@ import base64
 import mimetypes
 import os
 from pathlib import Path
+from loguru import logger
 
 # Configuration
 ENDPOINT_NAME = "nemotron-parse" # Defaults to the name used in the notebook
 REGION_NAME = boto3.Session().region_name or "us-east-1"
-CONCURRENT_REQUESTS = 100
-IMAGE_FILENAME = 'data/images/test.png'
+CONCURRENT_REQUESTS = 40
+IMAGE_FILENAME = 'data/test.png'
+LOG_FILENAME = f'logs/concurrency_test_{CONCURRENT_REQUESTS}.log'
+
+# create the log directory if it doesn't exist
+if not os.path.exists('logs'):
+    os.makedirs('logs')
+
+# add the log file to the logger
+logger.add(LOG_FILENAME)
 
 # Initialize Boto3 Client
 session = boto3.Session(region_name=REGION_NAME)
@@ -52,8 +61,10 @@ def send_inference_request(request_id, payload_json):
         return {"id": request_id, "status": "FAILED", "error": str(e), "duration": duration}
 
 def run_stress_test():
-    print(f"🚀 Preparing stress test for endpoint: {ENDPOINT_NAME}")
-    print(f"📍 Region: {REGION_NAME}")
+    logger.info(f"🚀 Preparing stress test for endpoint: {ENDPOINT_NAME}")
+    logger.info(f"📍 Region: {REGION_NAME}")
+    logger.info(f"📍 Image: {IMAGE_FILENAME}")
+    logger.info(f"📏 Concurrent Requests: {CONCURRENT_REQUESTS}")
     
     # Determine script directory to find the image
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -61,15 +72,15 @@ def run_stress_test():
     
     # Check if image exists
     if not os.path.exists(image_path):
-        print(f"❌ Error: {IMAGE_FILENAME} not found at {image_path}.")
-        print("Please upload the test image or ensure it is in the same folder as this script.")
+        logger.error(f"❌ Error: {IMAGE_FILENAME} not found at {image_path}.")
+        logger.error("Please upload the test image or ensure it is in the same folder as this script.")
         return
 
     # 1. Prepare the payload
     try:
         image_data_url = encode_file_to_base64(image_path)
     except Exception as e:
-        print(f"Error preparing image: {e}")
+        logger.error(f"Error preparing image: {e}")
         return
 
     payload_model = "nvidia/nemotron-parse"
@@ -90,7 +101,7 @@ def run_stress_test():
     
     payload_json = json.dumps(payload)
     
-    print(f"🚀 Starting stress test with {CONCURRENT_REQUESTS} concurrent requests...")
+    logger.info(f"🚀 Starting stress test with {CONCURRENT_REQUESTS} concurrent requests...")
     start_test = time.time()
 
     # 2. Launch requests in parallel
@@ -108,15 +119,17 @@ def run_stress_test():
     success_count = sum(1 for r in results if r["status"] == "SUCCESS")
     fail_count = sum(1 for r in results if r["status"] == "FAILED")
 
-    print(f"\n📊 Test Complete in {total_time:.2f}s")
-    print(f"✅ Successful: {success_count}")
-    print(f"❌ Failed:     {fail_count}")
+    logger.success(f"🎉 Test Complete in {total_time:.2f}s")
+    logger.debug(f"✅ Successful: {success_count}/{CONCURRENT_REQUESTS}")
+    logger.debug(f"❌ Failed:     {fail_count}/{CONCURRENT_REQUESTS}")
+    if success_count == CONCURRENT_REQUESTS:
+        logger.debug(f"📊 Average request time (calculated only if 100% success): {total_time/CONCURRENT_REQUESTS:.2f}s")
 
     if fail_count > 0:
-        print("\nSample Errors:")
+        logger.error("\nSample Errors:")
         for r in results:
             if r["status"] == "FAILED":
-                print(f" - Request {r['id']}: {r['error']}")
+                logger.error(f" - Request {r['id']}: {r['error']}")
 
 if __name__ == "__main__":
     run_stress_test()
