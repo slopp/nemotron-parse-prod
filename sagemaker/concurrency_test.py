@@ -11,7 +11,7 @@ from pathlib import Path
 ENDPOINT_NAME = "nemotron-parse" # Defaults to the name used in the notebook
 REGION_NAME = boto3.Session().region_name or "us-east-1"
 CONCURRENT_REQUESTS = 100
-IMAGE_FILENAME = 'test.png'
+IMAGE_FILENAME = 'data/images/test.png'
 
 # Initialize Boto3 Client
 session = boto3.Session(region_name=REGION_NAME)
