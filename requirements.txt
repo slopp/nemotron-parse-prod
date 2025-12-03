@@ -1,0 +1,26 @@
+# Requirements for Step 1: PDF to Images Conversion Pipeline
+# Generated for 1.Step_1_PDF_to_Images.ipynb
+
+# PDF Processing
+pymupdf>=1.23.0
+pdf2image>=1.16.3
+
+# Image Processing
+pillow>=10.0.0
+
+# Data Processing and Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Progress Bars and Interactive Widgets
+tqdm>=4.65.0
+ipywidgets>=8.0.0
+
+# Jupyter Notebook Support
+ipython>=8.12.0
+jupyter>=1.0.0
+

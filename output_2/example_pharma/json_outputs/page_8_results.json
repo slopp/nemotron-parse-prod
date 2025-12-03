@@ -1,0 +1,157 @@
+{
+  "page": 8,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_8.png",
+  "status": "success",
+  "element_count": 8,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 4,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.05942219403931515,
+          "ymin": 0.0836,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.2281
+        },
+        "text": "(41) might be related to the fact that activation of BK is supposed to last for only few tens of milliseconds, but not for the long periods of local acidification used in this work, apart from the absence of a direct link between what was studied in HEK cells and synaptic transmission models like mouse MNTs. Other mechanisms such as the activation of intracellular pathways like Ca<sup>2+</sup>-dependent calmodulin kinase II (CaMKII) and others, or the activation of other subtypes of K<sup>+</sup>- channels may also take place. Those studies using MNTs still need to be done."
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.0615122384273938,
+          "ymin": 0.2219,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.5836
+        },
+        "text": "Sex differences in skeletal muscle fatigue (classically defined as a decrease in the maximum force that a muscle can generate after repetitive stimulations) have been previously reported in humans (24, 30). It is generally accepted that women are more resistant to skeletal muscle fatigue than males during sustained contractions of the elbow flexors (40), the hand-grip muscles (48), among others (25). However, other authors have described that female resistance to fatigue declines as skeletal muscle contractions increase (25). Such relationship between fatigue and muscle contraction intensity is particularly important because the existence of a presynaptic neuromuscular impairment during repetitive stimulations has been suggested to underlie fatigue-resistance differences between males and females (25). However, detailed studies about this possibility still need to be done. In this work, we took advantage of wire hanging tests, previously used to evaluate neuromuscular grip strength and motor function in mice (14, 54) to describe that female wild-type mice were also more resistant to fatigue than males. The fact that ASIC1a <sup>+-</sup> female mice showed shorter times from T1 through T5 suggested long- lasting neuromuscular-dependent impairment rather than learning-related processes. Mechanisms underlying sex differences might vary with age (30). The impairment of neuromuscular activation after heavy resistance exercise has been mainly described in skeletal muscles from males (24). In this study, a"
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.0844,
+          "xmax": 0.9340012682308181,
+          "ymax": 0.4586
+        },
+        "text": "wire hanging test showed that ASIC1a <sup>-/-</sup> female mice are less resistant to fall than males, and we also described that different ASIC1a-mediated spontaneous activity was present when male and female MNTs were used. Therefore, ASIC1a- mediated modulation of transmitter release might be one of the possible links behind sex differences in skeletal muscle performance during repetitive, high-intensity contractions. It is important to mention that the opposite differences have been described for muscle fatigue in ASIC3 <sup>-/-</sup> mice. Indeed, muscle fatigue increased in male but not female ASIC3 <sup>-/-</sup>. Thus it can be hypothesized that both ASIC3 channels and testosterone are necessary to protect against muscle fatigue in males (10), although in this case ASIC3 channels might be acting through postsynaptic mechanisms in skeletal muscle tissue (23). Finally, less fatigue during incremental isometric exercise has been described in elder humans compared with young people (30). Further experiments are needed to characterize how the ASIC1a role in MNTs might change with age. In addition, ASIC3 receptors act in conjunction with transient receptor potential vanilloid type 1 (TRPV1) receptors activated by heat, acid, or endocannabinoids to detect metabolites that cause muscle pain and fatigue (33). However, in this study we provide a series of results that strongly suggest the presence of homomeric (i.e., 10 nM psalmotoxin-1-sensitive) presynaptic ASIC1a channels that would act as a \"synaptic activity break\" in females, inhibiting neurotransmitter release in mice MNTs from levator auris longus muscles."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.4594,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.5828
+        },
+        "text": "At the synaptic level, previous studies have shown ASIC1 <sup>-/-</sup>, but not ASIC2 <sup>-/-</sup>, to have facilitatory effects on repetitive synaptic transmission (12). ASIC1a channels can associate with clathrin at presynaptic terminals while ASIC2a is associated with dendritic, postsynaptic MAP-1A (16) and PSD-95 (53). In agreement with these reports, here we showed that ASIC1a channels can control neuromuscular transmission in mice. In the present study, ASIC1a channels presented an inhibitory"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.05942219403931515,
+          "ymin": 0.5969,
+          "xmax": 0.595205072923272,
+          "ymax": 0.9539
+        },
+        "ocr_text": "A 120 WT Hepes 0.8 mM (n=8) WT Hepes 10 mM (n=6) EPP amplitude ratio [mapsto stimuli/St stimulus/x100] 100 80 0\n50 100 150 200 75 Hz train, # stimuli B\n120 WT Hepes 0.8 mM (n=8) -Stitt stimulus/x 15' ST titllllllclddPPp amplitude ratio 110 WT Hepes 10 mM (n=6) 69163\n100 90 80 0\n10 20 30 75 Hz train, # stimuli",
+        "vlm_description": "The image displays two scientific graphs (A and B) illustrating experimental data related to **EPP (excitatory postsynaptic potential) amplitude ratio** under specific experimental conditions. Here's a detailed breakdown:\n\n---\n\n### **Graph A**  \n- **Y-axis**: Represents the EPP amplitude ratio (n\u1d57\u02b0 stimulus / 1\u02e2\u1d57 stimulus \u00d7 100), normalized to the amplitude of the first stimulus. Results are plotted in arbitrary units (x100).  \n- **X-axis**: Number of stimuli delivered at **75 Hz** (75 times per second), ranging from 0 to 200.  \n- **Data Representation**: Two lines of black data points with error bars (likely indicating variability or confidence intervals).  \n  - **Circles (\u25cf)**: \"WT Hepes 0.8 mM\" (n = 8 samples).  \n  - **Triangles (\u25b2)**: \"WT Hepes 10 mM\" (n = 6 samples).  \n- **Key Observations**:  \n  - Both treatments show a sharp **initial drop in EPP amplitude ratio** compared to the baseline (first stimulus), with values decreasing significantly as the number of stimuli increases.  \n  - At higher stimulus numbers (>50 stimuli), the amplitude ratio stabilizes or plateaus, suggesting potential adaptation or long-term potentiation (LTP)-like effects.  \n  - The **1000\u00d7 reduction** compared to control cultures (likely omitted for clarity) indicates a strong modulation of synaptic activity after multiple stimulations.  \n\n---\n\n### **Graph B**  \n- **Y-axis**: Similar to Graph A, showing EPP amplitude ratio (n\u1d57\u02b0 stimulus / 1\u02e2\u1d57 stimulus \u00d7 100).  \n- **X-axis**: Number of stimuli at **75 Hz**, but limited to 30 stimuli (0\u201330).  \n- **Data Representation**: Again, circles and triangles for the same concentrations.  \n- **Key Observations**:  \n  - A consistent **decline in amplitude ratio** across all stimuli for both concentrations, though less pronounced than in Graph A.  \n  - Smaller variability (narrower error bars) compared to Graph A, particularly at lower stimulus numbers.  \n  - The trend suggests a more rapid and sustained suppression of synaptic efficacy under these conditions.  \n\n---\n\n### **General Context**:  \n- **WT Hepes**: Likely refers to wild-type Hepler reagent (a neurotoxicity tool used in neuroscience research), applied at two concentrations (0.8 mM and 10 mM).  \n- **Experimental Design**: Repeated electrical stimulation at 75 Hz to model synaptic plasticity. The amplitude ratio reflects changes in synaptic strength (e.g., short-term depression, LTP, or long-term depression).  \n- **Variable Size Bars**: Indicate uncertainty or standard error in measurements, with larger variability observed for lower concentrations (0.8 mM) in Graph A.  \n\nThese graphs highlight how synaptic transmission dynamics (EPP amplitude) respond to repeated high-frequency stimulation under different neurotoxic conditions, providing insights into mechanisms of synaptic plasticity and toxicity.",
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_8_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.6064913126188967,
+          "ymin": 0.6914,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.8602
+        },
+        "text": "Fig. 6. ASIC1a activation could be prevented by increasing the buffering capability of the extracellular saline solution in MNTs from female mice. _A_: during nerve stimulation at 75 Hz (5-s-long train) levator auris longus neuromuscular transmission from wild type presented bigger initial facilitation when a 10 mM HEPES saline solution was used (black triangles) compared with 0.8 mM HEPES solution (black circles). Both saline solutions contained 2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] + 10 \u03bcM \\(\\unknown\\)-conotoxin GIIB. EPP amplitude ratios were calculated as [(_n_th stimuli amplitude/ 1st stimulus amplitude) \\(\\times\\) 100]. 0.8 mM HEPES solution average ratios correspond to the same experiments showed in Fig. 5. _B_: detailed plot of the same average ratios shown in _A_ corresponding to the initial 30 stimuli."
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.27887685478757135,
+          "ymin": 0.0633,
+          "xmax": 0.92794013950539,
+          "ymax": 0.0805
+        },
+        "text": "ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS C403"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.21460798985415347,
+          "ymin": 0.9555,
+          "xmax": 0.767738237159163,
+          "ymax": 0.9945
+        },
+        "text": "_AJP-Cell Physiol_ \u2022 doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025 ."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-dbc74909841b48d3b61b7ed1f9a05425",
+    "object": "chat.completion",
+    "created": 1764782763,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-e0de430e35b243f9887971e560e09673",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.27887685478757135, \"ymin\": 0.0633, \"xmax\": 0.92794013950539, \"ymax\": 0.0805}, \"text\": \"ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS C403\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.05942219403931515, \"ymin\": 0.0836, \"xmax\": 0.49321090678503493, \"ymax\": 0.2281}, \"text\": \"(41) might be related to the fact that activation of BK is supposed to last for only few tens of milliseconds, but not for the long periods of local acidification used in this work, apart from the absence of a direct link between what was studied in HEK cells and synaptic transmission models like mouse MNTs. Other mechanisms such as the activation of intracellular pathways like Ca<sup>2+</sup>-dependent calmodulin kinase II (CaMKII) and others, or the activation of other subtypes of K<sup>+</sup>- channels may also take place. Those studies using MNTs still need to be done.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.0615122384273938, \"ymin\": 0.2219, \"xmax\": 0.4941514267596702, \"ymax\": 0.5836}, \"text\": \"Sex differences in skeletal muscle fatigue (classically defined as a decrease in the maximum force that a muscle can generate after repetitive stimulations) have been previously reported in humans (24, 30). It is generally accepted that women are more resistant to skeletal muscle fatigue than males during sustained contractions of the elbow flexors (40), the hand-grip muscles (48), among others (25). However, other authors have described that female resistance to fatigue declines as skeletal muscle contractions increase (25). Such relationship between fatigue and muscle contraction intensity is particularly important because the existence of a presynaptic neuromuscular impairment during repetitive stimulations has been suggested to underlie fatigue-resistance differences between males and females (25). However, detailed studies about this possibility still need to be done. In this work, we took advantage of wire hanging tests, previously used to evaluate neuromuscular grip strength and motor function in mice (14, 54) to describe that female wild-type mice were also more resistant to fatigue than males. The fact that ASIC1a <sup>+-</sup> female mice showed shorter times from T1 through T5 suggested long- lasting neuromuscular-dependent impairment rather than learning-related processes. Mechanisms underlying sex differences might vary with age (30). The impairment of neuromuscular activation after heavy resistance exercise has been mainly described in skeletal muscles from males (24). In this study, a\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.0844, \"xmax\": 0.9340012682308181, \"ymax\": 0.4586}, \"text\": \"wire hanging test showed that ASIC1a <sup>-/-</sup> female mice are less resistant to fall than males, and we also described that different ASIC1a-mediated spontaneous activity was present when male and female MNTs were used. Therefore, ASIC1a- mediated modulation of transmitter release might be one of the possible links behind sex differences in skeletal muscle performance during repetitive, high-intensity contractions. It is important to mention that the opposite differences have been described for muscle fatigue in ASIC3 <sup>-/-</sup> mice. Indeed, muscle fatigue increased in male but not female ASIC3 <sup>-/-</sup>. Thus it can be hypothesized that both ASIC3 channels and testosterone are necessary to protect against muscle fatigue in males (10), although in this case ASIC3 channels might be acting through postsynaptic mechanisms in skeletal muscle tissue (23). Finally, less fatigue during incremental isometric exercise has been described in elder humans compared with young people (30). Further experiments are needed to characterize how the ASIC1a role in MNTs might change with age. In addition, ASIC3 receptors act in conjunction with transient receptor potential vanilloid type 1 (TRPV1) receptors activated by heat, acid, or endocannabinoids to detect metabolites that cause muscle pain and fatigue (33). However, in this study we provide a series of results that strongly suggest the presence of homomeric (i.e., 10 nM psalmotoxin-1-sensitive) presynaptic ASIC1a channels that would act as a \\\"synaptic activity break\\\" in females, inhibiting neurotransmitter release in mice MNTs from levator auris longus muscles.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.4594, \"xmax\": 0.9320157260621433, \"ymax\": 0.5828}, \"text\": \"At the synaptic level, previous studies have shown ASIC1 <sup>-/-</sup>, but not ASIC2 <sup>-/-</sup>, to have facilitatory effects on repetitive synaptic transmission (12). ASIC1a channels can associate with clathrin at presynaptic terminals while ASIC2a is associated with dendritic, postsynaptic MAP-1A (16) and PSD-95 (53). In agreement with these reports, here we showed that ASIC1a channels can control neuromuscular transmission in mice. In the present study, ASIC1a channels presented an inhibitory\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.21460798985415347, \"ymin\": 0.9555, \"xmax\": 0.767738237159163, \"ymax\": 0.9945}, \"text\": \"_AJP-Cell Physiol_ \\u2022 doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025 .\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.05942219403931515, \"ymin\": 0.5969, \"xmax\": 0.595205072923272, \"ymax\": 0.9539}, \"text\": \"A 120 WT Hepes 0.8 mM (n=8) WT Hepes 10 mM (n=6) EPP amplitude ratio [mapsto stimuli/St stimulus/x100] 100 80 0\\n50 100 150 200 75 Hz train, # stimuli B\\n120 WT Hepes 0.8 mM (n=8) -Stitt stimulus/x 15' ST titllllllclddPPp amplitude ratio 110 WT Hepes 10 mM (n=6) 69163\\n100 90 80 0\\n10 20 30 75 Hz train, # stimuli\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.6064913126188967, \"ymin\": 0.6914, \"xmax\": 0.9320157260621433, \"ymax\": 0.8602}, \"text\": \"Fig. 6. ASIC1a activation could be prevented by increasing the buffering capability of the extracellular saline solution in MNTs from female mice. _A_: during nerve stimulation at 75 Hz (5-s-long train) levator auris longus neuromuscular transmission from wild type presented bigger initial facilitation when a 10 mM HEPES saline solution was used (black triangles) compared with 0.8 mM HEPES solution (black circles). Both saline solutions contained 2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] + 10 \\u03bcM \\\\(\\\\unknown\\\\)-conotoxin GIIB. EPP amplitude ratios were calculated as [(_n_th stimuli amplitude/ 1st stimulus amplitude) \\\\(\\\\times\\\\) 100]. 0.8 mM HEPES solution average ratios correspond to the same experiments showed in Fig. 5. _B_: detailed plot of the same average ratios shown in _A_ corresponding to the initial 30 stimuli.\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 1526,
+      "completion_tokens": 1521,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

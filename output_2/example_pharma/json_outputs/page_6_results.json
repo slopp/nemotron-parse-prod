@@ -1,0 +1,147 @@
+{
+  "page": 6,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_6.png",
+  "status": "success",
+  "element_count": 7,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 3,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.0625572606214331,
+          "ymin": 0.718,
+          "xmax": 0.49822701331642355,
+          "ymax": 0.95
+        },
+        "text": "advantage of the thin muscle levator auris longus to locally apply acid solutions at pH 6.0 onto single MNTs (17), which was able to reduce spontaneous MEPP frequency while enhancing paired-pulse facilitation values. The latter effect suggested the activation of inhibitory ASIC1a during pH 6.0 local application, which would reduce the probability of release during the first stimulus, consequently enhancing EPP amplitudes during the second stimulus (i.e., increasing paired-pulse ratio values). However, contrary to our results an increment in MEPP frequency was described in the rat diaphragm following bath acidification (26). This apparent contradiction might be related to the speed of pH change, being in our case a rapid and limited puff application vs. a slow and muscle-wide perfusion used by Hubbard et al. (26). Indeed, longer time courses of acidification have been recently demonstrated to reduce the number of ASIC1a channels available to be open"
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.7195,
+          "xmax": 0.9197889663918833,
+          "ymax": 0.9023
+        },
+        "text": "(32), which would turn an expected fast inactivation of transmitter release into facilitation when ASIC1a were rapidly passing from open to inactivated states. It is especially difficult to compare ASIC1a activation during both sets of experiments, since the duration of local acid puffs might change the recovery from inactivation of ASIC1a channels (32) while acidification of the cleft during high-frequency stimulation might be taking place in a totally different way (i.e., shorter but more robust acidification might take place; see 12, 27, 55). It could be expected that presynaptic ASIC1a during the 6-s-long local acidification used in this work might activate during a few hundreds of milliseconds to then be inactivated."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.9031,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.9492
+        },
+        "text": "Understanding how Ca<sup>2+</sup>-permeable ASIC1a (47, 52) can exert an inhibitory modulation of presynaptic transmitter release is specially challenging. Presynaptic effects of ASIC1a"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.0615122384273938,
+          "ymin": 0.0836,
+          "xmax": 0.6697151553582753,
+          "ymax": 0.6875
+        },
+        "ocr_text": "A B\nWT (before pH 6.0 puff) 1.0 + TTX (1 \u03bcM) 0.8 0.6 - -70 mV 0.4 Cumulative probability WT (during pH 6.0 puff) 0.2 WT (before puff) wt (during puff) 0.0 -70 mV 1.2 mV 0\n500 1000 1500 2000 1 s Under-event interval (ms) C\nD ASIC1a-/- (before pH 6.0 puff) 1.0 + TTX (1 \u03bcM) 0.8 -58 mV 0.6 Cumulative probability 0.4 ASIC1a-/- (during pH 6.0 puff) ASIC1a-/- (before puff) 0.2 ASIC1a-/- (during puff) 0.0 0.6 mV 0\n500 1000 1500 2000 -58 mV 1 s Upper-event interval (ms) WT F\nWT E\nNP T=7.4 ASIC1a -/J 6.0 ASIC1a- 18 mM 20 ms 6 mV Pti pH 20 ps pH < 0.01 F\n(9) G\nASIC1a (8) 1 1.1 1.1 (9) 1.0 1.0 0.9 0.9 pulse ratio 20 Hz paired 20 Hz paired pulse ratio 0.8 - TE=7.4 Control & washout & washout (puff) 0.8 pH=6.0 & washout (puff)",
+        "vlm_description": "The image presents a comprehensive study of spontaneous action potential (AP) dynamics in wild-type (WT) and ASIC1a-/- neurons under external pH manipulation and in the presence of sodium channel blockers. Below is a structured analysis:\n\n### **Panels A & C: Action Potential Recordings**\n- **Panel A** displays raw spinal cord AP recordings at **-70 mV**.  \n  - **Before pH 6.0 puff**: WT neurons exhibit regular, high-amplitude spikes (1.2 mV amplitude, spiking frequency ~4 Hz, inter-spike intervals ~250 ms).  \n  - **During pH puff**: Spikes are depressed (lower amplitude, reduced firing rate). ASIC1a-/- neurons show fewer prominent spikes and increased background noise, suggesting impaired excitability.  \n- **Panel C** shows similar recordings at **-58 mV**. WT neurons have normal spiking, while ASIC1a-/- neurons exhibit depolarization and reduced spike clarity, indicating dysfunction in pH-modulation pathways.  \n- **Quality**: Both panels scored \"ARNO\" (likely a signal quality metric).\n\n### **Panels B, D, F, & G: Quantitative Analysis**\n- **Panel B** compares **paired-pulse ratios** (PPR) at **9 Hz** for WT and ASIC1a-/- neurons:  \n  - WT PPR drops from ~1.1 to 0.8 during the pH 6.0 puff, indicating impaired facilitation.  \n  - ASIC1a-/- PPR remains stable (~1.0), suggesting compensation or resilience to pH changes.  \n- **Panel D** examines **TTX (1 \u00b5M)-induced spike depression**:  \n  - WT spike probability drops sharply from ~0.8 to 0.4 in TTX, while ASIC1a-/- shows minimal change, implicating TTX-sensitive sodium channels in WT excitability.  \n- **Panels F & G** compare **20 Hz contribution ratios**:  \n  - WT (black bars) shows higher contribution under control conditions (PPR = 1.1) than ASIC1a-/- (PPR = 0.9).  \n  - During pH 6.0 puffs, WT\u2019s contribution stabilizes, while ASIC1a-/- declines slightly (from 0.8 to 0.9), highlighting divergent responses to acidosis.\n\n### **Voltage Dynamics (Panels E & Insets)**\n- **Panel E** illustrates voltage traces at **pH 6.0**:  \n  - WT neurons maintain resting membrane potential (~-60 mV) and regular spiking.  \n  - ASIC1a-/- neurons depolarize to ~-58 mV with erratic spikes, indicative of disrupted pH-responsive ion channels.  \n- **Insets** (e.g., **8 mV/20 ms** in E, **6 mV/20 ms** in G) provide time-amplitude scales for critical events.\n\n### **Key Findings**\n1. **pH Effects**:  \n   - WT neurons exhibit robust AP depression under acidosis, while ASIC1a-/- neurons show resilience, suggesting ASIC1a- is critical for pH sensing.  \n2. **TTX Sensitivity**:  \n   - TTX (blocking Na\u207a channels) exposes WT\u2019s reliance on these channels, whereas ASIC1a-/- neurons use alternative pathways.  \n3. **Ion Channel Function**:  \n   - ASIC1a-/- mice reveal mechanistic insights into compensatory mechanisms for pH-dependent excitability.\n\n### **Quality Metrics**\n- **ARNO/BUMP PORT**: Indicates adherence to signal recording standards, ensuring reliability in comparisons between genotypes and conditions.\n\n### **Overall Insight**\nThe study demonstrates that ASIC1a- plays a pivotal role in mediating pH-dependent synaptic resiliency, with distinct consequences on AP dynamics, PP timing, and TTX resistance. This suggests ASIC1a- as a key modulator of neuronal metabolic adaptation.",
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_6_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.6810013950538998,
+          "ymin": 0.118,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.6641
+        },
+        "text": "Fig. 4. Extracellular acidification of MNTs with a pH = 6. HEPES/MES-based saline solution activated ASIC1a, affecting spontaneous miniature end-plate potentials (MEPP) and 20-Hz paired-pulse facilitation in MNTs from female mice. _A_: representative intracellular recordings of MEPP in the presence of TTX (1 \u03bc-M) before (i.e., pH = 7.4, 10 mM HEPES saline solution) and during pressure application of an acid solution (i.e., pH 6.0, HEPES/MES-based modified solution, 6-s long application) to a MNT from a female wild-type levator auris longus muscle (black traces). _B_: cumulative intervenet interval distribution graphs for the same neuromuscular junction shown in _A_ before (black solid circles) and during pH = 6.0 application (black open circles). _C_ and _D_: same as in _A_, but for a female ASIC1a <sup>-</sup><sup>_/_-</sup> (gray traces and triangles) levator auris longus muscle. Superficial MNTs were optically selected from thin levator auris longus muscle fibers, and a \"puff\" pipette containing pH = 6.0, HEPES/ MES-based saline solution was located at less than 100 \u03bcm from presynaptic terminals. _E_: representative 20-Hz paired-pulse traces from wild-type (black traces) and ASIC1a <sup>-</sup><sup>_/_-</sup> (gray traces) female mice during local puff application using either pH = 7.4 (_left_) or pH = 6.0 (_right_) HEPES/MES- based saline solution. Each trace represents an average of eight individual traces. _F_: average paired-pulse ratio values from wildtype MNTs were significantly increased by local application of pH = 6.0, HEPES/MES- based saline solution (hatched black bar, Student\u2019s t-test, _P\\<_ 0.007). _G_: paired-pulse ratio did not change when neuromuscular junction from ASIC1a <sup>-</sup><sup>_/_-</sup> were bathed with a pH 6.0 solution, presenting similar mean paired-pulse ratios (hatched gray bar; Student\u2019s t-test, _P_ = 0.3). Same results were observed in four different ASIC1a <sup>-</sup><sup>_/_-</sup> MNTs. Numbers in parenthesis correspond to the number of MNTs studied at each condition (2 levator auris longus muscles/ condition)."
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.2727112238427394,
+          "ymin": 0.0602,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.0805
+        },
+        "text": "ASIC1a CHANNELS AT PRESYNAPTC MOTOR NERVE TERMINALS S C401"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.21460798985415347,
+          "ymin": 0.9578,
+          "xmax": 0.7656481927710844,
+          "ymax": 0.993
+        },
+        "text": "_AJP-Cell Physiol_ \u2022 doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-29ea7f9f34004f049ace85e9d28b9248",
+    "object": "chat.completion",
+    "created": 1764782729,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-b1a9809c564248bcbcc73f73eb7ac4c8",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.2727112238427394, \"ymin\": 0.0602, \"xmax\": 0.9289851616994294, \"ymax\": 0.0805}, \"text\": \"ASIC1a CHANNELS AT PRESYNAPTC MOTOR NERVE TERMINALS S C401\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.0625572606214331, \"ymin\": 0.718, \"xmax\": 0.49822701331642355, \"ymax\": 0.95}, \"text\": \"advantage of the thin muscle levator auris longus to locally apply acid solutions at pH 6.0 onto single MNTs (17), which was able to reduce spontaneous MEPP frequency while enhancing paired-pulse facilitation values. The latter effect suggested the activation of inhibitory ASIC1a during pH 6.0 local application, which would reduce the probability of release during the first stimulus, consequently enhancing EPP amplitudes during the second stimulus (i.e., increasing paired-pulse ratio values). However, contrary to our results an increment in MEPP frequency was described in the rat diaphragm following bath acidification (26). This apparent contradiction might be related to the speed of pH change, being in our case a rapid and limited puff application vs. a slow and muscle-wide perfusion used by Hubbard et al. (26). Indeed, longer time courses of acidification have been recently demonstrated to reduce the number of ASIC1a channels available to be open\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.7195, \"xmax\": 0.9197889663918833, \"ymax\": 0.9023}, \"text\": \"(32), which would turn an expected fast inactivation of transmitter release into facilitation when ASIC1a were rapidly passing from open to inactivated states. It is especially difficult to compare ASIC1a activation during both sets of experiments, since the duration of local acid puffs might change the recovery from inactivation of ASIC1a channels (32) while acidification of the cleft during high-frequency stimulation might be taking place in a totally different way (i.e., shorter but more robust acidification might take place; see 12, 27, 55). It could be expected that presynaptic ASIC1a during the 6-s-long local acidification used in this work might activate during a few hundreds of milliseconds to then be inactivated.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.9031, \"xmax\": 0.9299256816740646, \"ymax\": 0.9492}, \"text\": \"Understanding how Ca<sup>2+</sup>-permeable ASIC1a (47, 52) can exert an inhibitory modulation of presynaptic transmitter release is specially challenging. Presynaptic effects of ASIC1a\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.21460798985415347, \"ymin\": 0.9578, \"xmax\": 0.7656481927710844, \"ymax\": 0.993}, \"text\": \"_AJP-Cell Physiol_ \\u2022 doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.0615122384273938, \"ymin\": 0.0836, \"xmax\": 0.6697151553582753, \"ymax\": 0.6875}, \"text\": \"A B\\nWT (before pH 6.0 puff) 1.0 + TTX (1 \\u03bcM) 0.8 0.6 - -70 mV 0.4 Cumulative probability WT (during pH 6.0 puff) 0.2 WT (before puff) wt (during puff) 0.0 -70 mV 1.2 mV 0\\n500 1000 1500 2000 1 s Under-event interval (ms) C\\nD ASIC1a-/- (before pH 6.0 puff) 1.0 + TTX (1 \\u03bcM) 0.8 -58 mV 0.6 Cumulative probability 0.4 ASIC1a-/- (during pH 6.0 puff) ASIC1a-/- (before puff) 0.2 ASIC1a-/- (during puff) 0.0 0.6 mV 0\\n500 1000 1500 2000 -58 mV 1 s Upper-event interval (ms) WT F\\nWT E\\nNP T=7.4 ASIC1a -/J 6.0 ASIC1a- 18 mM 20 ms 6 mV Pti pH 20 ps pH < 0.01 F\\n(9) G\\nASIC1a (8) 1 1.1 1.1 (9) 1.0 1.0 0.9 0.9 pulse ratio 20 Hz paired 20 Hz paired pulse ratio 0.8 - TE=7.4 Control & washout & washout (puff) 0.8 pH=6.0 & washout (puff)\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.6810013950538998, \"ymin\": 0.118, \"xmax\": 0.9299256816740646, \"ymax\": 0.6641}, \"text\": \"Fig. 4. Extracellular acidification of MNTs with a pH = 6. HEPES/MES-based saline solution activated ASIC1a, affecting spontaneous miniature end-plate potentials (MEPP) and 20-Hz paired-pulse facilitation in MNTs from female mice. _A_: representative intracellular recordings of MEPP in the presence of TTX (1 \\u03bc-M) before (i.e., pH = 7.4, 10 mM HEPES saline solution) and during pressure application of an acid solution (i.e., pH 6.0, HEPES/MES-based modified solution, 6-s long application) to a MNT from a female wild-type levator auris longus muscle (black traces). _B_: cumulative intervenet interval distribution graphs for the same neuromuscular junction shown in _A_ before (black solid circles) and during pH = 6.0 application (black open circles). _C_ and _D_: same as in _A_, but for a female ASIC1a <sup>-</sup><sup>_/_-</sup> (gray traces and triangles) levator auris longus muscle. Superficial MNTs were optically selected from thin levator auris longus muscle fibers, and a \\\"puff\\\" pipette containing pH = 6.0, HEPES/ MES-based saline solution was located at less than 100 \\u03bcm from presynaptic terminals. _E_: representative 20-Hz paired-pulse traces from wild-type (black traces) and ASIC1a <sup>-</sup><sup>_/_-</sup> (gray traces) female mice during local puff application using either pH = 7.4 (_left_) or pH = 6.0 (_right_) HEPES/MES- based saline solution. Each trace represents an average of eight individual traces. _F_: average paired-pulse ratio values from wildtype MNTs were significantly increased by local application of pH = 6.0, HEPES/MES- based saline solution (hatched black bar, Student\\u2019s t-test, _P\\\\<_ 0.007). _G_: paired-pulse ratio did not change when neuromuscular junction from ASIC1a <sup>-</sup><sup>_/_-</sup> were bathed with a pH 6.0 solution, presenting similar mean paired-pulse ratios (hatched gray bar; Student\\u2019s t-test, _P_ = 0.3). Same results were observed in four different ASIC1a <sup>-</sup><sup>_/_-</sup> MNTs. Numbers in parenthesis correspond to the number of MNTs studied at each condition (2 levator auris longus muscles/ condition).\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 1649,
+      "completion_tokens": 1644,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

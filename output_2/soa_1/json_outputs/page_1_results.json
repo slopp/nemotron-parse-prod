@@ -1,0 +1,137 @@
+{
+  "page": 1,
+  "image_path": "output_2/soa_1/converted_images/soa_1_page_1.png",
+  "status": "success",
+  "element_count": 6,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 1,
+    "Footnote": 1,
+    "Page-footer": 1,
+    "Table": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.1055,
+          "ymin": 0.7792384549356223,
+          "xmax": 0.8789,
+          "ymax": 0.8354925321888412
+        },
+        "text": "Abbreviations (in alphabetical order): ADA, anti-drug antibody; C, Cycle; CT, computed tomography scan; D/d, day(s); DLT, dose-limiting toxicity; EOT, End of trial treatment Visit (Sym004 and FOLFIRI); ECG, electrocardiography; ECOG PS, Eastern Cooperative Oncology Group performance status; MRI, magnetic resonance imaging; 1M FUP, One Month Follow-up Visit; PK, pharmacokinetic; (S)AE, (serious) adverse event; TX, therapy"
+      }
+    ],
+    "tables": [
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.1064,
+          "ymin": 0.14743484978540777,
+          "xmax": 0.8779,
+          "ymax": 0.777832103004292
+        },
+        "text": "\\begin{tabular}{ccccccccccccc}\n\\multicolumn{3}{c}{**Pre-Treatment Phase**} & \\multicolumn{8}{c}{**Treatment Phase1**} & \\multicolumn{3}{c}{**Post-Treatment Phase**} \\\\ **Cycle Number** & **Screening** & & & \\multicolumn{2}{c}{**Cycle 1**} & & \\multicolumn{2}{c}{**Cycle 2, 4, 6 etc.**} & & \\multicolumn{2}{c}{**Cycle 3, 5, 7 etc.**} & **EOT** & **1M FUP** \\\\ Day within Cycle Visit Window (\u2023 days) & D-14 to D-1 & D1 & D8 (\u20232) & D15 (\u20232) & D22 (\u20232) & D1 & D15 (\u20232) & D1 & D15 (\u20232) & \u2264 10 d from he decision of trial treatment withdrawal & 1 month after last dose of & \\multicolumn{2}{c}{trial treatment (28+7d)} \\\\ Informed Consent & X & & & & & & & & & & & & \\\\ Baseline Characteristics/Eligibility2 & X & X & & & & & & & & & & & \\\\ Safety Assessments & & & & & & & & & & & & & \\\\ Medication Survey & X & X & X & X & X & X & X & X & X & X & X & X & X \\\\ (S)AE Survey and Reporting & X & X & X & X & X & X & X & X & X & X & X & X & X \\\\ DLT Evaluation (dose-escalation only)3 & & X & X & X & X & X & C2/D1 & & & & & & \\\\ Vital Signs and Body Weight & X & X & & X & & X & X & X & X & X & X & X & X \\\\ ECOG PS & X & X & & & & & X & & X & & X & X & X \\\\ Physical Examination & X & X & & & & & X & & X & & X & X \\\\ Dermatological Examination & X & X & & X & & X & X & X & X & X & X & X & X \\\\ ECG4 & X & & & & & & & & & & X & \\\\ Safety blood samples5 & X & X & X & X & X & X & X & X & X & X & X & X \\\\ Urinalysis5 & X & X & & X & & X & & X & & X & & X & X \\\\ Pregnancy Test & X & & & & & & & & & & X & \\\\ Disease Assessments & & & & & & & & & & & & \\\\ (Archival) Tumor Biopsy Collection6,7 & X & & & & & & & & & & & \\\\ Tumor Marker Evaluation8 & X & & & & & & & End of C & & & X & X \\\\ Disease Status Evaluation by CT/ MR8,10 & X & & & & & & & End of C & & & X & X \\\\ **Additional Assessments** & & & & & & & & & & & & \\\\ **PK Samples (dose-escalation only)11** & & X & & X & & X & X & X & X & & X & X \\\\ **ADA Sample & & X & & & & & & & X & & X & X \\\\ **Biomarker Blood and Urine Sample12** & X & & & & & & End of C2 & & & X & & \\\\ Trial Treatment & & & & & & & & & & & & \\\\ Skin Toxicity Prophylaxis and TX13 & & X & X & X & X & X & X & X & X & X & X & X \\\\ Infusion Reaction Prophylaxis 14 & & X & & X & & & & & & & & \\\\ Sym004 Infusion & & X & & X & & X & X & X & X & X & & \\\\ Gastrointestinal Toxicity Prophylaxis 15 & & X & & X & & X & X & X & X & X & & \\\\ FOLFIRI Infusion & & X & & X & & X & X & X & X & X & & \\\\ Post-Infusion Monitoring & & X & & X & & X & X & X & X & X & & \\\\ \\end{tabular}"
+      }
+    ],
+    "pictures": [],
+    "captions": [
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.3477,
+          "ymin": 0.12827330472103005,
+          "xmax": 0.6465,
+          "ymax": 0.1419852360515021
+        },
+        "text": "** 2 Flow Chart \u2013 Schedule of Assessments**"
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.1123,
+          "ymin": 0.06094420600858369,
+          "xmax": 0.8857,
+          "ymax": 0.10084944206008584
+        },
+        "text": "**Nymphogen Trial ID: Sym004-09** ## Clinical Trial Protocol Version 4.0"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.11129999999999998,
+          "ymin": 0.8931529613733906,
+          "xmax": 0.8877,
+          "ymax": 0.9316518454935622
+        },
+        "text": "Confidential Page **35** of **122**"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.1055,
+          "ymin": 0.8437548497854078,
+          "xmax": 0.25,
+          "ymax": 0.8685418025751074
+        },
+        "text": "\\***Omitted with Amendment 3"
+      }
+    ],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-1e4ff89bc45d4277bcbf5fd7d48d09d8",
+    "object": "chat.completion",
+    "created": 1764782795,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-df154f83b8e047f9802482a6d4bffbd1",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.1123, \"ymin\": 0.06094420600858369, \"xmax\": 0.8857, \"ymax\": 0.10084944206008584}, \"text\": \"**Nymphogen Trial ID: Sym004-09** ## Clinical Trial Protocol Version 4.0\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.1055, \"ymin\": 0.7792384549356223, \"xmax\": 0.8789, \"ymax\": 0.8354925321888412}, \"text\": \"Abbreviations (in alphabetical order): ADA, anti-drug antibody; C, Cycle; CT, computed tomography scan; D/d, day(s); DLT, dose-limiting toxicity; EOT, End of trial treatment Visit (Sym004 and FOLFIRI); ECG, electrocardiography; ECOG PS, Eastern Cooperative Oncology Group performance status; MRI, magnetic resonance imaging; 1M FUP, One Month Follow-up Visit; PK, pharmacokinetic; (S)AE, (serious) adverse event; TX, therapy\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.1055, \"ymin\": 0.8437548497854078, \"xmax\": 0.25, \"ymax\": 0.8685418025751074}, \"text\": \"\\\\***Omitted with Amendment 3\", \"type\": \"Footnote\"}, {\"bbox\": {\"xmin\": 0.11129999999999998, \"ymin\": 0.8931529613733906, \"xmax\": 0.8877, \"ymax\": 0.9316518454935622}, \"text\": \"Confidential Page **35** of **122**\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.1064, \"ymin\": 0.14743484978540777, \"xmax\": 0.8779, \"ymax\": 0.777832103004292}, \"text\": \"\\\\begin{tabular}{ccccccccccccc}\\n\\\\multicolumn{3}{c}{**Pre-Treatment Phase**} & \\\\multicolumn{8}{c}{**Treatment Phase1**} & \\\\multicolumn{3}{c}{**Post-Treatment Phase**} \\\\\\\\ **Cycle Number** & **Screening** & & & \\\\multicolumn{2}{c}{**Cycle 1**} & & \\\\multicolumn{2}{c}{**Cycle 2, 4, 6 etc.**} & & \\\\multicolumn{2}{c}{**Cycle 3, 5, 7 etc.**} & **EOT** & **1M FUP** \\\\\\\\ Day within Cycle Visit Window (\\u2023 days) & D-14 to D-1 & D1 & D8 (\\u20232) & D15 (\\u20232) & D22 (\\u20232) & D1 & D15 (\\u20232) & D1 & D15 (\\u20232) & \\u2264 10 d from he decision of trial treatment withdrawal & 1 month after last dose of & \\\\multicolumn{2}{c}{trial treatment (28+7d)} \\\\\\\\ Informed Consent & X & & & & & & & & & & & & \\\\\\\\ Baseline Characteristics/Eligibility2 & X & X & & & & & & & & & & & \\\\\\\\ Safety Assessments & & & & & & & & & & & & & \\\\\\\\ Medication Survey & X & X & X & X & X & X & X & X & X & X & X & X & X \\\\\\\\ (S)AE Survey and Reporting & X & X & X & X & X & X & X & X & X & X & X & X & X \\\\\\\\ DLT Evaluation (dose-escalation only)3 & & X & X & X & X & X & C2/D1 & & & & & & \\\\\\\\ Vital Signs and Body Weight & X & X & & X & & X & X & X & X & X & X & X & X \\\\\\\\ ECOG PS & X & X & & & & & X & & X & & X & X & X \\\\\\\\ Physical Examination & X & X & & & & & X & & X & & X & X \\\\\\\\ Dermatological Examination & X & X & & X & & X & X & X & X & X & X & X & X \\\\\\\\ ECG4 & X & & & & & & & & & & X & \\\\\\\\ Safety blood samples5 & X & X & X & X & X & X & X & X & X & X & X & X \\\\\\\\ Urinalysis5 & X & X & & X & & X & & X & & X & & X & X \\\\\\\\ Pregnancy Test & X & & & & & & & & & & X & \\\\\\\\ Disease Assessments & & & & & & & & & & & & \\\\\\\\ (Archival) Tumor Biopsy Collection6,7 & X & & & & & & & & & & & \\\\\\\\ Tumor Marker Evaluation8 & X & & & & & & & End of C & & & X & X \\\\\\\\ Disease Status Evaluation by CT/ MR8,10 & X & & & & & & & End of C & & & X & X \\\\\\\\ **Additional Assessments** & & & & & & & & & & & & \\\\\\\\ **PK Samples (dose-escalation only)11** & & X & & X & & X & X & X & X & & X & X \\\\\\\\ **ADA Sample & & X & & & & & & & X & & X & X \\\\\\\\ **Biomarker Blood and Urine Sample12** & X & & & & & & End of C2 & & & X & & \\\\\\\\ Trial Treatment & & & & & & & & & & & & \\\\\\\\ Skin Toxicity Prophylaxis and TX13 & & X & X & X & X & X & X & X & X & X & X & X \\\\\\\\ Infusion Reaction Prophylaxis 14 & & X & & X & & & & & & & & \\\\\\\\ Sym004 Infusion & & X & & X & & X & X & X & X & X & & \\\\\\\\ Gastrointestinal Toxicity Prophylaxis 15 & & X & & X & & X & X & X & X & X & & \\\\\\\\ FOLFIRI Infusion & & X & & X & & X & X & X & X & X & & \\\\\\\\ Post-Infusion Monitoring & & X & & X & & X & X & X & X & X & & \\\\\\\\ \\\\end{tabular}\", \"type\": \"Table\"}, {\"bbox\": {\"xmin\": 0.3477, \"ymin\": 0.12827330472103005, \"xmax\": 0.6465, \"ymax\": 0.1419852360515021}, \"text\": \"** 2 Flow Chart \\u2013 Schedule of Assessments**\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 1685,
+      "completion_tokens": 1680,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

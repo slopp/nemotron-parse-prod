@@ -1,0 +1,263 @@
+{
+  "page": 2,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_2.png",
+  "status": "success",
+  "element_count": 19,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 16,
+    "Section-header": 1,
+    "Page-footer": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.06558782498414713,
+          "ymin": 0.3422,
+          "xmax": 0.2767868103994927,
+          "ymax": 0.3633
+        },
+        "text": "## MATERIALS AND METHODS"
+      }
+    ],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.023682435003170577,
+          "ymin": 0.0867,
+          "xmax": 0.4880902980342422,
+          "ymax": 0.3297
+        },
+        "text": "fluorescence techniques were used to reveal the presence of ASIC antigens on MNTs. Our results showed that female ASIC1a \u223c/- lasted less time during hanging tests than female wild-type mice. Nonsignificant differences in hanging times were observed using male mice. These results suggested that female mice lacking ASIC1a channels were weaker than female wild type, most likely due to a higher degree of skeletal muscle fatigue. At the MNT level from female mice, our results suggest that ASIC1a were located presynaptically, inhibiting both spontaneous and nerve- evoked neurotransmitter release. ASIC1a were activated by extracellular local application of acid saline solutions (pH = 6.0; HEPES/MES-based solution) as well as during nerve stimulation (at both low and high frequencies). These results clearly associate ASIC1a channels to a presynaptic fine tuning of skeletal muscle contraction and fatigue during high-frequency stimulation."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.10435814838300571,
+          "ymin": 0.3672,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.4336
+        },
+        "text": "_Animal protocols._ Animal protocols for handling mice were submitted in accordance with guidelines of the Animal Care and Use Committee and approved by the Animal Care Facility of the Marine Biological Laboratory (Woods Hole, MA) and by the University of Buenos Aires, Faculty of Exact and Natural Sciences."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.4344,
+          "xmax": 0.49519644895370957,
+          "ymax": 0.5344
+        },
+        "text": "_Genotyping protocol to identify ASIC1a_\u223c/- _mice._ DNA samples were obtained from tail samples and standard PCR techniques were used. We used the following oligonucleotides in our reactions: ASIC- 53: \\(5'-\\)CCGCCTTGAGCGGGCGAGTGTTAAAGG-3\u2019; ASIC-18: \\(5'\\)- CATGTCACCAAGCTCGACGAGGTG-3\u2019; and ASIC-NEO: \\(5'\\)-TG- GATGTGGAATGTGTGCGA-3\u2019. ASIC-53 and ASIC18 were used to identify the wild-type allele, while ASIC-53 and ASIC-NEO were used to assess the ASIC1a \u223c/- allele."
+      },
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.07070843373493976,
+          "ymin": 0.5352,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.7797
+        },
+        "text": "_Wire-hanging test._ The wire-hanging test evaluates neuromuscular grip strength and motor function of wild-type and ASIC1a \u223c/- mice of either sex, as previously described (14, 54). The test begins with the mouse hanging by its forelimbs in the middle of an elevated wire placed on top of a metallic container; the latency to fall is recorded. Mice that fell in _\\<_10 s were tested for a second time. The three first trials (T1-T3) were separated 24 h, while T4 and T5 were performed 72 h apart. T4 and T5 trials were performed to test whether differences in wire hanging times between wild-type and ASIC1a |-/- mice could still be observed beyond mice learning, expected to occur during 24-h periods. During each trial, mice were tested three times per session (10-s interval). Maximum time recorded per session was 600 s. The average performance for each session is presented as the average of all trials. Testing typically lasted up to 2 wk. Mean times were normalized by weight for each mouse using the following equation: mean hang time (s) \\(\\unknown\\) [individual mouse weight (g)/mean weight (g)]. Male mean weights were \\(30.5\\pm 1.5\\) g (wild type; _n_ = 6) and \\(26.9\\pm 1.6\\) g (ASIC1a -/-; _n_ = 8). Female mean weights were \\(22.9\\pm 0.8\\) g (wild type; _n_ = 6) and \\(25.1\\pm 0.6\\) g (ASIC1a-/-; _n_ = 8)."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.7812,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.8289
+        },
+        "text": "_Muscle dissection._ Wild-type mice (C57BL/6, either sex, 30-50 days old) were purchased from Jackson Laboratory. Either sex mice lacking ASIC1a were used to compare neuromuscular transmission with wild-type and wild-type + psalmotoxin-1 (10 mM) experiments."
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.06454280279010781,
+          "ymin": 0.8258,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.9477
+        },
+        "text": "Mice (either sex) were anesthetized with isoflurane (AErtrane, Baxter Health Care, Mundelein, IL) and immediately exsanguinated. Levator auris longus muscles were excised and dissected in a low- buffer capability (i.e., 0.8 mM HEPES) saline solution containing 145 mM NaCl, 2.5 mM KCl, 2 mM CaCl<sub>2</sub>, 1 mM MgCl<sub>2</sub>, 0.8 mM HEPES, 30 mM glucose, pH 7.4, 290-300 mosM, continuously bubbled with O<sub>2</sub>. Glucose concentration was reduced to compensate osmolarity of either 10 mM HEPES- or 10 mM MES-modified saline solutions (17, 44)."
+      },
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.5074232086239696,
+          "ymin": 0.0883,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.1789
+        },
+        "text": "In a few experiments, the bicarbonate-based artificial cerebrospinal saline solution (137 mM NaCl, 2.5 mM KCl, 2 mM CaCl<sub>2</sub>, 1 mM MgSO<sub>4</sub>, 12 mM NaHCO<sub>3</sub>, 1 mM Na<sub>2</sub>HPO<sub>4</sub>, and 11 mM glucose, pH = 7.4, equilibrated with a mixture of 95% O<sub>2</sub>-5% CO<sub>2</sub>) was used to dissect and study neuromuscular transmission from both wild-type and ASIC1a -/- mice. All experiments were performed at room temperature."
+      },
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.5043926442612555,
+          "ymin": 0.1789,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.2562
+        },
+        "text": "_Electrophysiology._ Evoked (EPP) and spontaneous (MEPP) end- plate potentials were recorded with conventional intracellular micro- electrodes filled with 3 M KCI (20-40 M\\(\\Omega\\)). Levator auris longus skeletal nerve-muscle preparations from mice were continuously bathed with fresh 0.8 mM HEPES-saline solution containing \\(\\unknown\\)-cono- toxin GIIIB (10 M\\(\\cdot\\)) to prevent muscle contraction."
+      },
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.2578,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.307
+        },
+        "text": "After muscle impairment, nerve was stimulated with two platinum electrodes coupled to a stimulus isolation unit (Isolator-11, Axon Instruments). Neurotransmitter release facilitation was elicited by supramazimal nerve stimuli."
+      },
+      {
+        "id": 11,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.3063,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.4117
+        },
+        "text": "Quantal content was determined using the direct method (17, 44) during low (0.5 Hz)- and high (75 Hz)-frequency stimulation. The effect of EPP nonlinear summation was corrected using the formula QC = E/_m_[(1 \u2212 E)/V<sub>m</sub>], where E is the amplitude of an individual EPP, _m_ is the mean amplitude of MEPP, and V<sub>m</sub> is membrane potential. Amplitudes for both EPP and MEPP were normalized to V<sub>m</sub>/=-70 mV, assuming 0 mV as the reversal potential for ACh nicotinic receptors."
+      },
+      {
+        "id": 12,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.4125,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.4375
+        },
+        "text": "Paired-pulse ratio values (2nd EPP amplitudes/1st EPP amplitudes) were obtained during 20 Hz paired-pulse stimulation."
+      },
+      {
+        "id": 13,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.4398,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.4891
+        },
+        "text": "Intracellular recordings were obtained using an Axoclamp 2A amplifier in combination with a Digidata 1440A interface and commanded with pclamp 8.2 software (Axon Instruments, Molecular Devices, CA)."
+      },
+      {
+        "id": 14,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.4898,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.6852
+        },
+        "text": "_Confocal muscle immunofluorescence analysis and images processing._ Dissected whole levator auris longus skeletal muscles were fixed in 1% paraformaldehyde overnight at \\(4^\\circ\\mathrm{C}\\), permeabilized with 1% Triton X-100 for 10 min, and incubated with the primary antibodies diluted in PBS containing 3% BSA, 0.1 M L-lysine, and 0.075% Triton X-100 for 16-20 h at \\(4^\\circ\\mathrm{C}\\). Rabbit anti-ASIC1a polyclonal antibody was used in a dilution of 1:50, while mouse anti-synaptophysin antibody was used in a 1:200 dilution. Binding of the primary antibody was revealed with a goat anti-mouse IgG attached to rhodamine (1:64) and a goat anti-rabbit IgG coupled to Alexa 488 (1:1,000). Rhodamine-conjugated \\(\\alpha\\)-bungarotoxin (1: 2,000) was used as a postsynaptic MNT marker, due to its high affinity for acetylcholine receptors. After extensive washing with PBS, muscles were mounted in PBS-glycerol (1:1), covered with coverslips, and sealed with nail polish."
+      },
+      {
+        "id": 15,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.6852,
+          "xmax": 0.9340012682308181,
+          "ymax": 0.8398
+        },
+        "text": "Images were obtained using a FV300 confocal fluorescence microscope (Olympus Optical, Tokyo, Japan) equipped with an image- acquisition system and Fluoview 3.3 software (Olympus Optical). Sequential scanning of slices with argon (\\(\\lambda\\): 488 nm) and helium-neon (\\(\\lambda\\): 543 nm) lasers was performed to reduce bleeding-through of fluorescence signal. Laser intensity as well as voltage, gain, and offset configuration of each photomultiplier were kept constant for every experiment. An Olympus 60\\(\\unknown\\) oil-immersion PlanApo objective (NA: 1.4) was employed for analysis of coverslip-mounted muscles. Stacks of 20 confocal planes (1-\\(\\unknown\\)m interval) were acquired for each channel and subsequently analyzed with ImageJJ 1.42 software (National Institutes of Health, Bethesda, MD)."
+      },
+      {
+        "id": 16,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.843,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.9187
+        },
+        "text": "Immunofluorescence colocalization analysis was performed by Manders\\('\\) coefficient measurement using JACoP plug-in from ImageJJ 1.42 software. This coefficient is an ideal choice when analyzing images with very different channel intensities (9). Setting the threshold to the estimated value of background helped to overcome its high sensitivity to noise. April 8, 2025 DRAFT"
+      },
+      {
+        "id": 17,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.9203,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.9461
+        },
+        "text": "Manders \\('\\) coefficient for channel A (ASIC1a immunofluorescence, green) was calculated as follows:"
+      }
+    ],
+    "tables": [],
+    "pictures": [],
+    "captions": [],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.3033303741280913,
+          "ymin": 0.057,
+          "xmax": 0.9330607482561826,
+          "ymax": 0.0766
+        },
+        "text": "ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS C397"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 18,
+        "bbox": {
+          "xmin": 0.22171414077362078,
+          "ymin": 0.957,
+          "xmax": 0.776829930247305,
+          "ymax": 0.9922
+        },
+        "text": "_AJP-Cell Physiol \u2022_ doi:10.1152/ajpcell.00301.2013 \\(\\bullet\\) www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-f86cbb963a4c4da1833be8f3e4ad3ae2",
+    "object": "chat.completion",
+    "created": 1764782675,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-d8432034715b411d8c8fd007a5cc8f88",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.3033303741280913, \"ymin\": 0.057, \"xmax\": 0.9330607482561826, \"ymax\": 0.0766}, \"text\": \"ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS C397\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.023682435003170577, \"ymin\": 0.0867, \"xmax\": 0.4880902980342422, \"ymax\": 0.3297}, \"text\": \"fluorescence techniques were used to reveal the presence of ASIC antigens on MNTs. Our results showed that female ASIC1a \\u223c/- lasted less time during hanging tests than female wild-type mice. Nonsignificant differences in hanging times were observed using male mice. These results suggested that female mice lacking ASIC1a channels were weaker than female wild type, most likely due to a higher degree of skeletal muscle fatigue. At the MNT level from female mice, our results suggest that ASIC1a were located presynaptically, inhibiting both spontaneous and nerve- evoked neurotransmitter release. ASIC1a were activated by extracellular local application of acid saline solutions (pH = 6.0; HEPES/MES-based solution) as well as during nerve stimulation (at both low and high frequencies). These results clearly associate ASIC1a channels to a presynaptic fine tuning of skeletal muscle contraction and fatigue during high-frequency stimulation.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06558782498414713, \"ymin\": 0.3422, \"xmax\": 0.2767868103994927, \"ymax\": 0.3633}, \"text\": \"## MATERIALS AND METHODS\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.10435814838300571, \"ymin\": 0.3672, \"xmax\": 0.4941514267596702, \"ymax\": 0.4336}, \"text\": \"_Animal protocols._ Animal protocols for handling mice were submitted in accordance with guidelines of the Animal Care and Use Committee and approved by the Animal Care Facility of the Marine Biological Laboratory (Woods Hole, MA) and by the University of Buenos Aires, Faculty of Exact and Natural Sciences.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.4344, \"xmax\": 0.49519644895370957, \"ymax\": 0.5344}, \"text\": \"_Genotyping protocol to identify ASIC1a_\\u223c/- _mice._ DNA samples were obtained from tail samples and standard PCR techniques were used. We used the following oligonucleotides in our reactions: ASIC- 53: \\\\(5'-\\\\)CCGCCTTGAGCGGGCGAGTGTTAAAGG-3\\u2019; ASIC-18: \\\\(5'\\\\)- CATGTCACCAAGCTCGACGAGGTG-3\\u2019; and ASIC-NEO: \\\\(5'\\\\)-TG- GATGTGGAATGTGTGCGA-3\\u2019. ASIC-53 and ASIC18 were used to identify the wild-type allele, while ASIC-53 and ASIC-NEO were used to assess the ASIC1a \\u223c/- allele.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07070843373493976, \"ymin\": 0.5352, \"xmax\": 0.4941514267596702, \"ymax\": 0.7797}, \"text\": \"_Wire-hanging test._ The wire-hanging test evaluates neuromuscular grip strength and motor function of wild-type and ASIC1a \\u223c/- mice of either sex, as previously described (14, 54). The test begins with the mouse hanging by its forelimbs in the middle of an elevated wire placed on top of a metallic container; the latency to fall is recorded. Mice that fell in _\\\\<_10 s were tested for a second time. The three first trials (T1-T3) were separated 24 h, while T4 and T5 were performed 72 h apart. T4 and T5 trials were performed to test whether differences in wire hanging times between wild-type and ASIC1a |-/- mice could still be observed beyond mice learning, expected to occur during 24-h periods. During each trial, mice were tested three times per session (10-s interval). Maximum time recorded per session was 600 s. The average performance for each session is presented as the average of all trials. Testing typically lasted up to 2 wk. Mean times were normalized by weight for each mouse using the following equation: mean hang time (s) \\\\(\\\\unknown\\\\) [individual mouse weight (g)/mean weight (g)]. Male mean weights were \\\\(30.5\\\\pm 1.5\\\\) g (wild type; _n_ = 6) and \\\\(26.9\\\\pm 1.6\\\\) g (ASIC1a -/-; _n_ = 8). Female mean weights were \\\\(22.9\\\\pm 0.8\\\\) g (wild type; _n_ = 6) and \\\\(25.1\\\\pm 0.6\\\\) g (ASIC1a-/-; _n_ = 8).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.7812, \"xmax\": 0.4941514267596702, \"ymax\": 0.8289}, \"text\": \"_Muscle dissection._ Wild-type mice (C57BL/6, either sex, 30-50 days old) were purchased from Jackson Laboratory. Either sex mice lacking ASIC1a were used to compare neuromuscular transmission with wild-type and wild-type + psalmotoxin-1 (10 mM) experiments.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06454280279010781, \"ymin\": 0.8258, \"xmax\": 0.4941514267596702, \"ymax\": 0.9477}, \"text\": \"Mice (either sex) were anesthetized with isoflurane (AErtrane, Baxter Health Care, Mundelein, IL) and immediately exsanguinated. Levator auris longus muscles were excised and dissected in a low- buffer capability (i.e., 0.8 mM HEPES) saline solution containing 145 mM NaCl, 2.5 mM KCl, 2 mM CaCl<sub>2</sub>, 1 mM MgCl<sub>2</sub>, 0.8 mM HEPES, 30 mM glucose, pH 7.4, 290-300 mosM, continuously bubbled with O<sub>2</sub>. Glucose concentration was reduced to compensate osmolarity of either 10 mM HEPES- or 10 mM MES-modified saline solutions (17, 44).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5074232086239696, \"ymin\": 0.0883, \"xmax\": 0.9320157260621433, \"ymax\": 0.1789}, \"text\": \"In a few experiments, the bicarbonate-based artificial cerebrospinal saline solution (137 mM NaCl, 2.5 mM KCl, 2 mM CaCl<sub>2</sub>, 1 mM MgSO<sub>4</sub>, 12 mM NaHCO<sub>3</sub>, 1 mM Na<sub>2</sub>HPO<sub>4</sub>, and 11 mM glucose, pH = 7.4, equilibrated with a mixture of 95% O<sub>2</sub>-5% CO<sub>2</sub>) was used to dissect and study neuromuscular transmission from both wild-type and ASIC1a -/- mice. All experiments were performed at room temperature.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5043926442612555, \"ymin\": 0.1789, \"xmax\": 0.9309707038681041, \"ymax\": 0.2562}, \"text\": \"_Electrophysiology._ Evoked (EPP) and spontaneous (MEPP) end- plate potentials were recorded with conventional intracellular micro- electrodes filled with 3 M KCI (20-40 M\\\\(\\\\Omega\\\\)). Levator auris longus skeletal nerve-muscle preparations from mice were continuously bathed with fresh 0.8 mM HEPES-saline solution containing \\\\(\\\\unknown\\\\)-cono- toxin GIIIB (10 M\\\\(\\\\cdot\\\\)) to prevent muscle contraction.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.2578, \"xmax\": 0.9320157260621433, \"ymax\": 0.307}, \"text\": \"After muscle impairment, nerve was stimulated with two platinum electrodes coupled to a stimulus isolation unit (Isolator-11, Axon Instruments). Neurotransmitter release facilitation was elicited by supramazimal nerve stimuli.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.3063, \"xmax\": 0.9320157260621433, \"ymax\": 0.4117}, \"text\": \"Quantal content was determined using the direct method (17, 44) during low (0.5 Hz)- and high (75 Hz)-frequency stimulation. The effect of EPP nonlinear summation was corrected using the formula QC = E/_m_[(1 \\u2212 E)/V<sub>m</sub>], where E is the amplitude of an individual EPP, _m_ is the mean amplitude of MEPP, and V<sub>m</sub> is membrane potential. Amplitudes for both EPP and MEPP were normalized to V<sub>m</sub>/=-70 mV, assuming 0 mV as the reversal potential for ACh nicotinic receptors.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.4125, \"xmax\": 0.9320157260621433, \"ymax\": 0.4375}, \"text\": \"Paired-pulse ratio values (2nd EPP amplitudes/1st EPP amplitudes) were obtained during 20 Hz paired-pulse stimulation.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.4398, \"xmax\": 0.9289851616994294, \"ymax\": 0.4891}, \"text\": \"Intracellular recordings were obtained using an Axoclamp 2A amplifier in combination with a Digidata 1440A interface and commanded with pclamp 8.2 software (Axon Instruments, Molecular Devices, CA).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.4898, \"xmax\": 0.9320157260621433, \"ymax\": 0.6852}, \"text\": \"_Confocal muscle immunofluorescence analysis and images processing._ Dissected whole levator auris longus skeletal muscles were fixed in 1% paraformaldehyde overnight at \\\\(4^\\\\circ\\\\mathrm{C}\\\\), permeabilized with 1% Triton X-100 for 10 min, and incubated with the primary antibodies diluted in PBS containing 3% BSA, 0.1 M L-lysine, and 0.075% Triton X-100 for 16-20 h at \\\\(4^\\\\circ\\\\mathrm{C}\\\\). Rabbit anti-ASIC1a polyclonal antibody was used in a dilution of 1:50, while mouse anti-synaptophysin antibody was used in a 1:200 dilution. Binding of the primary antibody was revealed with a goat anti-mouse IgG attached to rhodamine (1:64) and a goat anti-rabbit IgG coupled to Alexa 488 (1:1,000). Rhodamine-conjugated \\\\(\\\\alpha\\\\)-bungarotoxin (1: 2,000) was used as a postsynaptic MNT marker, due to its high affinity for acetylcholine receptors. After extensive washing with PBS, muscles were mounted in PBS-glycerol (1:1), covered with coverslips, and sealed with nail polish.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.6852, \"xmax\": 0.9340012682308181, \"ymax\": 0.8398}, \"text\": \"Images were obtained using a FV300 confocal fluorescence microscope (Olympus Optical, Tokyo, Japan) equipped with an image- acquisition system and Fluoview 3.3 software (Olympus Optical). Sequential scanning of slices with argon (\\\\(\\\\lambda\\\\): 488 nm) and helium-neon (\\\\(\\\\lambda\\\\): 543 nm) lasers was performed to reduce bleeding-through of fluorescence signal. Laser intensity as well as voltage, gain, and offset configuration of each photomultiplier were kept constant for every experiment. An Olympus 60\\\\(\\\\unknown\\\\) oil-immersion PlanApo objective (NA: 1.4) was employed for analysis of coverslip-mounted muscles. Stacks of 20 confocal planes (1-\\\\(\\\\unknown\\\\)m interval) were acquired for each channel and subsequently analyzed with ImageJJ 1.42 software (National Institutes of Health, Bethesda, MD).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.843, \"xmax\": 0.9320157260621433, \"ymax\": 0.9187}, \"text\": \"Immunofluorescence colocalization analysis was performed by Manders\\\\('\\\\) coefficient measurement using JACoP plug-in from ImageJJ 1.42 software. This coefficient is an ideal choice when analyzing images with very different channel intensities (9). Setting the threshold to the estimated value of background helped to overcome its high sensitivity to noise. April 8, 2025 DRAFT\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.9203, \"xmax\": 0.9299256816740646, \"ymax\": 0.9461}, \"text\": \"Manders \\\\('\\\\) coefficient for channel A (ASIC1a immunofluorescence, green) was calculated as follows:\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.22171414077362078, \"ymin\": 0.957, \"xmax\": 0.776829930247305, \"ymax\": 0.9922}, \"text\": \"_AJP-Cell Physiol \\u2022_ doi:10.1152/ajpcell.00301.2013 \\\\(\\\\bullet\\\\) www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 2563,
+      "completion_tokens": 2558,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

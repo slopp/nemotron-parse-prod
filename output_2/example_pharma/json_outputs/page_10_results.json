@@ -1,0 +1,545 @@
+{
+  "page": 10,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_10.png",
+  "status": "success",
+  "element_count": 47,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 8,
+    "Section-header": 5,
+    "List-item": 32,
+    "Page-footer": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.2453,
+          "xmax": 0.22474470513633485,
+          "ymax": 0.2664
+        },
+        "text": "## ACKNOWLEDGMENTS"
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.3961,
+          "xmax": 0.1319467343056436,
+          "ymax": 0.4109
+        },
+        "text": "## GRANTS"
+      },
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.4938,
+          "xmax": 0.1686270133164236,
+          "ymax": 0.5102
+        },
+        "text": "## DISCLOSURES"
+      },
+      {
+        "id": 11,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.5375,
+          "xmax": 0.2512882688649334,
+          "ymax": 0.55
+        },
+        "text": "## AUTHOR CONTRIBUTIONS"
+      },
+      {
+        "id": 13,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.6656,
+          "xmax": 0.16256588459099555,
+          "ymax": 0.6789
+        },
+        "text": "## REFERENCES"
+      }
+    ],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.0898,
+          "xmax": 0.49007584020291695,
+          "ymax": 0.2398
+        },
+        "text": "syndrome showed a significantly decreased exercise capacity during aerobic exercises using graded increase in workload (15). Our results suggest a new inhibitory role for presynaptic ASIC1a channels, capable of finely tuned neuromuscular transmission in female mice during repetitive high- frequency stimulation. Therefore, abnormally high expression or activation of ASIC1a channels might reduce aerobic capacity of skeletal muscles by excessively inhibiting transmitter release during high-work-load, repetitive muscle exercise. Future experiments are still needed to clarify the physiological role of ASIC1a receptors during fatigue."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.2727,
+          "xmax": 0.4880902980342422,
+          "ymax": 0.3063
+        },
+        "text": "A part of the data included in this manuscript was collected during experiments that were performed throughout the 2008 and 2009 editions of the MBL Neurobiology summer course (Woods Hole, MA)."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.07070843373493976,
+          "ymin": 0.3063,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.3289
+        },
+        "text": "We thank M. E. Martin, R. Fern\u00e1ndez, and P. Felman for excellent technical and administrative assistance."
+      },
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.07070843373493976,
+          "ymin": 0.3305,
+          "xmax": 0.4962414711477489,
+          "ymax": 0.3641
+        },
+        "text": "L. E. Gonz\u00e1lez is currently working as a postdoctoral fellow at Instituto de Investigaciones en Ingenier\u00eda Gen\u00e9tica y Biolog\u00eda Molecular, Consejo Nacional de Investigaciones Cient\u00edficas y T\u00e9cnicas, CONICET, Argentina."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.3594,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.3891
+        },
+        "text": "Present address for A. Wunsch: Univ. of Washington, Graduate Program in Neurobiology and Behavior, Ferguson Lab, 1900 9th Ave., Seattle, WA 98101."
+      },
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.4148,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.4867
+        },
+        "text": "This work was supported by grants from FONCYT-BID 1728 OC. AR. PICT 2008-2019 and FONCYT-BID 1728 OC. AR. PICT 2012-1769 (to F. J. Urbano), Wellcome Trust Grant 068941/Z/02/Z; UBACYT2011-2014 no. 20020100100427; CONICET PIP 2012-2014 112201110100768; FONCYT- BID 1728 OC. AR. PICT 2011 no. 2667 (to O. D. Uchitel), and VA Merit Review (to J. Wemmie)."
+      },
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.08084514901712112,
+          "ymin": 0.5148,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.5281
+        },
+        "text": "No conflicts of interest, financial or otherwise, are declared by the author(s)."
+      },
+      {
+        "id": 12,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.5531,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.6602
+        },
+        "text": "Author contributions: F.J.U. and O.D.U. conception and design of research; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., and L.G.V. performed experiments; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., and L.G.V. analyzed data; F.J.U., L.E.G., N.C., A.W., J.W., and O.D.U. interpreted results of experiments; F.J.U. and C.M.G.-I. prepared figures; F.J.U. drafted manuscript; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., L.G.V., A.W., J.W., and O.D.U. edited and revised manuscript; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., L.G.V., A.W., J.W., and O.D.U. mapped results of experiments; F.J.U. and C.M.G.-I. prepared figures; F.J.U. denatured manuscript; F.J.U. toxicity in layer with a virus envelope."
+      }
+    ],
+    "tables": [],
+    "pictures": [],
+    "captions": [],
+    "formulas": [],
+    "lists": [
+      {
+        "id": 14,
+        "bbox": {
+          "xmin": 0.07478402029169308,
+          "ymin": 0.6883,
+          "xmax": 0.49519644895370957,
+          "ymax": 0.7312
+        },
+        "text": "1. Abrahammanova G, Dorfman J, Xiao Y, Morad M. Protons enhance the gating kinetics of the \\(\\alpha\\)3/\\(\\beta\\)4 neuronal nicotinic acetylcholine receptor by increasing its apparent affinity to agonists. _Mol Pharmacol_ 61: 369- 378, 2002."
+      },
+      {
+        "id": 15,
+        "bbox": {
+          "xmin": 0.09411693088142041,
+          "ymin": 0.7344,
+          "xmax": 0.49519644895370957,
+          "ymax": 0.7547
+        },
+        "text": "2. _Allen DG, Lamb GD, Westerblad H._ Skeletal muscle fatigue: cellular mechanisms. _Physiol Rev_ 88: 287-332, 2008."
+      },
+      {
+        "id": 16,
+        "bbox": {
+          "xmin": 0.10435814838300571,
+          "ymin": 0.7492,
+          "xmax": 0.49519644895370957,
+          "ymax": 0.7953
+        },
+        "text": "3. **Alvarez de la Rosa D, Krueger SR, Kolar A, Shao D, Fitzmonds RM, Canessa CM.** Distribution, subcellular localization and ontogeny of ASIC1 in the mammalian central nervous system. _J Physiol_ 546: 77-87, 2003."
+      },
+      {
+        "id": 17,
+        "bbox": {
+          "xmin": 0.11146429930247306,
+          "ymin": 0.7945,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.818
+        },
+        "text": "4. **Anderson RG, Orci L. A view of acidic intracellular compartments.** _J Cell Biol_ 106: 539-543, 1988."
+      },
+      {
+        "id": 18,
+        "bbox": {
+          "xmin": 0.07582904248573238,
+          "ymin": 0.818,
+          "xmax": 0.4880902980342422,
+          "ymax": 0.8516
+        },
+        "text": "5. **Askwith CC, Wemmie JA, Price MP, Rokhlina T, Welsh MJ.** Acid- sensing ion channel 2 (ASIC2) modulates ASIC1 H<sup>+</sup>-activated currents in hippocampal neurons. _J Biol Chem_ 279: 18296-18305, 2004."
+      },
+      {
+        "id": 19,
+        "bbox": {
+          "xmin": 0.07781458465440709,
+          "ymin": 0.8555,
+          "xmax": 0.48913532022828154,
+          "ymax": 0.882
+        },
+        "text": "6. **Baron A, Waldmann R, Lazdunski M.** ASIC-like, proton-activated currents in rat hippocampal neurons. _J Physiol_ 539: 485-494, 2002."
+      },
+      {
+        "id": 20,
+        "bbox": {
+          "xmin": 0.07478402029169308,
+          "ymin": 0.8766,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.9297
+        },
+        "text": "7. **Bassilana F, Champigny G, Waldmann R, de Weille JR, Heurteaux C, Lazdunski M.** The acid-sensitive ionic channel subunit ASIC and the mammalian degenerin MDEG form a heteromultimeric H<sup>+</sup>-gated Na<sup>+</sup> channel with novel properties. _J Biol Chem_ 272: 28819-28822, 1997."
+      },
+      {
+        "id": 21,
+        "bbox": {
+          "xmin": 0.5247705770450222,
+          "ymin": 0.0953,
+          "xmax": 0.9360913126188967,
+          "ymax": 0.1187
+        },
+        "text": "channels in mouse sensory neurons. _Proc Natl Acad Sci USA_ 99: 2338- 2343, 2002."
+      },
+      {
+        "id": 22,
+        "bbox": {
+          "xmin": 0.5105582752060875,
+          "ymin": 0.1195,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.143
+        },
+        "text": "9. **Bolte S, Cordeieres FP.** A guided tour into subcellular colocalization analysis in light microscopy. _J Microsc_ 224: 213-232, 2006."
+      },
+      {
+        "id": 23,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.143,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.1773
+        },
+        "text": "10. **Burnes LA, Kolker SJ, Danielson JF, Walder RY, Sluka KA.** Enhanced muscle fatigue occurs in male but not female ASIC3-/- mice. _Am J Physiol Regul Integr Comp Physiol_ 294: R1347-R1355, 2008."
+      },
+      {
+        "id": 24,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.1711,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.2102
+        },
+        "text": "11. **Canessa CM.** Distribution, subcellular localization and ontogeny of ASIC1 in the mammalian central nervous system. _J Physiol_ 546: 77-87, 2003."
+      },
+      {
+        "id": 25,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.2125,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.2484
+        },
+        "text": "12. **Cho JH, Askwith CC.** Presynaptic release probability is increased in hippocampal neurons from ASIC1 knockout mice. _J Neurophysiol_ 99: 426-441, 2008."
+      },
+      {
+        "id": 26,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.2492,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.2953
+        },
+        "text": "13. **Coryell MW, Ziemann AE, Westmoreland PJ, Haenfler JM, Kurjakovic Z, Zha XM, Price M, Schnizler MK, Wemmie JA.** Targeting ASIC1a reduces innate fear and alters neuronal activity in the fear circuit. _Biol Psychiatry_ 62: 1140-1148, 2007."
+      },
+      {
+        "id": 27,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.2969,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.3305
+        },
+        "text": "14. **Crawley JN.** Behavioral phenotyping of transgenic and knockout mice: experimental design and evaluation of general health, sensory functions, motor abilities, and specific behavioral tests. _Brain Res_ 835: 18-26, 1999."
+      },
+      {
+        "id": 28,
+        "bbox": {
+          "xmin": 0.5043926442612555,
+          "ymin": 0.3312,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.3656
+        },
+        "text": "15. De Becker P, Roeykens J, Reynders M, McGregor N, De Meirleir K.** Exercise capacity in chronic fatigue syndrome. _Arch Intern Med_ 160: 3270-3277, 2000."
+      },
+      {
+        "id": 29,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.3672,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.4016
+        },
+        "text": "16. **Donier E, Rugiero F, Jacob C, Wood JN.** Regulation of ASIC activity by ASIC4--new insights into ASIC channel function revealed by a yeast two-hybrid assay. _Eur J Neurosci_ 28: 74-86, 2008."
+      },
+      {
+        "id": 30,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.4023,
+          "xmax": 0.9330607482561826,
+          "ymax": 0.4367
+        },
+        "text": "17. **Depetris RS, Nudler SI, Uchitel OD, Urbano FJ.** Altered synaptic synchrony in motor nerve terminals lacking P/Q-calcium channels. _Synapse_ 62: 466-471, 2008."
+      },
+      {
+        "id": 31,
+        "bbox": {
+          "xmin": 0.508468230818009,
+          "ymin": 0.4391,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.4828
+        },
+        "text": "18. **Dube GR, Lehto SG, Breese NM, Baker SJ, Wang X, Matulenko MA, Honore P, Stewart AO, Moreland RB, Brioni JD.** Electrophysiological and in vivo characterization of A-317567, a novel blocker of acid sensing ion channels. _Pain_ 117: 88-96, 2005."
+      },
+      {
+        "id": 32,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.4836,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.5227
+        },
+        "text": "19. **Escoubas P, De Weille JR, Lecoq A, Diochot S, Waldmann R, Champigny G, Moinier D, Menez A, Lazdunski M.** Isolation of a tarantula toxin specific for a class of proton-gated Na<sup>+</sup> channels. _J Biol Chem_ 275: 25116-25121, 2000."
+      },
+      {
+        "id": 33,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.5234,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.5422
+        },
+        "text": "20. **Fitts RH.** Cellular mechanisms of fatigue. _Physiol Rev_ 74: 49-74, 1994."
+      },
+      {
+        "id": 34,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.5437,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.5813
+        },
+        "text": "21. **Garcia-Anoveros J, Derfler B, Neville-Golden J, Hyman BT, Corey DP.** BNaC1 and BNaC2 constitute a new family of human neuronal sodium channels related to degenerins and epithelial sodium channels. _Proc Natl Acad Sci USA_ 94: 1459-1464, 1997."
+      },
+      {
+        "id": 35,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.5828,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.6164
+        },
+        "text": "22. **Gao J, Duan B, Wang DG, Deng XH, Zhang GY, Xu L, Xu TL.** Coupling between NMDA receptor and acid-sensing ion channel contributes to ischemic neuronal death. _Neuron_ 48: 635-646, 2005."
+      },
+      {
+        "id": 36,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.6164,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.6508
+        },
+        "text": "22. **Gitterman DP, Wilson J, Randall AD.** Functional properties and pharmacological inhibition of ASIC channels in the human SJ-RH30 skeletal muscle cell line. _J Physiol_ 562: 759-769, 2005."
+      },
+      {
+        "id": 37,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.6523,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.6852
+        },
+        "text": "24. **H\u00e4kkinen K.** Neuromuscular fatigue and recovery in male and female athletes during heavy resistance exercise. _Int J Sports Med_ 14: 53-59, 1993."
+      },
+      {
+        "id": 38,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.6859,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.7109
+        },
+        "text": "25. **Hicks AL, Kent-Braun J, Ditor DS.** Sex differences in human skeletal muscle fatigue. _Exerc Sport Sci Rev_ 29: 109-112, 2001."
+      },
+      {
+        "id": 39,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.7109,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.7453
+        },
+        "text": "26. **Hubbard Jl, Jones SF, Landau EM.** On the mechanism by which calcium and magnesium affect the spontaneous release of transmitter from mammalian motor nerve terminals. _J Physiol_ 194: 355-380, 1968."
+      },
+      {
+        "id": 40,
+        "bbox": {
+          "xmin": 0.9534386810399492,
+          "ymin": 0.7453,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.7695
+        },
+        "text": "27. **Juel C.** Muscle pH regulation: role of training. _Acta Physiol Scand_ 162: 359-366, 1998."
+      },
+      {
+        "id": 41,
+        "bbox": {
+          "xmin": 0.9544837032339886,
+          "ymin": 0.7695,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.8047
+        },
+        "text": "28. **Kadetoff D, Kosek E.** The effects of static muscular contraction on blood pressure, heart rate, pain ratings and pressure pain thresholds in healthy individuals and patients with fibromyalgia. _Eur J Pain_ 11: 39-47, 2007."
+      },
+      {
+        "id": 42,
+        "bbox": {
+          "xmin": 0.49519644895370957,
+          "ymin": 0.8063,
+          "xmax": 0.9340012682308181,
+          "ymax": 0.8375
+        },
+        "text": "29. **Kellenberger S, Schild L.** Epithelial sodium channel/degenerin family of ion channels: a variety of functions for a shared structure. _Physiol Rev_ 82: 735-767, 2002."
+      },
+      {
+        "id": 43,
+        "bbox": {
+          "xmin": 0.4941514267596702,
+          "ymin": 0.8398,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.8742
+        },
+        "text": "30. **Kent-Braun JA, Ng AV, Doyle JW, Towse TF.** Human skeletal muscle responses vary with age and gender during fatigue due to incremental isometric exercise. _J Appl Physiol_ 93: 1813-1823, 2002."
+      },
+      {
+        "id": 44,
+        "bbox": {
+          "xmin": 0.4941514267596702,
+          "ymin": 0.875,
+          "xmax": 0.9330607482561826,
+          "ymax": 0.9094
+        },
+        "text": "31. **Lalo U, Pankratov Y, North RA, Verkhratsky A.** Spontaneous autocrine release of protons activates ASIC-mediated currents in HEK293 cells. _J Cell Physiol_ 212: 473-480, 2007."
+      },
+      {
+        "id": 45,
+        "bbox": {
+          "xmin": 0.9513486366518705,
+          "ymin": 0.9109,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.9422
+        },
+        "text": "32. **Li T, Yang Y, Canessa CM.** Impact of recovery from desensitization on acid-sensing ion channel-1a (ASIC1a) current and response to high frequency stimulation. _J Biol Chem_ 287: 40680-40689, 2012."
+      }
+    ],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.28598300570703866,
+          "ymin": 0.0625,
+          "xmax": 0.9360913126188967,
+          "ymax": 0.0836
+        },
+        "text": "ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS C405"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 46,
+        "bbox": {
+          "xmin": 0.23289587824984148,
+          "ymin": 0.9625,
+          "xmax": 0.7758894102726697,
+          "ymax": 0.9953
+        },
+        "text": "_AJP-Cell Physiol \u2022_ doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-a959c6738db845ae98ccdee2f7c9b441",
+    "object": "chat.completion",
+    "created": 1764782783,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-d4fa5a8a63704fb99e9a1bfa8c70ce84",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.28598300570703866, \"ymin\": 0.0625, \"xmax\": 0.9360913126188967, \"ymax\": 0.0836}, \"text\": \"ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS C405\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.0898, \"xmax\": 0.49007584020291695, \"ymax\": 0.2398}, \"text\": \"syndrome showed a significantly decreased exercise capacity during aerobic exercises using graded increase in workload (15). Our results suggest a new inhibitory role for presynaptic ASIC1a channels, capable of finely tuned neuromuscular transmission in female mice during repetitive high- frequency stimulation. Therefore, abnormally high expression or activation of ASIC1a channels might reduce aerobic capacity of skeletal muscles by excessively inhibiting transmitter release during high-work-load, repetitive muscle exercise. Future experiments are still needed to clarify the physiological role of ASIC1a receptors during fatigue.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.2453, \"xmax\": 0.22474470513633485, \"ymax\": 0.2664}, \"text\": \"## ACKNOWLEDGMENTS\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.2727, \"xmax\": 0.4880902980342422, \"ymax\": 0.3063}, \"text\": \"A part of the data included in this manuscript was collected during experiments that were performed throughout the 2008 and 2009 editions of the MBL Neurobiology summer course (Woods Hole, MA).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07070843373493976, \"ymin\": 0.3063, \"xmax\": 0.4911208623969563, \"ymax\": 0.3289}, \"text\": \"We thank M. E. Martin, R. Fern\\u00e1ndez, and P. Felman for excellent technical and administrative assistance.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07070843373493976, \"ymin\": 0.3305, \"xmax\": 0.4962414711477489, \"ymax\": 0.3641}, \"text\": \"L. E. Gonz\\u00e1lez is currently working as a postdoctoral fellow at Instituto de Investigaciones en Ingenier\\u00eda Gen\\u00e9tica y Biolog\\u00eda Molecular, Consejo Nacional de Investigaciones Cient\\u00edficas y T\\u00e9cnicas, CONICET, Argentina.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.3594, \"xmax\": 0.4921658845909956, \"ymax\": 0.3891}, \"text\": \"Present address for A. Wunsch: Univ. of Washington, Graduate Program in Neurobiology and Behavior, Ferguson Lab, 1900 9th Ave., Seattle, WA 98101.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.3961, \"xmax\": 0.1319467343056436, \"ymax\": 0.4109}, \"text\": \"## GRANTS\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.4148, \"xmax\": 0.4921658845909956, \"ymax\": 0.4867}, \"text\": \"This work was supported by grants from FONCYT-BID 1728 OC. AR. PICT 2008-2019 and FONCYT-BID 1728 OC. AR. PICT 2012-1769 (to F. J. Urbano), Wellcome Trust Grant 068941/Z/02/Z; UBACYT2011-2014 no. 20020100100427; CONICET PIP 2012-2014 112201110100768; FONCYT- BID 1728 OC. AR. PICT 2011 no. 2667 (to O. D. Uchitel), and VA Merit Review (to J. Wemmie).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.4938, \"xmax\": 0.1686270133164236, \"ymax\": 0.5102}, \"text\": \"## DISCLOSURES\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.08084514901712112, \"ymin\": 0.5148, \"xmax\": 0.4921658845909956, \"ymax\": 0.5281}, \"text\": \"No conflicts of interest, financial or otherwise, are declared by the author(s).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.5375, \"xmax\": 0.2512882688649334, \"ymax\": 0.55}, \"text\": \"## AUTHOR CONTRIBUTIONS\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.5531, \"xmax\": 0.4911208623969563, \"ymax\": 0.6602}, \"text\": \"Author contributions: F.J.U. and O.D.U. conception and design of research; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., and L.G.V. performed experiments; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., and L.G.V. analyzed data; F.J.U., L.E.G., N.C., A.W., J.W., and O.D.U. interpreted results of experiments; F.J.U. and C.M.G.-I. prepared figures; F.J.U. drafted manuscript; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., L.G.V., A.W., J.W., and O.D.U. edited and revised manuscript; F.J.U., N.G.L., C.M.G.-I., L.E.G., N.C., L.G.V., A.W., J.W., and O.D.U. mapped results of experiments; F.J.U. and C.M.G.-I. prepared figures; F.J.U. denatured manuscript; F.J.U. toxicity in layer with a virus envelope.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.6656, \"xmax\": 0.16256588459099555, \"ymax\": 0.6789}, \"text\": \"## REFERENCES\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.07478402029169308, \"ymin\": 0.6883, \"xmax\": 0.49519644895370957, \"ymax\": 0.7312}, \"text\": \"1. Abrahammanova G, Dorfman J, Xiao Y, Morad M. Protons enhance the gating kinetics of the \\\\(\\\\alpha\\\\)3/\\\\(\\\\beta\\\\)4 neuronal nicotinic acetylcholine receptor by increasing its apparent affinity to agonists. _Mol Pharmacol_ 61: 369- 378, 2002.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.09411693088142041, \"ymin\": 0.7344, \"xmax\": 0.49519644895370957, \"ymax\": 0.7547}, \"text\": \"2. _Allen DG, Lamb GD, Westerblad H._ Skeletal muscle fatigue: cellular mechanisms. _Physiol Rev_ 88: 287-332, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.10435814838300571, \"ymin\": 0.7492, \"xmax\": 0.49519644895370957, \"ymax\": 0.7953}, \"text\": \"3. **Alvarez de la Rosa D, Krueger SR, Kolar A, Shao D, Fitzmonds RM, Canessa CM.** Distribution, subcellular localization and ontogeny of ASIC1 in the mammalian central nervous system. _J Physiol_ 546: 77-87, 2003.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.11146429930247306, \"ymin\": 0.7945, \"xmax\": 0.49321090678503493, \"ymax\": 0.818}, \"text\": \"4. **Anderson RG, Orci L. A view of acidic intracellular compartments.** _J Cell Biol_ 106: 539-543, 1988.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.07582904248573238, \"ymin\": 0.818, \"xmax\": 0.4880902980342422, \"ymax\": 0.8516}, \"text\": \"5. **Askwith CC, Wemmie JA, Price MP, Rokhlina T, Welsh MJ.** Acid- sensing ion channel 2 (ASIC2) modulates ASIC1 H<sup>+</sup>-activated currents in hippocampal neurons. _J Biol Chem_ 279: 18296-18305, 2004.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.07781458465440709, \"ymin\": 0.8555, \"xmax\": 0.48913532022828154, \"ymax\": 0.882}, \"text\": \"6. **Baron A, Waldmann R, Lazdunski M.** ASIC-like, proton-activated currents in rat hippocampal neurons. _J Physiol_ 539: 485-494, 2002.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.07478402029169308, \"ymin\": 0.8766, \"xmax\": 0.4941514267596702, \"ymax\": 0.9297}, \"text\": \"7. **Bassilana F, Champigny G, Waldmann R, de Weille JR, Heurteaux C, Lazdunski M.** The acid-sensitive ionic channel subunit ASIC and the mammalian degenerin MDEG form a heteromultimeric H<sup>+</sup>-gated Na<sup>+</sup> channel with novel properties. _J Biol Chem_ 272: 28819-28822, 1997.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5247705770450222, \"ymin\": 0.0953, \"xmax\": 0.9360913126188967, \"ymax\": 0.1187}, \"text\": \"channels in mouse sensory neurons. _Proc Natl Acad Sci USA_ 99: 2338- 2343, 2002.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5105582752060875, \"ymin\": 0.1195, \"xmax\": 0.9320157260621433, \"ymax\": 0.143}, \"text\": \"9. **Bolte S, Cordeieres FP.** A guided tour into subcellular colocalization analysis in light microscopy. _J Microsc_ 224: 213-232, 2006.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.143, \"xmax\": 0.9320157260621433, \"ymax\": 0.1773}, \"text\": \"10. **Burnes LA, Kolker SJ, Danielson JF, Walder RY, Sluka KA.** Enhanced muscle fatigue occurs in male but not female ASIC3-/- mice. _Am J Physiol Regul Integr Comp Physiol_ 294: R1347-R1355, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.1711, \"xmax\": 0.9320157260621433, \"ymax\": 0.2102}, \"text\": \"11. **Canessa CM.** Distribution, subcellular localization and ontogeny of ASIC1 in the mammalian central nervous system. _J Physiol_ 546: 77-87, 2003.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.2125, \"xmax\": 0.9320157260621433, \"ymax\": 0.2484}, \"text\": \"12. **Cho JH, Askwith CC.** Presynaptic release probability is increased in hippocampal neurons from ASIC1 knockout mice. _J Neurophysiol_ 99: 426-441, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.2492, \"xmax\": 0.9320157260621433, \"ymax\": 0.2953}, \"text\": \"13. **Coryell MW, Ziemann AE, Westmoreland PJ, Haenfler JM, Kurjakovic Z, Zha XM, Price M, Schnizler MK, Wemmie JA.** Targeting ASIC1a reduces innate fear and alters neuronal activity in the fear circuit. _Biol Psychiatry_ 62: 1140-1148, 2007.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.2969, \"xmax\": 0.9320157260621433, \"ymax\": 0.3305}, \"text\": \"14. **Crawley JN.** Behavioral phenotyping of transgenic and knockout mice: experimental design and evaluation of general health, sensory functions, motor abilities, and specific behavioral tests. _Brain Res_ 835: 18-26, 1999.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5043926442612555, \"ymin\": 0.3312, \"xmax\": 0.9320157260621433, \"ymax\": 0.3656}, \"text\": \"15. De Becker P, Roeykens J, Reynders M, McGregor N, De Meirleir K.** Exercise capacity in chronic fatigue syndrome. _Arch Intern Med_ 160: 3270-3277, 2000.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.3672, \"xmax\": 0.9320157260621433, \"ymax\": 0.4016}, \"text\": \"16. **Donier E, Rugiero F, Jacob C, Wood JN.** Regulation of ASIC activity by ASIC4--new insights into ASIC channel function revealed by a yeast two-hybrid assay. _Eur J Neurosci_ 28: 74-86, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.4023, \"xmax\": 0.9330607482561826, \"ymax\": 0.4367}, \"text\": \"17. **Depetris RS, Nudler SI, Uchitel OD, Urbano FJ.** Altered synaptic synchrony in motor nerve terminals lacking P/Q-calcium channels. _Synapse_ 62: 466-471, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.508468230818009, \"ymin\": 0.4391, \"xmax\": 0.9320157260621433, \"ymax\": 0.4828}, \"text\": \"18. **Dube GR, Lehto SG, Breese NM, Baker SJ, Wang X, Matulenko MA, Honore P, Stewart AO, Moreland RB, Brioni JD.** Electrophysiological and in vivo characterization of A-317567, a novel blocker of acid sensing ion channels. _Pain_ 117: 88-96, 2005.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.4836, \"xmax\": 0.9320157260621433, \"ymax\": 0.5227}, \"text\": \"19. **Escoubas P, De Weille JR, Lecoq A, Diochot S, Waldmann R, Champigny G, Moinier D, Menez A, Lazdunski M.** Isolation of a tarantula toxin specific for a class of proton-gated Na<sup>+</sup> channels. _J Biol Chem_ 275: 25116-25121, 2000.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.5234, \"xmax\": 0.9320157260621433, \"ymax\": 0.5422}, \"text\": \"20. **Fitts RH.** Cellular mechanisms of fatigue. _Physiol Rev_ 74: 49-74, 1994.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.5437, \"xmax\": 0.9320157260621433, \"ymax\": 0.5813}, \"text\": \"21. **Garcia-Anoveros J, Derfler B, Neville-Golden J, Hyman BT, Corey DP.** BNaC1 and BNaC2 constitute a new family of human neuronal sodium channels related to degenerins and epithelial sodium channels. _Proc Natl Acad Sci USA_ 94: 1459-1464, 1997.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.5828, \"xmax\": 0.9320157260621433, \"ymax\": 0.6164}, \"text\": \"22. **Gao J, Duan B, Wang DG, Deng XH, Zhang GY, Xu L, Xu TL.** Coupling between NMDA receptor and acid-sensing ion channel contributes to ischemic neuronal death. _Neuron_ 48: 635-646, 2005.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.6164, \"xmax\": 0.9320157260621433, \"ymax\": 0.6508}, \"text\": \"22. **Gitterman DP, Wilson J, Randall AD.** Functional properties and pharmacological inhibition of ASIC channels in the human SJ-RH30 skeletal muscle cell line. _J Physiol_ 562: 759-769, 2005.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.6523, \"xmax\": 0.9320157260621433, \"ymax\": 0.6852}, \"text\": \"24. **H\\u00e4kkinen K.** Neuromuscular fatigue and recovery in male and female athletes during heavy resistance exercise. _Int J Sports Med_ 14: 53-59, 1993.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.6859, \"xmax\": 0.9320157260621433, \"ymax\": 0.7109}, \"text\": \"25. **Hicks AL, Kent-Braun J, Ditor DS.** Sex differences in human skeletal muscle fatigue. _Exerc Sport Sci Rev_ 29: 109-112, 2001.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.7109, \"xmax\": 0.9320157260621433, \"ymax\": 0.7453}, \"text\": \"26. **Hubbard Jl, Jones SF, Landau EM.** On the mechanism by which calcium and magnesium affect the spontaneous release of transmitter from mammalian motor nerve terminals. _J Physiol_ 194: 355-380, 1968.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.9534386810399492, \"ymin\": 0.7453, \"xmax\": 0.9320157260621433, \"ymax\": 0.7695}, \"text\": \"27. **Juel C.** Muscle pH regulation: role of training. _Acta Physiol Scand_ 162: 359-366, 1998.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.9544837032339886, \"ymin\": 0.7695, \"xmax\": 0.9320157260621433, \"ymax\": 0.8047}, \"text\": \"28. **Kadetoff D, Kosek E.** The effects of static muscular contraction on blood pressure, heart rate, pain ratings and pressure pain thresholds in healthy individuals and patients with fibromyalgia. _Eur J Pain_ 11: 39-47, 2007.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.49519644895370957, \"ymin\": 0.8063, \"xmax\": 0.9340012682308181, \"ymax\": 0.8375}, \"text\": \"29. **Kellenberger S, Schild L.** Epithelial sodium channel/degenerin family of ion channels: a variety of functions for a shared structure. _Physiol Rev_ 82: 735-767, 2002.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.4941514267596702, \"ymin\": 0.8398, \"xmax\": 0.9320157260621433, \"ymax\": 0.8742}, \"text\": \"30. **Kent-Braun JA, Ng AV, Doyle JW, Towse TF.** Human skeletal muscle responses vary with age and gender during fatigue due to incremental isometric exercise. _J Appl Physiol_ 93: 1813-1823, 2002.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.4941514267596702, \"ymin\": 0.875, \"xmax\": 0.9330607482561826, \"ymax\": 0.9094}, \"text\": \"31. **Lalo U, Pankratov Y, North RA, Verkhratsky A.** Spontaneous autocrine release of protons activates ASIC-mediated currents in HEK293 cells. _J Cell Physiol_ 212: 473-480, 2007.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.9513486366518705, \"ymin\": 0.9109, \"xmax\": 0.9299256816740646, \"ymax\": 0.9422}, \"text\": \"32. **Li T, Yang Y, Canessa CM.** Impact of recovery from desensitization on acid-sensing ion channel-1a (ASIC1a) current and response to high frequency stimulation. _J Biol Chem_ 287: 40680-40689, 2012.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.23289587824984148, \"ymin\": 0.9625, \"xmax\": 0.7758894102726697, \"ymax\": 0.9953}, \"text\": \"_AJP-Cell Physiol \\u2022_ doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 3581,
+      "completion_tokens": 3576,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

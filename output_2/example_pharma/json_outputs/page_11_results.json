@@ -1,0 +1,341 @@
+{
+  "page": 11,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_11.png",
+  "status": "success",
+  "element_count": 27,
+  "element_types": {
+    "Page-header": 1,
+    "List-item": 25,
+    "Page-footer": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [],
+    "tables": [],
+    "pictures": [],
+    "captions": [],
+    "formulas": [],
+    "lists": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.0891,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.1336
+        },
+        "text": "33. Light AR, Light AR, Hughen RW, Zhang J, Rainier J, Liu Z, Lee J. Dorsal root ganglion neurons innervating skeletal muscle respond to physiological combinations of protons, ATP, and lactate mediated by ASIC, P2X, and TRPV1. _J Neurophysiol_ 100: 1184-201, 2009."
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.06663284717818643,
+          "ymin": 0.1352,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.1789
+        },
+        "text": "34. Light AR, White AT, Hughen RW, Light KC. Moderate exercise increases expression for sensory, adrenergic, and immune genes in chronic fatigue syndrome patients but not in normal subjects. _J Pain_ 10: 1099- 1112, 2009."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.1805,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.2148
+        },
+        "text": "35. Lilley S, LeTissier P, Robbins J. The discovery and characterization of a proton-gated sodium current in rat retinal ganglion cells. _J Neurosci_ 24: 1013-1022, 2004."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.2156,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.2586
+        },
+        "text": "36. Lingueglia E, de Weille JR, Bassilana F, Heurteaux C, Sakai H, Waldmann R, Lazdunski M. A modulatory subunit of acid sensing ion channels in brain and dorsal root ganglion cells. _J Biol Chem_ 272: 29778-29783, 1997."
+      },
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.07164895370957514,
+          "ymin": 0.2617,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.2836
+        },
+        "text": "37. Maquet D, Croisier JL, Renard C, Crielaard JM. Muscle performance in patients with fibromyalgia. _Joint Bone Spine_ 69: 293-299, 2002."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.2852,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.3164
+        },
+        "text": "38. Meeus M, Nijs J, Meirleir KD. Chronic musculoskeletal pain in patients with the chronic fatigue syndrome: a systematic review. _Eur J Pain_ 11: 377-386, 2006."
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.3187,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.3516
+        },
+        "text": "39. Miesenbock G, De Angelis DA, Rothman JE. Visualizing secretion and synaptic transmission with pH-sensitive green fluorescent proteins. _Nature_ (**_Lond_**): 192-195, 1998."
+      },
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.3531,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.3859
+        },
+        "text": "40. Miller AE, MacDougall JD, Tarnopolsky MA, Sale DG. Gender differences in strength and muscle fiber characteristics. _Eur J Appl Physiol Occup Physiol_ 66: 254-262, 1993."
+      },
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.3875,
+          "xmax": 0.4880902980342422,
+          "ymax": 0.4211
+        },
+        "text": "41. Petroff EY, Price MP, Snitsarev V, Gong H, Korovkina V, Abboud FM, Welsh MJ. Acid-sensing ion channels interact with and inhibit BK K+ channels. _Proc Natl Acad Sci USA_ 105: 3140\u20133144, 2008."
+      },
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.4234,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.4547
+        },
+        "text": "42. Staud R, Robinson ME, Price DD. Isometric exercise has opposite effects on central pain mechanisms in fibromyalgia patients compared to normal controls. _Pain_ 118: 176-184, 2005."
+      },
+      {
+        "id": 11,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.4594,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.4789
+        },
+        "text": "43. Takeuchi A, Takeuchi N. Active phase of frog\u2019s end-plate potential. _J Neurophysiol_ 22: 395-411, 1959."
+      },
+      {
+        "id": 12,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.4797,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.5219
+        },
+        "text": "44. Urbano FJ, Piedras-Renter\u00eda ES, Jun K, Shin HS, Uchitel OD, Tsien RW. Altered properties of quantal neurotransmitter release at endplates of mice lacking P/Q-type Ca2+ channels. _Proc Natl Acad Sci USA_ 100: 3491-3496, 2003."
+      },
+      {
+        "id": 13,
+        "bbox": {
+          "xmin": 0.06558782498414713,
+          "ymin": 0.5266,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.5469
+        },
+        "text": "45. Waldmann R, Champigny G, Volley N, Lauritzen I, Lazdunski M. The mammalian degenerin MDEG, an amiloride-sensitive cation channel"
+      },
+      {
+        "id": 14,
+        "bbox": {
+          "xmin": 0.5319812301838934,
+          "ymin": 0.0891,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.1109
+        },
+        "text": "activated by mutations causing neurodegeneration in _Caenorhabditis elegans. J Biol Chem_ 271: 10433-10436, 1996."
+      },
+      {
+        "id": 15,
+        "bbox": {
+          "xmin": 0.5095132530120482,
+          "ymin": 0.1117,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.1562
+        },
+        "text": "46. Waldmann R, Bassilana F, de Weille J, Champigny G, Heurteaux C, Lazdunski M. Molecular cloning of a non-inactivating proton-gated Na<sup>+</sup> channel specific for sensory neurons. _J Biol Chem_ 272: 20975-20978, 1997."
+      },
+      {
+        "id": 16,
+        "bbox": {
+          "xmin": 0.5105582752060875,
+          "ymin": 0.1594,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.1898
+        },
+        "text": "47. Wemmie JA, Price MP, Welsh MJ. Acid-sensing ion channels: advances, questions and therapeutic opportunities. _Trends Neurosci_ 29: 578-586, 2006."
+      },
+      {
+        "id": 17,
+        "bbox": {
+          "xmin": 0.5095132530120482,
+          "ymin": 0.193,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.2367
+        },
+        "text": "48. West W, Hicks A, Clements L, Dowling J. The relationship between voluntary electromyogram, endurance time and intensity of effort in isometric handgrip exercise. _Eur J Appl Physiol Occup Physiol_ 71: 301-305, 1995."
+      },
+      {
+        "id": 18,
+        "bbox": {
+          "xmin": 0.5074232086239696,
+          "ymin": 0.2445,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.2938
+        },
+        "text": "49. White AT, Light AR, Hughen RW, Vanhaitsma TA, Light KC. Differences in metabolite-detecting, adrenergic, and immune gene expression after moderate exercise in patients with chronic fatigue syndrome, patients with multiple sclerosis, and healthy controls. _Psychosom Med_ 74: 46-54, 2012."
+      },
+      {
+        "id": 19,
+        "bbox": {
+          "xmin": 0.5095132530120482,
+          "ymin": 0.2969,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.3406
+        },
+        "text": "50. Xiong ZG, Zhu XM, Chu XP, Minami M, Hey J, Wei WL, MacDonald JF, Wemmie JA, Price MP, Welsh MJ et al. Neuroprotection in ischemia: blocking calcium-permeable acid-sensing ion channels. _Cell_ 118: 687-698, 2004."
+      },
+      {
+        "id": 20,
+        "bbox": {
+          "xmin": 0.5095132530120482,
+          "ymin": 0.3422,
+          "xmax": 0.92794013950539,
+          "ymax": 0.375
+        },
+        "text": "51. Xiong ZG, Pignataro G, Li M, Chang SY, Simon RP. Acid-sensing ion channels (ASIC) as pharmacological targets for neurodegenerative diseases. _Curr Opin Pharmacol_ 8: 25-32, 2008."
+      },
+      {
+        "id": 21,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.3766,
+          "xmax": 0.92794013950539,
+          "ymax": 0.4094
+        },
+        "text": "52. Yermolaieva O, Leonard AS, Schnizler MK, Abboud FM, Welsh MJ. Extracellular acidosis increases neuronal cell calcium by activating acid- sensing ion channel 1a. _Proc Natl Acad Sci USA_ 101: 6752-6757, 2004."
+      },
+      {
+        "id": 22,
+        "bbox": {
+          "xmin": 0.5074232086239696,
+          "ymin": 0.4117,
+          "xmax": 0.92794013950539,
+          "ymax": 0.4437
+        },
+        "text": "53. Zha XM, Costa V, Harding AM, Reznikov L, Benson CJ, Welsh MJ. ASIC2 subunits target acid-sensing ion channels to the synapse via an association with PSD-95. _J Neurosci_ 29: 8438-8446, 2009."
+      },
+      {
+        "id": 23,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.4461,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.4797
+        },
+        "text": "54. Zhang L, Haraguchi S, Koda T, Hashimoto K, Nakagawara A. Muscle atrophy and motor neuron degeneration in human NEDL1 transgenic mice. _J Biomed Biotechnol_ 2011: 831092, 2011."
+      },
+      {
+        "id": 24,
+        "bbox": {
+          "xmin": 0.508468230818009,
+          "ymin": 0.4797,
+          "xmax": 0.9268951173113507,
+          "ymax": 0.5141
+        },
+        "text": "55. Zhang Z, Nguyen KT, Barrett EF, David G. Vesicular ATPase inserted into the plasma membrane of motor terminals by exocytosis alkalinizes cytosolic pH and facilitates endocytosis. _Neuron_ 68: 1097-1108, 2010."
+      },
+      {
+        "id": 25,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.5148,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.5477
+        },
+        "text": "56. Ziemann AE, Schnizler MK, Albert GW, Severson MA, Howard MA **3rd, Welsh MJ, Wemmie JA**. Seizure termination by acidosis depends on ASIC1a. _Nat Neurosci_ 11: 816-822, 2008."
+      }
+    ],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.06663284717818643,
+          "ymin": 0.0633,
+          "xmax": 0.7187266962587191,
+          "ymax": 0.0805
+        },
+        "text": "C406<br> ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 26,
+        "bbox": {
+          "xmin": 0.22578972733037414,
+          "ymin": 0.9641,
+          "xmax": 0.767738237159163,
+          "ymax": 0.9938
+        },
+        "text": "_AJP-Cell Physiol \u2022_ doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-05159cbd787c48efbe24ed82fdbf23b0",
+    "object": "chat.completion",
+    "created": 1764782791,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-dcce70b89981496baa74320ba55d493f",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.06663284717818643, \"ymin\": 0.0633, \"xmax\": 0.7187266962587191, \"ymax\": 0.0805}, \"text\": \"C406<br> ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.0891, \"xmax\": 0.49321090678503493, \"ymax\": 0.1336}, \"text\": \"33. Light AR, Light AR, Hughen RW, Zhang J, Rainier J, Liu Z, Lee J. Dorsal root ganglion neurons innervating skeletal muscle respond to physiological combinations of protons, ATP, and lactate mediated by ASIC, P2X, and TRPV1. _J Neurophysiol_ 100: 1184-201, 2009.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06663284717818643, \"ymin\": 0.1352, \"xmax\": 0.49321090678503493, \"ymax\": 0.1789}, \"text\": \"34. Light AR, White AT, Hughen RW, Light KC. Moderate exercise increases expression for sensory, adrenergic, and immune genes in chronic fatigue syndrome patients but not in normal subjects. _J Pain_ 10: 1099- 1112, 2009.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.1805, \"xmax\": 0.49321090678503493, \"ymax\": 0.2148}, \"text\": \"35. Lilley S, LeTissier P, Robbins J. The discovery and characterization of a proton-gated sodium current in rat retinal ganglion cells. _J Neurosci_ 24: 1013-1022, 2004.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.2156, \"xmax\": 0.49321090678503493, \"ymax\": 0.2586}, \"text\": \"36. Lingueglia E, de Weille JR, Bassilana F, Heurteaux C, Sakai H, Waldmann R, Lazdunski M. A modulatory subunit of acid sensing ion channels in brain and dorsal root ganglion cells. _J Biol Chem_ 272: 29778-29783, 1997.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.07164895370957514, \"ymin\": 0.2617, \"xmax\": 0.4921658845909956, \"ymax\": 0.2836}, \"text\": \"37. Maquet D, Croisier JL, Renard C, Crielaard JM. Muscle performance in patients with fibromyalgia. _Joint Bone Spine_ 69: 293-299, 2002.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.2852, \"xmax\": 0.49321090678503493, \"ymax\": 0.3164}, \"text\": \"38. Meeus M, Nijs J, Meirleir KD. Chronic musculoskeletal pain in patients with the chronic fatigue syndrome: a systematic review. _Eur J Pain_ 11: 377-386, 2006.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.3187, \"xmax\": 0.4921658845909956, \"ymax\": 0.3516}, \"text\": \"39. Miesenbock G, De Angelis DA, Rothman JE. Visualizing secretion and synaptic transmission with pH-sensitive green fluorescent proteins. _Nature_ (**_Lond_**): 192-195, 1998.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.3531, \"xmax\": 0.4911208623969563, \"ymax\": 0.3859}, \"text\": \"40. Miller AE, MacDougall JD, Tarnopolsky MA, Sale DG. Gender differences in strength and muscle fiber characteristics. _Eur J Appl Physiol Occup Physiol_ 66: 254-262, 1993.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.3875, \"xmax\": 0.4880902980342422, \"ymax\": 0.4211}, \"text\": \"41. Petroff EY, Price MP, Snitsarev V, Gong H, Korovkina V, Abboud FM, Welsh MJ. Acid-sensing ion channels interact with and inhibit BK K+ channels. _Proc Natl Acad Sci USA_ 105: 3140\\u20133144, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.4234, \"xmax\": 0.49321090678503493, \"ymax\": 0.4547}, \"text\": \"42. Staud R, Robinson ME, Price DD. Isometric exercise has opposite effects on central pain mechanisms in fibromyalgia patients compared to normal controls. _Pain_ 118: 176-184, 2005.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.4594, \"xmax\": 0.49321090678503493, \"ymax\": 0.4789}, \"text\": \"43. Takeuchi A, Takeuchi N. Active phase of frog\\u2019s end-plate potential. _J Neurophysiol_ 22: 395-411, 1959.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.4797, \"xmax\": 0.4921658845909956, \"ymax\": 0.5219}, \"text\": \"44. Urbano FJ, Piedras-Renter\\u00eda ES, Jun K, Shin HS, Uchitel OD, Tsien RW. Altered properties of quantal neurotransmitter release at endplates of mice lacking P/Q-type Ca2+ channels. _Proc Natl Acad Sci USA_ 100: 3491-3496, 2003.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.06558782498414713, \"ymin\": 0.5266, \"xmax\": 0.4921658845909956, \"ymax\": 0.5469}, \"text\": \"45. Waldmann R, Champigny G, Volley N, Lauritzen I, Lazdunski M. The mammalian degenerin MDEG, an amiloride-sensitive cation channel\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5319812301838934, \"ymin\": 0.0891, \"xmax\": 0.9299256816740646, \"ymax\": 0.1109}, \"text\": \"activated by mutations causing neurodegeneration in _Caenorhabditis elegans. J Biol Chem_ 271: 10433-10436, 1996.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5095132530120482, \"ymin\": 0.1117, \"xmax\": 0.9299256816740646, \"ymax\": 0.1562}, \"text\": \"46. Waldmann R, Bassilana F, de Weille J, Champigny G, Heurteaux C, Lazdunski M. Molecular cloning of a non-inactivating proton-gated Na<sup>+</sup> channel specific for sensory neurons. _J Biol Chem_ 272: 20975-20978, 1997.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5105582752060875, \"ymin\": 0.1594, \"xmax\": 0.9289851616994294, \"ymax\": 0.1898}, \"text\": \"47. Wemmie JA, Price MP, Welsh MJ. Acid-sensing ion channels: advances, questions and therapeutic opportunities. _Trends Neurosci_ 29: 578-586, 2006.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5095132530120482, \"ymin\": 0.193, \"xmax\": 0.9309707038681041, \"ymax\": 0.2367}, \"text\": \"48. West W, Hicks A, Clements L, Dowling J. The relationship between voluntary electromyogram, endurance time and intensity of effort in isometric handgrip exercise. _Eur J Appl Physiol Occup Physiol_ 71: 301-305, 1995.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5074232086239696, \"ymin\": 0.2445, \"xmax\": 0.9309707038681041, \"ymax\": 0.2938}, \"text\": \"49. White AT, Light AR, Hughen RW, Vanhaitsma TA, Light KC. Differences in metabolite-detecting, adrenergic, and immune gene expression after moderate exercise in patients with chronic fatigue syndrome, patients with multiple sclerosis, and healthy controls. _Psychosom Med_ 74: 46-54, 2012.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5095132530120482, \"ymin\": 0.2969, \"xmax\": 0.9299256816740646, \"ymax\": 0.3406}, \"text\": \"50. Xiong ZG, Zhu XM, Chu XP, Minami M, Hey J, Wei WL, MacDonald JF, Wemmie JA, Price MP, Welsh MJ et al. Neuroprotection in ischemia: blocking calcium-permeable acid-sensing ion channels. _Cell_ 118: 687-698, 2004.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5095132530120482, \"ymin\": 0.3422, \"xmax\": 0.92794013950539, \"ymax\": 0.375}, \"text\": \"51. Xiong ZG, Pignataro G, Li M, Chang SY, Simon RP. Acid-sensing ion channels (ASIC) as pharmacological targets for neurodegenerative diseases. _Curr Opin Pharmacol_ 8: 25-32, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.3766, \"xmax\": 0.92794013950539, \"ymax\": 0.4094}, \"text\": \"52. Yermolaieva O, Leonard AS, Schnizler MK, Abboud FM, Welsh MJ. Extracellular acidosis increases neuronal cell calcium by activating acid- sensing ion channel 1a. _Proc Natl Acad Sci USA_ 101: 6752-6757, 2004.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5074232086239696, \"ymin\": 0.4117, \"xmax\": 0.92794013950539, \"ymax\": 0.4437}, \"text\": \"53. Zha XM, Costa V, Harding AM, Reznikov L, Benson CJ, Welsh MJ. ASIC2 subunits target acid-sensing ion channels to the synapse via an association with PSD-95. _J Neurosci_ 29: 8438-8446, 2009.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.4461, \"xmax\": 0.9289851616994294, \"ymax\": 0.4797}, \"text\": \"54. Zhang L, Haraguchi S, Koda T, Hashimoto K, Nakagawara A. Muscle atrophy and motor neuron degeneration in human NEDL1 transgenic mice. _J Biomed Biotechnol_ 2011: 831092, 2011.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.508468230818009, \"ymin\": 0.4797, \"xmax\": 0.9268951173113507, \"ymax\": 0.5141}, \"text\": \"55. Zhang Z, Nguyen KT, Barrett EF, David G. Vesicular ATPase inserted into the plasma membrane of motor terminals by exocytosis alkalinizes cytosolic pH and facilitates endocytosis. _Neuron_ 68: 1097-1108, 2010.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.5148, \"xmax\": 0.9289851616994294, \"ymax\": 0.5477}, \"text\": \"56. Ziemann AE, Schnizler MK, Albert GW, Severson MA, Howard MA **3rd, Welsh MJ, Wemmie JA**. Seizure termination by acidosis depends on ASIC1a. _Nat Neurosci_ 11: 816-822, 2008.\", \"type\": \"List-item\"}, {\"bbox\": {\"xmin\": 0.22578972733037414, \"ymin\": 0.9641, \"xmax\": 0.767738237159163, \"ymax\": 0.9938}, \"text\": \"_AJP-Cell Physiol \\u2022_ doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 1984,
+      "completion_tokens": 1979,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

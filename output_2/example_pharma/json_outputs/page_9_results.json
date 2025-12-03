@@ -1,0 +1,177 @@
+{
+  "page": 9,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_9.png",
+  "status": "success",
+  "element_count": 10,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 6,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.0859,
+          "xmax": 0.4880902980342422,
+          "ymax": 0.1445
+        },
+        "text": "effect, in such a way that pharmacological (i.e., using 10 nM psalmotoxin-1) and genetic (i.e., using ASIC1a<sup>-/-</sup> mice) disruption of ASIC1a resulted in an enhancement of synaptic activity at MNTs."
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.06663284717818643,
+          "ymin": 0.1445,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.2703
+        },
+        "text": "Absence of immunocytochemical colocalization observed using ASIC1-antiserum in ASIC1a<sup>-/-</sup> mice (quantified using both Manders\u2019 and Pearson\u2019s coefficients) plus the similarity of results when comparing psalmotoxin-1 (10 nM) and ASIC1a<sup>-/-</sup> conditions on our presynaptically related observations (i.e., changes in MEPP frequency and enhanced facilitation during high-frequency stimulation) strongly suggest the presence of homomeric ASIC1a channels on presynaptic sites of levator auris longus MNTs from female mice."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.06663284717818643,
+          "ymin": 0.2719,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.5664
+        },
+        "text": "During repetitive synaptic activity, presynaptic motor nerve terminals from levator auris longus muscles are known to dynamically change its intracellular pH from an initial Ca<sup>2+</sup>- dependent acidification to a long-lasting alkalization (55). Importantly, intracellular alkalization is achieved after vesicular ATPase is incorporated into plasma membrane during massive vesicular fusion (55). Consequently, a massive extrusion of H<sup>+</sup> to the synaptic cleft can be expected to last for a few seconds. This acidification window is sufficient to allow ASIC1a channels to open, having an impact on motor nerve transmitter release prior to desensitization (32). In our experiments, extracellular acidification was most likely to be exacerbated during the use of the low-buffer-capability saline solution composed by 0.8mM HEPES. In agreement with this hypothesis, increasing HEPES concentration (up to 10 mM) could abolish the acidification of the neuromuscular cleft, thus preventing the activation of ASIC1a channels which would induce the neurotransmitter release facilitation observed during 75-Hz train stimulation (Fig. 6). Furthermore, when acid saline solutions were locally applied, ASIC1a-mediated effects were reproduced in wild type but not in ASIC1a<sup>-/-</sup> mice."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.5648,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.95
+        },
+        "text": "ASIC-mediated currents have been extensively described using extracellular local application of acid solutions in neuronal cultures (4, 6, 8, 12, 32, 35, 36). Although presynaptic MNTs cannot be accessed using patch electrodes, our experiments using locally applied \"puffs\" on visually selected superficial MNTs showed clear alterations at both spontaneous (MEPP) and nerve-evoked (20-Hz paired-pulse stimulation) neuromuscular transmission from wild-type but not ASIC1a<sup>-/-</sup> mice. Both parameters are classically known to be dependent on presynaptic mechanisms, directly suggesting the presence of presynaptic ASIC1a channels. The fact that at low-frequency stimulation, quantal content values were increased in the ASIC1a<sup>-/-</sup> mice could suggest the existence of a basal concentration of protons at the neuromuscular synaptic cleft resulting from the spontaneous release of synaptic vesicles. Such \"autocrine\" protons release was previously demonstrated in HEK293 cells (31). In addition, the clear reduction in MEPP amplitudes also suggested postsynaptic alterations during local acid application. Since postsynaptic effects of H<sup>+</sup> have been associated to a speeding up of decay times of nicotinic acetylcholine receptors (1), we studied the effect of local acidification during miniature end-plate currents (MEPC) recorded using two-electrode voltage clamp (43). MEPC amplitudes were reduced in the presence of a pH = 6.0 acid saline solution and presented significantly faster decay times compared with physiological pH = 7.4 (Fig. 7). Therefore, the [H<sup>+</sup>]-dependent amplitude reduction observed during local acid applica-"
+      },
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.718,
+          "xmax": 0.9258500951173113,
+          "ymax": 0.7898
+        },
+        "text": "tion was related to nicotinic AChR conformational changes. Nevertheless, changes in postsynaptic input resistance related to the opening of ASIC-3 channels known to be expressed on muscle cells (23) could also be responsible for the observed reduction in MEPP amplitudes during local acidification."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.5024071020925809,
+          "ymin": 0.7906,
+          "xmax": 0.92794013950539,
+          "ymax": 0.95
+        },
+        "text": "Muscle fatigue is associated with a number of clinical diseases, including chronic pain conditions, such as chronic fatigue syndrome and fibromyalgia (15, 28, 37, 38, 42). After 25 min of moderate exercise, chronic fatigue syndrome human patients (even with comorbid fibromyalgia), but not healthy controls, showed increased expression of ASIC3 receptors that detect muscle metabolites (34, 49). Gene expression changes might begin as soon as half an hour later and persist for 48 h after the exercise task correlating significantly with postexercise increment in severity of mental fatigue, physical fatigue, and pain (34). Female patients suffering from chronic fatigue"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.0867,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.5125
+        },
+        "ocr_text": "A Before puff (pH=7.4) During puff (pH=6.0) P ~ -60 mV -60 mV Holding 10 nA 15 ms B\n100 Before puff (pH=7.4) During puff (pH=6.0) 75 Number of MEPC 50 25 0\n0 2\n4 MEPC amplitudes 46 8\n10 12 14 P=0.005 C\n0.9 T\n0.7 0.5 MEPC decay (tau, ms) 0.3 0.1 pH=7.4 pH=6.0",
+        "vlm_description": null,
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_9_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.5164,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.6883
+        },
+        "text": "Fig. 7. Postsynaptic nicotinic ACh receptors were blocked during local bathing of MNTs with a pH = 6.0, MES-based saline solution in MNTs from female mice. _A_: representative miniature end-plate currents (MEPC) recorded from a wild-type levator auris longus muscle fiber using the two-electrode voltage clamp technique (TEVC), with a 0.8 mM HEPES-based saline solution in the presence of TTX (\\(\\unknown\\)M). MEPC were recorded from the same muscle fiber at a pH = 7.4 (black lines) and during pressure application of an acid solution (blue lines, pH 6.0, MES-10 mM based modified solution, 6-s-long application). Note how MEPC amplitudes were drastically reduced in the presence of an acid saline solution (_B_), presenting shorter decay times than at pH 7.4 (_C_). _C_: MEPC decay time (\\(\\tau\\)) values were obtained by fitting decay times to single exponentials using Clampit 10 software. A minimum of 30 MEPC were used for each condition. Student\u2019s _t_-test comparison of tau values showed that MEPC at pH = 6.0 had significantly shorter decay times compared with pH = 7.4 (Student\u2019s _t_-test; _P_ = 0.005)."
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.0633,
+          "xmax": 0.7125610653138871,
+          "ymax": 0.0797
+        },
+        "text": "C404 ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.21962409638554217,
+          "ymin": 0.9586,
+          "xmax": 0.7686787571337984,
+          "ymax": 0.9945
+        },
+        "text": "_AJP-Cell Physiol_ \u2022 doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-14bf4e51755b4be5bfd140e5b9d087db",
+    "object": "chat.completion",
+    "created": 1764782777,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-1a041c644c0449b9b9850baf0d34ae0d",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.0633, \"xmax\": 0.7125610653138871, \"ymax\": 0.0797}, \"text\": \"C404 ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.0859, \"xmax\": 0.4880902980342422, \"ymax\": 0.1445}, \"text\": \"effect, in such a way that pharmacological (i.e., using 10 nM psalmotoxin-1) and genetic (i.e., using ASIC1a<sup>-/-</sup> mice) disruption of ASIC1a resulted in an enhancement of synaptic activity at MNTs.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06663284717818643, \"ymin\": 0.1445, \"xmax\": 0.49321090678503493, \"ymax\": 0.2703}, \"text\": \"Absence of immunocytochemical colocalization observed using ASIC1-antiserum in ASIC1a<sup>-/-</sup> mice (quantified using both Manders\\u2019 and Pearson\\u2019s coefficients) plus the similarity of results when comparing psalmotoxin-1 (10 nM) and ASIC1a<sup>-/-</sup> conditions on our presynaptically related observations (i.e., changes in MEPP frequency and enhanced facilitation during high-frequency stimulation) strongly suggest the presence of homomeric ASIC1a channels on presynaptic sites of levator auris longus MNTs from female mice.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06663284717818643, \"ymin\": 0.2719, \"xmax\": 0.4911208623969563, \"ymax\": 0.5664}, \"text\": \"During repetitive synaptic activity, presynaptic motor nerve terminals from levator auris longus muscles are known to dynamically change its intracellular pH from an initial Ca<sup>2+</sup>- dependent acidification to a long-lasting alkalization (55). Importantly, intracellular alkalization is achieved after vesicular ATPase is incorporated into plasma membrane during massive vesicular fusion (55). Consequently, a massive extrusion of H<sup>+</sup> to the synaptic cleft can be expected to last for a few seconds. This acidification window is sufficient to allow ASIC1a channels to open, having an impact on motor nerve transmitter release prior to desensitization (32). In our experiments, extracellular acidification was most likely to be exacerbated during the use of the low-buffer-capability saline solution composed by 0.8mM HEPES. In agreement with this hypothesis, increasing HEPES concentration (up to 10 mM) could abolish the acidification of the neuromuscular cleft, thus preventing the activation of ASIC1a channels which would induce the neurotransmitter release facilitation observed during 75-Hz train stimulation (Fig. 6). Furthermore, when acid saline solutions were locally applied, ASIC1a-mediated effects were reproduced in wild type but not in ASIC1a<sup>-/-</sup> mice.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.5648, \"xmax\": 0.4911208623969563, \"ymax\": 0.95}, \"text\": \"ASIC-mediated currents have been extensively described using extracellular local application of acid solutions in neuronal cultures (4, 6, 8, 12, 32, 35, 36). Although presynaptic MNTs cannot be accessed using patch electrodes, our experiments using locally applied \\\"puffs\\\" on visually selected superficial MNTs showed clear alterations at both spontaneous (MEPP) and nerve-evoked (20-Hz paired-pulse stimulation) neuromuscular transmission from wild-type but not ASIC1a<sup>-/-</sup> mice. Both parameters are classically known to be dependent on presynaptic mechanisms, directly suggesting the presence of presynaptic ASIC1a channels. The fact that at low-frequency stimulation, quantal content values were increased in the ASIC1a<sup>-/-</sup> mice could suggest the existence of a basal concentration of protons at the neuromuscular synaptic cleft resulting from the spontaneous release of synaptic vesicles. Such \\\"autocrine\\\" protons release was previously demonstrated in HEK293 cells (31). In addition, the clear reduction in MEPP amplitudes also suggested postsynaptic alterations during local acid application. Since postsynaptic effects of H<sup>+</sup> have been associated to a speeding up of decay times of nicotinic acetylcholine receptors (1), we studied the effect of local acidification during miniature end-plate currents (MEPC) recorded using two-electrode voltage clamp (43). MEPC amplitudes were reduced in the presence of a pH = 6.0 acid saline solution and presented significantly faster decay times compared with physiological pH = 7.4 (Fig. 7). Therefore, the [H<sup>+</sup>]-dependent amplitude reduction observed during local acid applica-\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.718, \"xmax\": 0.9258500951173113, \"ymax\": 0.7898}, \"text\": \"tion was related to nicotinic AChR conformational changes. Nevertheless, changes in postsynaptic input resistance related to the opening of ASIC-3 channels known to be expressed on muscle cells (23) could also be responsible for the observed reduction in MEPP amplitudes during local acidification.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5024071020925809, \"ymin\": 0.7906, \"xmax\": 0.92794013950539, \"ymax\": 0.95}, \"text\": \"Muscle fatigue is associated with a number of clinical diseases, including chronic pain conditions, such as chronic fatigue syndrome and fibromyalgia (15, 28, 37, 38, 42). After 25 min of moderate exercise, chronic fatigue syndrome human patients (even with comorbid fibromyalgia), but not healthy controls, showed increased expression of ASIC3 receptors that detect muscle metabolites (34, 49). Gene expression changes might begin as soon as half an hour later and persist for 48 h after the exercise task correlating significantly with postexercise increment in severity of mental fatigue, physical fatigue, and pain (34). Female patients suffering from chronic fatigue\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.21962409638554217, \"ymin\": 0.9586, \"xmax\": 0.7686787571337984, \"ymax\": 0.9945}, \"text\": \"_AJP-Cell Physiol_ \\u2022 doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.0867, \"xmax\": 0.9289851616994294, \"ymax\": 0.5125}, \"text\": \"A Before puff (pH=7.4) During puff (pH=6.0) P ~ -60 mV -60 mV Holding 10 nA 15 ms B\\n100 Before puff (pH=7.4) During puff (pH=6.0) 75 Number of MEPC 50 25 0\\n0 2\\n4 MEPC amplitudes 46 8\\n10 12 14 P=0.005 C\\n0.9 T\\n0.7 0.5 MEPC decay (tau, ms) 0.3 0.1 pH=7.4 pH=6.0\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.5164, \"xmax\": 0.9309707038681041, \"ymax\": 0.6883}, \"text\": \"Fig. 7. Postsynaptic nicotinic ACh receptors were blocked during local bathing of MNTs with a pH = 6.0, MES-based saline solution in MNTs from female mice. _A_: representative miniature end-plate currents (MEPC) recorded from a wild-type levator auris longus muscle fiber using the two-electrode voltage clamp technique (TEVC), with a 0.8 mM HEPES-based saline solution in the presence of TTX (\\\\(\\\\unknown\\\\)M). MEPC were recorded from the same muscle fiber at a pH = 7.4 (black lines) and during pressure application of an acid solution (blue lines, pH 6.0, MES-10 mM based modified solution, 6-s-long application). Note how MEPC amplitudes were drastically reduced in the presence of an acid saline solution (_B_), presenting shorter decay times than at pH 7.4 (_C_). _C_: MEPC decay time (\\\\(\\\\tau\\\\)) values were obtained by fitting decay times to single exponentials using Clampit 10 software. A minimum of 30 MEPC were used for each condition. Student\\u2019s _t_-test comparison of tau values showed that MEPC at pH = 6.0 had significantly shorter decay times compared with pH = 7.4 (Student\\u2019s _t_-test; _P_ = 0.005).\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 1740,
+      "completion_tokens": 1735,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

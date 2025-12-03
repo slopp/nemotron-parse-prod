@@ -1,0 +1,189 @@
+{
+  "page": 5,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_5.png",
+  "status": "success",
+  "element_count": 11,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 6,
+    "Section-header": 1,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.5074232086239696,
+          "ymin": 0.6773,
+          "xmax": 0.5932195307545973,
+          "ymax": 0.6961
+        },
+        "text": "## DISCUSSION"
+      }
+    ],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.5844,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.6758
+        },
+        "text": "pre- and postsynaptic markers were assayed in combination with polyclonal rabbit anti-ASIC1a antisera (Alexa 488, see MATERIALS AND METHODS). Postsynaptic marker \\(\\alpha\\)-bungarotoxin (rhodamine-conjugated, \\(\\alpha\\)-BgTx-Rd) and presynaptic marker synaptophysin did not colocalize in MnTs from wild type (Manders\u2019 coefficient: 28 \\(\\pm\\) 3%; Pearson\u2019s coefficient: 36 \\(\\pm\\) 4%; _n_=33 MnTs)."
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.6781,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.9008
+        },
+        "text": "The postsynaptic marker \\(\\alpha\\)-bungarotoxin (rhodamine-conjugated, \\(\\alpha\\)-BgTx-Rd) immunostained MnTs from both wild-type and ASIC1a <sup>-/-</sup> mice. However, the rabbit anti-ASIC1a antisera signal was only detected in the wild-type mice (Fig. 5_A_). The presynaptic marker synaptophysin appeared to colocalize with ASIC1a antisera in wild-type mice (Fig. 5_B_). ASIC1a <sup>-/-</sup> signal was absent in MnTs identified by synaptophysin in the ASIC1a <sup>-/-</sup> MnTs (Fig. 5_B_). Average colocalization Manders\u2019 coefficient was significantly higher for presynaptic areas immunostained with synaptophysin (69 \\(\\pm\\) 5%; _n_=30 MnTs) than for postsynaptic \\(\\alpha\\)-BgTx-Rd (25 \\(\\pm\\) 4%; _n_=14 MnTs) (Fig. 5_C_, Student\u2019s _t_-test, _P\\<_0.001). In addition, Pearson\u2019s coefficient also showed higher colocalization of synaptophysin with ASIC1a antisera in wild-type mice (50 \\(\\pm\\) 3%; _n_=30 MnTs) compared with \\(\\alpha\\)-BgTx-Rd (30 \\(\\pm\\) 6%; _n_=14 MnTs; Student\u2019s _t_-test, _P\\<_0.001)."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.9039,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.9508
+        },
+        "text": "In summary, our results suggest that ASIC1a channels can modulate neuromuscular performance during wire hanging behavioral tests in females, and localized presynaptic at"
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.582,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.6656
+        },
+        "text": "mouse MnTs. The absence of MnTs immunostaining by ASIC1-antiera on ASIC1a <sup>-/-</sup> muscles together with the great impact of psalmotoxin-1 (10 nM) on wild-type spontaneous and evoked transmitter release, suggest that ASIC1a channels located at mice MnTs are composed by homomeric ASIC1a subunits."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.5043926442612555,
+          "ymin": 0.7047,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.8742
+        },
+        "text": "From our results, the following findings can be stated. _1_) ASIC1a <sup>-/-</sup> female mice were weaker than female wild type, presenting shorter times during wire hanging tests. _2_) ASIC1a channels inhibited both spontaneous and nerve- evoked neurotransmitter release (using low and high frequency stimulation), suggesting the presynaptic location of these channels at individual MnTs-ACh releasing sites. _3_) ASIC1a-mediated effects were emulated by extracellular local application of acid saline solutions (pH =6.0; HEPES/ MES-based solution). _4_) Using indirect immunofluorescence we showed the presence of ASIC1a antigens on presynaptic MnTs."
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.5074232086239696,
+          "ymin": 0.8758,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.9516
+        },
+        "text": "Electrophysiological results presented here suggested an inhibitory role of ASIC1a channels. Indeed, the absence of ASIC1a channels from birth (i.e., ASIC1a <sup>-/-</sup> mice) resembled psalmotoxin-1 effects on neuromuscular transmission, suggesting no compensatory effect by other ASIC subunits. We took"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.3962328471781864,
+          "ymin": 0.093,
+          "xmax": 0.9330607482561826,
+          "ymax": 0.5633
+        },
+        "ocr_text": "A Wildtype -70 mV ASIC1a -/- -68 mV Wildtype + Psalmotoxin-1 (10nM) 4 mV 1 s -71 mV B\n* 130 Wildtype (n=8) ASIC1a-/- (n=6) 120 Wildtype +Psalmotoxin-1 (n=55) EPP amplitude ratio [nth stimuli/istt stimulusx100] 110 100 90 80 1\n6 11 16 21 26 31 36 41 46 75 Hz train, # stimuli",
+        "vlm_description": "In the scene, a researcher sits at a sleek lab bench under cool, clinical lighting, their gaze fixed on a tablet displaying a dual-panel figure. Hand 1 (right hand) hovers over the screen, gesturing toward Panel B\u2014a scatter plot showing three groups labeled \"Wildtype,\" \"ASIC1a-/-,\" and \"Wildtype + Psalmotoxin-1.\" The plot\u2019s y-axis is labeled \"EPP amplitude ratio [100\u00d7],\" while the x-axis tracks \"75 Hz train, # stimuli.\" Circles represent Wildtype, open circles ASIC1a-/-., and black triangles with connecting lines indicate the Psalmotoxin-1 group. A trend line steeper descent is visible in the ASIC1a-/- group, contrasted by partial recovery in the third group. The table\u2019s bottom edge shows a dashed line with an asterisk (*), and labels for \"Wildtype (n=8)\" and \"ASIC1a-/- (n=6)\" hang near the circles. Panel A\u2019s EEG graphs are mirrored above Panel B, with annotated waveforms tracking neuronal responses at -70 mV and -68 mV. A narrow legend explains: black circles = Wildtype (n=8), white circles = ASIC1a-/- (n=6), and triangles = Wildtype + Psalmotoxin-1 (n=5). Small text boxes on the graphs note statistical significance (p < 0.05). The tablet\u2019s screen glows faintly against a backdrop of clustered notebooks, a coffee mug, and a framed poster of the same figure, reinforcing the lab\u2019s focus on synaptic electrophysiology. In Hand 2 (left hand), the researcher holds a stylus, poised to annotate trend lines or highlight discrepancies between waveforms, their posture suggesting contemplation of the ASIC1a-/- phenotype\u2019s muted calcium current effects. The scene blends cutting-edge science with a quiet, focused atmosphere.",
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_5_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.06558782498414713,
+          "ymin": 0.175,
+          "xmax": 0.3900672162333545,
+          "ymax": 0.482
+        },
+        "text": "Fig. 3. ASIC1a channels reduced neuromuscular transmission during 75 Hz/5 s stimulation train in motor nerve terminals of female mice. _A_: representative intracellular recordings of EPP are shown during nerve stimulation at 75 Hz (5 s long, 375 stimuli) using 0.8 mM HEPES/2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] + 10 \\(\\mu\\)M \\(\\mu\\)-conotoxin GIIB saline solution. EPP facilitate during the first stimuli and then undergo depression until a steady state was reached (top trace, wild type). Interestingly, EPP from ASIC1a <sup>-/-</sup> female mice (mid trace) and female wild type + psalmotoxin 1 (10 nM; bottom trace) presented greater initial facilitation compared with those from wild-type female mice (top trace). _B_: average EPP amplitude ratio [(_n_th stimuli amplitude/1st stimulus amplitude) \\(\\times\\) 100] of the initial 50 stimuli shown in _A_ for levator auris longus MnTs from wild type (filled circles, _n_=8 MnTs), ASIC1a <sup>-/-</sup> (open circles, _n_=6 MnTs), and wild type + psalmotoxin-1 (10 nM; filled triangles, _n_=5 MnTs). Wild-type ratios were significantly smaller than both wild-type + psalmoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> ones [one-way ANOVA, _F_(2,87)=4.3; wild type vs. ASIC1a <sup>-/-</sup>, wild type + psalmotoxin-1 (10 nM), Bonferroni post hoc test, _P_=0.016]. Wild-type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> ratios were not significantly different (Bonferroni post hoc test, _P_=1.0). \\*_P\\<_0.05 comparing wild-type with ASIC1a <sup>-/-</sup> and wild-type + psalmotoxin-1 ratios."
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.0688,
+          "xmax": 0.7064999365884591,
+          "ymax": 0.0875
+        },
+        "text": "C400 ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.22882029169308815,
+          "ymin": 0.9609,
+          "xmax": 0.7697237793278376,
+          "ymax": 0.9945
+        },
+        "text": "_AJP-Cell Physiol \u2022_ doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-41721aad606147f18d84e697f56fa541",
+    "object": "chat.completion",
+    "created": 1764782715,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-bc2208da1e5349c4982a38c897e238db",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.0688, \"xmax\": 0.7064999365884591, \"ymax\": 0.0875}, \"text\": \"C400 ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.5844, \"xmax\": 0.4941514267596702, \"ymax\": 0.6758}, \"text\": \"pre- and postsynaptic markers were assayed in combination with polyclonal rabbit anti-ASIC1a antisera (Alexa 488, see MATERIALS AND METHODS). Postsynaptic marker \\\\(\\\\alpha\\\\)-bungarotoxin (rhodamine-conjugated, \\\\(\\\\alpha\\\\)-BgTx-Rd) and presynaptic marker synaptophysin did not colocalize in MnTs from wild type (Manders\\u2019 coefficient: 28 \\\\(\\\\pm\\\\) 3%; Pearson\\u2019s coefficient: 36 \\\\(\\\\pm\\\\) 4%; _n_=33 MnTs).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.6781, \"xmax\": 0.4941514267596702, \"ymax\": 0.9008}, \"text\": \"The postsynaptic marker \\\\(\\\\alpha\\\\)-bungarotoxin (rhodamine-conjugated, \\\\(\\\\alpha\\\\)-BgTx-Rd) immunostained MnTs from both wild-type and ASIC1a <sup>-/-</sup> mice. However, the rabbit anti-ASIC1a antisera signal was only detected in the wild-type mice (Fig. 5_A_). The presynaptic marker synaptophysin appeared to colocalize with ASIC1a antisera in wild-type mice (Fig. 5_B_). ASIC1a <sup>-/-</sup> signal was absent in MnTs identified by synaptophysin in the ASIC1a <sup>-/-</sup> MnTs (Fig. 5_B_). Average colocalization Manders\\u2019 coefficient was significantly higher for presynaptic areas immunostained with synaptophysin (69 \\\\(\\\\pm\\\\) 5%; _n_=30 MnTs) than for postsynaptic \\\\(\\\\alpha\\\\)-BgTx-Rd (25 \\\\(\\\\pm\\\\) 4%; _n_=14 MnTs) (Fig. 5_C_, Student\\u2019s _t_-test, _P\\\\<_0.001). In addition, Pearson\\u2019s coefficient also showed higher colocalization of synaptophysin with ASIC1a antisera in wild-type mice (50 \\\\(\\\\pm\\\\) 3%; _n_=30 MnTs) compared with \\\\(\\\\alpha\\\\)-BgTx-Rd (30 \\\\(\\\\pm\\\\) 6%; _n_=14 MnTs; Student\\u2019s _t_-test, _P\\\\<_0.001).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.9039, \"xmax\": 0.4911208623969563, \"ymax\": 0.9508}, \"text\": \"In summary, our results suggest that ASIC1a channels can modulate neuromuscular performance during wire hanging behavioral tests in females, and localized presynaptic at\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.582, \"xmax\": 0.9309707038681041, \"ymax\": 0.6656}, \"text\": \"mouse MnTs. The absence of MnTs immunostaining by ASIC1-antiera on ASIC1a <sup>-/-</sup> muscles together with the great impact of psalmotoxin-1 (10 nM) on wild-type spontaneous and evoked transmitter release, suggest that ASIC1a channels located at mice MnTs are composed by homomeric ASIC1a subunits.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5074232086239696, \"ymin\": 0.6773, \"xmax\": 0.5932195307545973, \"ymax\": 0.6961}, \"text\": \"## DISCUSSION\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.5043926442612555, \"ymin\": 0.7047, \"xmax\": 0.9309707038681041, \"ymax\": 0.8742}, \"text\": \"From our results, the following findings can be stated. _1_) ASIC1a <sup>-/-</sup> female mice were weaker than female wild type, presenting shorter times during wire hanging tests. _2_) ASIC1a channels inhibited both spontaneous and nerve- evoked neurotransmitter release (using low and high frequency stimulation), suggesting the presynaptic location of these channels at individual MnTs-ACh releasing sites. _3_) ASIC1a-mediated effects were emulated by extracellular local application of acid saline solutions (pH =6.0; HEPES/ MES-based solution). _4_) Using indirect immunofluorescence we showed the presence of ASIC1a antigens on presynaptic MnTs.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5074232086239696, \"ymin\": 0.8758, \"xmax\": 0.9309707038681041, \"ymax\": 0.9516}, \"text\": \"Electrophysiological results presented here suggested an inhibitory role of ASIC1a channels. Indeed, the absence of ASIC1a channels from birth (i.e., ASIC1a <sup>-/-</sup> mice) resembled psalmotoxin-1 effects on neuromuscular transmission, suggesting no compensatory effect by other ASIC subunits. We took\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.22882029169308815, \"ymin\": 0.9609, \"xmax\": 0.7697237793278376, \"ymax\": 0.9945}, \"text\": \"_AJP-Cell Physiol \\u2022_ doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.3962328471781864, \"ymin\": 0.093, \"xmax\": 0.9330607482561826, \"ymax\": 0.5633}, \"text\": \"A Wildtype -70 mV ASIC1a -/- -68 mV Wildtype + Psalmotoxin-1 (10nM) 4 mV 1 s -71 mV B\\n* 130 Wildtype (n=8) ASIC1a-/- (n=6) 120 Wildtype +Psalmotoxin-1 (n=55) EPP amplitude ratio [nth stimuli/istt stimulusx100] 110 100 90 80 1\\n6 11 16 21 26 31 36 41 46 75 Hz train, # stimuli\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.06558782498414713, \"ymin\": 0.175, \"xmax\": 0.3900672162333545, \"ymax\": 0.482}, \"text\": \"Fig. 3. ASIC1a channels reduced neuromuscular transmission during 75 Hz/5 s stimulation train in motor nerve terminals of female mice. _A_: representative intracellular recordings of EPP are shown during nerve stimulation at 75 Hz (5 s long, 375 stimuli) using 0.8 mM HEPES/2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] + 10 \\\\(\\\\mu\\\\)M \\\\(\\\\mu\\\\)-conotoxin GIIB saline solution. EPP facilitate during the first stimuli and then undergo depression until a steady state was reached (top trace, wild type). Interestingly, EPP from ASIC1a <sup>-/-</sup> female mice (mid trace) and female wild type + psalmotoxin 1 (10 nM; bottom trace) presented greater initial facilitation compared with those from wild-type female mice (top trace). _B_: average EPP amplitude ratio [(_n_th stimuli amplitude/1st stimulus amplitude) \\\\(\\\\times\\\\) 100] of the initial 50 stimuli shown in _A_ for levator auris longus MnTs from wild type (filled circles, _n_=8 MnTs), ASIC1a <sup>-/-</sup> (open circles, _n_=6 MnTs), and wild type + psalmotoxin-1 (10 nM; filled triangles, _n_=5 MnTs). Wild-type ratios were significantly smaller than both wild-type + psalmoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> ones [one-way ANOVA, _F_(2,87)=4.3; wild type vs. ASIC1a <sup>-/-</sup>, wild type + psalmotoxin-1 (10 nM), Bonferroni post hoc test, _P_=0.016]. Wild-type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> ratios were not significantly different (Bonferroni post hoc test, _P_=1.0). \\\\*_P\\\\<_0.05 comparing wild-type with ASIC1a <sup>-/-</sup> and wild-type + psalmotoxin-1 ratios.\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 1846,
+      "completion_tokens": 1841,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

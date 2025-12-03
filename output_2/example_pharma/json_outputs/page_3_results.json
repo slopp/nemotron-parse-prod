@@ -1,0 +1,231 @@
+{
+  "page": 3,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_3.png",
+  "status": "success",
+  "element_count": 15,
+  "element_types": {
+    "Page-header": 1,
+    "Formula": 1,
+    "Text": 9,
+    "Section-header": 1,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.07478402029169308,
+          "ymin": 0.3734,
+          "xmax": 0.14521851616994294,
+          "ymax": 0.3875
+        },
+        "text": "## RESULTS"
+      }
+    ],
+    "text_blocks": [
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.07164895370957514,
+          "ymin": 0.1469,
+          "xmax": 0.4962414711477489,
+          "ymax": 0.2047
+        },
+        "text": "with _A<sub>i</sub>_ and _B<sub>i</sub>_ being _channel A_ and _B_ gray values, respectively, and _A<sub>i</sub>, coloc_ being _A<sub>i</sub>_ if _B<sub>i</sub>\\>_background, or 0 if _B<sub>i</sub>_ = background. To strengthen our calculations about localization of ASIC1a channels in MNTs, Pearson\u2019s correlation coefficients (9) were also calculated for the same set of images used for Manders\u2019 coefficients calculations._"
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.07070843373493976,
+          "ymin": 0.2086,
+          "xmax": 0.4962414711477489,
+          "ymax": 0.2695
+        },
+        "text": "_Toxin and chemicals, Alpha-bungarotoxin and all salts of analytical grade were purchased from Sigma (St. Louis, MO), and_ \\(\\mu\\)_-conotoxin_ GIIIB and psalmotoxin-1 were purchased from Alomone Labs (Jerusamen, Israel). Sucrose was purchased from Merck (Darmstadt, Germany)."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.07164895370957514,
+          "ymin": 0.2719,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.3664
+        },
+        "text": "_Data presentation and statistics,_ MEPP were analyzed using Mini Analysis software (Version 6.0.7; Synaptosoft, Chapel Hill, NC; www.synaptosoft.com). The threshold for minidetection was set at threefold the RMS baseline noise. Average data are expressed and plotted as means \\(\\pm\\) standard error of the mean (SE). Statistical significance was determined by using Student\u2019s _t_-test and median tests for unmatched pairs (_P\\<_0.05) or one-way ANOVA (_P\\<_0.05)."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.07164895370957514,
+          "ymin": 0.3961,
+          "xmax": 0.49728649334178815,
+          "ymax": 0.6633
+        },
+        "text": "_Wire hanging times were significantly shorter for female ASIC1a_ -<sup>-/-</sup> _compared with wild-type mice._ Wire hanging test was performed for ASIC1a -<sup>-/-</sup> knockout and wild-type mice. Five trials of experiments were performed; four of them separated by 24 h except for the fifth trial which was separated 72 h apart from the fourth one. Average hanging times normalized according to the animals\u2019 weights are shown in Fig. 1. Wire hanging times were significantly longer for female wild-type (Fig. 1_A_; _n=_6 mice) compared with ASIC1a -<sup>-/-</sup> (Fig. 1_B_; _n=_15 mice) after the second trial (_P\\<_0.05, Bonferroni post hoc test after two-way ANOVA). In contrast, wild-type and ASIC1a -<sup>-/-</sup> male did not differ in their hanging times (_n=_6 and 8 mice, respectively; data not shown). However, wire hanging times were significantly smaller for male wild-type compared with female wild-type mice from T2 to T5 (male wild-type hang times were: T2 = \\(162\\pm 120\\) s; T3= \\(315\\pm 127\\) s; T4 = \\(472\\pm 297\\) s, and T5 = 949 \\(\\pm 337\\) s; _n=_5; Student\u2019s _t_-test, _P\\<_0.05 compared with wild-type female hang times shown on Fig. 1_A_)."
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.07164895370957514,
+          "ymin": 0.6648,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.6922
+        },
+        "text": "These results suggest that at least in females ASIC1a channels are involved in controlling skeletal muscle fatigue."
+      },
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.07269397590361447,
+          "ymin": 0.6937,
+          "xmax": 0.4962414711477489,
+          "ymax": 0.8313
+        },
+        "text": "_ASIC1a channels presynaptically control transmitter release at MNTs._ We studied synaptic transmission using MNTs from levator auris longus skeletal muscle. Miniature end-plate potential (MEPP) frequencies, a presynaptically dependent parameter of MNTs, were measured by intracellular recordings of levator auris longus muscle fibers submerged in a 0.8 mM HEPES (2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>]) saline solution. MEPP frequencies from both males and female mice were recorded from wild-type, wild-type + psalmotoxin-1 (10 nM) and ASIC1a -<sup>-/-</sup> MNTs."
+      },
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.07070843373493976,
+          "ymin": 0.832,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.9469
+        },
+        "text": "In female mice, MEPP frequencies in ASIC1a -<sup>-/-</sup> mice were significantly higher than in wild type (Bonferroni post hoc test, _P=_0.01, Fig. 2_A_, _left_). Furthermore, in wild-type MNTs treated with psalmotoxin-1 (10 nM; _n=_21 MNTs) MEPP frequencies were also higher compared with both control wild-type (_n=_16 MNTs) and ASIC1a -<sup>-/-</sup> (_n=_22 MNTs) [one-way ANOVA, _F_(2,61)=23.1; Bonferroni post hoc test, _P\\<_0.001, Fig. 2_A_, _left_]. Male MNTs presented nonsignificant"
+      },
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.6648,
+          "xmax": 0.9380768547875714,
+          "ymax": 0.8883
+        },
+        "text": "differences in MEPP frequencies between genotypes (wild type, _n=_35 MNTs; ASIC1a -<sup>-/-</sup>, _n=_40 MNTs) or psalmo- toxin-1 (10 nM; _n=_32 MNTs) treatment (Bonferroni post hoc test, _P=_0.14, Fig. 2_A_, _right_). Thus we continued characterizing ASIC1a role on synaptic transmission using female mice. Quantal content was compared between female wild-type and ASIC1a -<sup>-/-</sup> MNTs (0.8 mM HEPES-based saline solution containing 2 mM [Ca<sup>2+</sup>]/1 mM [Mg\\(^{2+}\\)] + 10 \\(\\mu\\)M \\(\\mu\\) conotoxin GIIIB), during low-frequency nerve stimulation (direct method, corrected for nonlinear summation, see MATERIALS AND METHODS). Larger quantal content values were obtained from ASIC1a -<sup>-/-</sup> MNTs, compared with wild type (Fig. 2_C_, mean quantal content, wild type: 24.6 \\(\\pm\\) 0.14, _n=_25 MNTs; ASIC1a -<sup>-/-</sup>: 26.4 \\(\\pm\\) 0.15, _n_=31 MNTs; Student\u2019s _t_-test, _P=_0.03), thus suggesting an inhibitory role of ASIC1a -<sup>-/-</sup> at presynaptic MNTs during low-frequency stimulation."
+      },
+      {
+        "id": 11,
+        "bbox": {
+          "xmin": 0.5054376664552949,
+          "ymin": 0.8891,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.9477
+        },
+        "text": "Long-lasting high-frequency stimulation showed that ASIC1a played an inhibitory role on neuromuscular transmission in female mice. During 75-Hz, 5-s-long nerve stimulation (0.8 mM HEPES saline solution containing 2 mM [Ca<sup>2+</sup>]/1 mM"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 13,
+        "bbox": {
+          "xmin": 0.5155743817374762,
+          "ymin": 0.0844,
+          "xmax": 0.9380768547875714,
+          "ymax": 0.5055
+        },
+        "ocr_text": "FEMALE A\n Wildtype (n=6) Mean hanging time (s) * Weight (g) Mean weight (g)] 1500 1000 500 T1 T2 T3 T4 T5 B\nASIC1a -/- (n=15) 1500 1000 500 T1 T2 T3 T4 T5",
+        "vlm_description": "**Detailed Description of the Chart:**\n\nThe chart consists of two panels (A and B) labeled under the main title **\"FEMALE,\"** indicating the data pertains to female subjects. Both panels compare trends across five trials (T1\u2013T5) but focus on distinct experimental groups and measurements.\n\n---\n\n**Panel A: Wildtype (Wild-Type) Group**  \n- **Measurement:** Mean weight (g)  \n- **Experimental Context:** Wildtype (WT) subjects, with a sample size of *n=6*.  \n- **Trend:**  \n  - Mean weight increases progressively across trials:  \n    - T1: ~350 g  \n    - T2: ~1,000 g  \n    - T3: ~1,200 g  \n    - T4: ~1,300 g  \n    - T5: ~1,500 g  \n  - Error bars (vertical lines) indicate variability, with weights stabilizing by T4\u2013T5.  \n- **Interpretation:**  \n  - The gradual weight gain may reflect physical growth, aging, or experimental manipulation effects in wildtype subjects.  \n  - Larger error bars in early trials (T1\u2013T2) suggest greater variability initially, stabilizing later.  \n\n---\n\n**Panel B: ASIC1a Knockout Group**  \n- **Measurement:** Mean hanging time (s)  \n- **Experimental Context:** ASIC1a gene knockout (ASIC1a\u207b/\u207b) subjects, with a larger sample size of *n=15*.  \n- **Trend:**  \n  - Mean hanging time increases across trials:  \n    - T1: ~150 s  \n    - T2: ~400 s (marked by a * for significant difference from T1)  \n    - T3: ~450 s (also marked by a *)  \n    - T4: ~600 s (marked by a *)  \n    - T5: ~900 s (marked by a *).  \n  - Error bars (vertical lines) show variability, with hanging time increasing steadily.  \n- **Interpretation:**  \n  - The asterisks (*) indicate statistically significant differences between each trial and T1, suggesting a **time-dependent behavioral change** in the knockout group.  \n  - ASIC1a knockout may impair physiological or behavioral processes, leading to prolonged \"hanging\" behavior (possibly linked to motor function, anxiety, or balance).  \n  - Larger sample size (*n=15*) in this group strengthens statistical confidence compared to Panel A (*n=6*).  \n\n---\n\n**Comparative Insights:**  \n1. **Experimental Design:**  \n   - Both panels focus on females but differ in genotype (WT vs. ASIC1a knockout).  \n   - T1 may represent a baseline condition, with trials T2\u2013T5 tracking changes over time (e.g., age, treatment, or behavior).  \n\n2. **Key Observations:**  \n   - Weight gain in WT females (Panel A) is steady, while hanging time in ASIC1a knockouts (Panel B) accelerates markedly.  \n   - The gene knockout likely introduces a specific phenotype (e.g., altered motor activity or stress response), causing prolonged hanging behavior.  \n\n3. **Limitations:**  \n   - Small sample size (*n=6*) in Panel A reduces statistical robustness compared to Panel B (*n=15*).  \n   - The exact mechanism driving the \"hanging time\" difference in knockouts requires further investigation (e.g., neurological, muscular, or sensory deficits).  \n\n---\n\n**Conclusion:**  \nThe chart highlights genotype-dependent trends in female subjects across trials. Wildtype females exhibit stable weight gain, while ASIC1a knockout females show a progressive increase in hanging time, likely reflecting gene-specific behavioral or physiological effects.",
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_3_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 14,
+        "bbox": {
+          "xmin": 0.5074232086239696,
+          "ymin": 0.5078,
+          "xmax": 0.9309707038681041,
+          "ymax": 0.6375
+        },
+        "text": "Fig. 1. Acid-sensing ion channel 1a (ASIC1a) channels differently influenced hanging times in female mice. We used wire hanging test to evaluate neuromuscular grip strength and motor function of female wild-type and ASIC1a -<sup>-/-</sup> mice. The three first trials (T1-T3) were separated by 24 h, while T4 and T5 were performed 72 h apart. Mean times were normalized by weight for each mouse using the following equation: mean hanging time (s) \\(\\times\\) [individual mouse weight (g)/mean weight (g)]. Wild-type (WT) female mice (_A_; black bars) lasted significantly more time (T2 through T5) compared with ASIC1a -<sup>-/-</sup> female mice (_B_; gray bars). \\*_P\\<_0.05 comparing wild-type and ASIC1a -<sup>-/-</sup> times (Bonferroni post hoc test after 2-way ANOVA)."
+      }
+    ],
+    "formulas": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.22578972733037414,
+          "ymin": 0.0859,
+          "xmax": 0.3349945466074825,
+          "ymax": 0.1375
+        },
+        "text": "\\(M=\\frac{\\sum_iA_{i,colc}}{\\sum_iA_i}\\)"
+      }
+    ],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.0633,
+          "xmax": 0.7074404565630945,
+          "ymax": 0.0773
+        },
+        "text": "C398 \u2022 \u2022 ASIC1a CHANNELS AT PRESYNAPTC MOTOR NERVE TERMINALS"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 12,
+        "bbox": {
+          "xmin": 0.22683474952441346,
+          "ymin": 0.9609,
+          "xmax": 0.7727543436905517,
+          "ymax": 0.9953
+        },
+        "text": "_AJP-Cell Physiol_ \u2022 doi:10.1152/ajpcell.00301.2013 \u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-5e2a01a8f10c4809afe31fbeee62746d",
+    "object": "chat.completion",
+    "created": 1764782681,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-a6285eafef64477e9be47c5c943b63b2",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.0633, \"xmax\": 0.7074404565630945, \"ymax\": 0.0773}, \"text\": \"C398 \\u2022 \\u2022 ASIC1a CHANNELS AT PRESYNAPTC MOTOR NERVE TERMINALS\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.22578972733037414, \"ymin\": 0.0859, \"xmax\": 0.3349945466074825, \"ymax\": 0.1375}, \"text\": \"\\\\(M=\\\\frac{\\\\sum_iA_{i,colc}}{\\\\sum_iA_i}\\\\)\", \"type\": \"Formula\"}, {\"bbox\": {\"xmin\": 0.07164895370957514, \"ymin\": 0.1469, \"xmax\": 0.4962414711477489, \"ymax\": 0.2047}, \"text\": \"with _A<sub>i</sub>_ and _B<sub>i</sub>_ being _channel A_ and _B_ gray values, respectively, and _A<sub>i</sub>, coloc_ being _A<sub>i</sub>_ if _B<sub>i</sub>\\\\>_background, or 0 if _B<sub>i</sub>_ = background. To strengthen our calculations about localization of ASIC1a channels in MNTs, Pearson\\u2019s correlation coefficients (9) were also calculated for the same set of images used for Manders\\u2019 coefficients calculations._\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07070843373493976, \"ymin\": 0.2086, \"xmax\": 0.4962414711477489, \"ymax\": 0.2695}, \"text\": \"_Toxin and chemicals, Alpha-bungarotoxin and all salts of analytical grade were purchased from Sigma (St. Louis, MO), and_ \\\\(\\\\mu\\\\)_-conotoxin_ GIIIB and psalmotoxin-1 were purchased from Alomone Labs (Jerusamen, Israel). Sucrose was purchased from Merck (Darmstadt, Germany).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07164895370957514, \"ymin\": 0.2719, \"xmax\": 0.49321090678503493, \"ymax\": 0.3664}, \"text\": \"_Data presentation and statistics,_ MEPP were analyzed using Mini Analysis software (Version 6.0.7; Synaptosoft, Chapel Hill, NC; www.synaptosoft.com). The threshold for minidetection was set at threefold the RMS baseline noise. Average data are expressed and plotted as means \\\\(\\\\pm\\\\) standard error of the mean (SE). Statistical significance was determined by using Student\\u2019s _t_-test and median tests for unmatched pairs (_P\\\\<_0.05) or one-way ANOVA (_P\\\\<_0.05).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07478402029169308, \"ymin\": 0.3734, \"xmax\": 0.14521851616994294, \"ymax\": 0.3875}, \"text\": \"## RESULTS\", \"type\": \"Section-header\"}, {\"bbox\": {\"xmin\": 0.07164895370957514, \"ymin\": 0.3961, \"xmax\": 0.49728649334178815, \"ymax\": 0.6633}, \"text\": \"_Wire hanging times were significantly shorter for female ASIC1a_ -<sup>-/-</sup> _compared with wild-type mice._ Wire hanging test was performed for ASIC1a -<sup>-/-</sup> knockout and wild-type mice. Five trials of experiments were performed; four of them separated by 24 h except for the fifth trial which was separated 72 h apart from the fourth one. Average hanging times normalized according to the animals\\u2019 weights are shown in Fig. 1. Wire hanging times were significantly longer for female wild-type (Fig. 1_A_; _n=_6 mice) compared with ASIC1a -<sup>-/-</sup> (Fig. 1_B_; _n=_15 mice) after the second trial (_P\\\\<_0.05, Bonferroni post hoc test after two-way ANOVA). In contrast, wild-type and ASIC1a -<sup>-/-</sup> male did not differ in their hanging times (_n=_6 and 8 mice, respectively; data not shown). However, wire hanging times were significantly smaller for male wild-type compared with female wild-type mice from T2 to T5 (male wild-type hang times were: T2 = \\\\(162\\\\pm 120\\\\) s; T3= \\\\(315\\\\pm 127\\\\) s; T4 = \\\\(472\\\\pm 297\\\\) s, and T5 = 949 \\\\(\\\\pm 337\\\\) s; _n=_5; Student\\u2019s _t_-test, _P\\\\<_0.05 compared with wild-type female hang times shown on Fig. 1_A_).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07164895370957514, \"ymin\": 0.6648, \"xmax\": 0.49321090678503493, \"ymax\": 0.6922}, \"text\": \"These results suggest that at least in females ASIC1a channels are involved in controlling skeletal muscle fatigue.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07269397590361447, \"ymin\": 0.6937, \"xmax\": 0.4962414711477489, \"ymax\": 0.8313}, \"text\": \"_ASIC1a channels presynaptically control transmitter release at MNTs._ We studied synaptic transmission using MNTs from levator auris longus skeletal muscle. Miniature end-plate potential (MEPP) frequencies, a presynaptically dependent parameter of MNTs, were measured by intracellular recordings of levator auris longus muscle fibers submerged in a 0.8 mM HEPES (2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>]) saline solution. MEPP frequencies from both males and female mice were recorded from wild-type, wild-type + psalmotoxin-1 (10 nM) and ASIC1a -<sup>-/-</sup> MNTs.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.07070843373493976, \"ymin\": 0.832, \"xmax\": 0.4941514267596702, \"ymax\": 0.9469}, \"text\": \"In female mice, MEPP frequencies in ASIC1a -<sup>-/-</sup> mice were significantly higher than in wild type (Bonferroni post hoc test, _P=_0.01, Fig. 2_A_, _left_). Furthermore, in wild-type MNTs treated with psalmotoxin-1 (10 nM; _n=_21 MNTs) MEPP frequencies were also higher compared with both control wild-type (_n=_16 MNTs) and ASIC1a -<sup>-/-</sup> (_n=_22 MNTs) [one-way ANOVA, _F_(2,61)=23.1; Bonferroni post hoc test, _P\\\\<_0.001, Fig. 2_A_, _left_]. Male MNTs presented nonsignificant\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.6648, \"xmax\": 0.9380768547875714, \"ymax\": 0.8883}, \"text\": \"differences in MEPP frequencies between genotypes (wild type, _n=_35 MNTs; ASIC1a -<sup>-/-</sup>, _n=_40 MNTs) or psalmo- toxin-1 (10 nM; _n=_32 MNTs) treatment (Bonferroni post hoc test, _P=_0.14, Fig. 2_A_, _right_). Thus we continued characterizing ASIC1a role on synaptic transmission using female mice. Quantal content was compared between female wild-type and ASIC1a -<sup>-/-</sup> MNTs (0.8 mM HEPES-based saline solution containing 2 mM [Ca<sup>2+</sup>]/1 mM [Mg\\\\(^{2+}\\\\)] + 10 \\\\(\\\\mu\\\\)M \\\\(\\\\mu\\\\) conotoxin GIIIB), during low-frequency nerve stimulation (direct method, corrected for nonlinear summation, see MATERIALS AND METHODS). Larger quantal content values were obtained from ASIC1a -<sup>-/-</sup> MNTs, compared with wild type (Fig. 2_C_, mean quantal content, wild type: 24.6 \\\\(\\\\pm\\\\) 0.14, _n=_25 MNTs; ASIC1a -<sup>-/-</sup>: 26.4 \\\\(\\\\pm\\\\) 0.15, _n_=31 MNTs; Student\\u2019s _t_-test, _P=_0.03), thus suggesting an inhibitory role of ASIC1a -<sup>-/-</sup> at presynaptic MNTs during low-frequency stimulation.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5054376664552949, \"ymin\": 0.8891, \"xmax\": 0.9289851616994294, \"ymax\": 0.9477}, \"text\": \"Long-lasting high-frequency stimulation showed that ASIC1a played an inhibitory role on neuromuscular transmission in female mice. During 75-Hz, 5-s-long nerve stimulation (0.8 mM HEPES saline solution containing 2 mM [Ca<sup>2+</sup>]/1 mM\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.22683474952441346, \"ymin\": 0.9609, \"xmax\": 0.7727543436905517, \"ymax\": 0.9953}, \"text\": \"_AJP-Cell Physiol_ \\u2022 doi:10.1152/ajpcell.00301.2013 \\u2022 www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.5155743817374762, \"ymin\": 0.0844, \"xmax\": 0.9380768547875714, \"ymax\": 0.5055}, \"text\": \"FEMALE A\\n Wildtype (n=6) Mean hanging time (s) * Weight (g) Mean weight (g)] 1500 1000 500 T1 T2 T3 T4 T5 B\\nASIC1a -/- (n=15) 1500 1000 500 T1 T2 T3 T4 T5\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.5074232086239696, \"ymin\": 0.5078, \"xmax\": 0.9309707038681041, \"ymax\": 0.6375}, \"text\": \"Fig. 1. Acid-sensing ion channel 1a (ASIC1a) channels differently influenced hanging times in female mice. We used wire hanging test to evaluate neuromuscular grip strength and motor function of female wild-type and ASIC1a -<sup>-/-</sup> mice. The three first trials (T1-T3) were separated by 24 h, while T4 and T5 were performed 72 h apart. Mean times were normalized by weight for each mouse using the following equation: mean hanging time (s) \\\\(\\\\times\\\\) [individual mouse weight (g)/mean weight (g)]. Wild-type (WT) female mice (_A_; black bars) lasted significantly more time (T2 through T5) compared with ASIC1a -<sup>-/-</sup> female mice (_B_; gray bars). \\\\*_P\\\\<_0.05 comparing wild-type and ASIC1a -<sup>-/-</sup> times (Bonferroni post hoc test after 2-way ANOVA).\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 2294,
+      "completion_tokens": 2289,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

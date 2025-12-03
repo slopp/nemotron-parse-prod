@@ -1,0 +1,187 @@
+{
+  "page": 4,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_4.png",
+  "status": "success",
+  "element_count": 11,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 7,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.0625572606214331,
+          "ymin": 0.832,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.9484
+        },
+        "text": "[Mg<sup>2+</sup>] + 10 \\(\\unknown\\)M \\(\\unknown\\)-conotoxin GIIB), EPP amplitudes from wild type MNTs augmented 15% during the initial 10 stimuli and then underwent depression until reaching a steady state (Fig. 3A). Interestingly, initial facilitation during 75 Hz trains was significantly higher in wild-type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> compared with wild-type MNTs (Fig. 3A). Average EPP amplitude ratios, calculated as [(_n_th stimuli amplitude/1st stimulus amplitude) \\(\\times\\)100] from wild type (_n_="
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.5024071020925809,
+          "ymin": 0.0859,
+          "xmax": 0.92794013950539,
+          "ymax": 0.2
+        },
+        "text": "8 MNTs) were significantly smaller than those from wild type + psalmotoxin-1 (10 nM; _n=_5 MNTs) and ASIC1a <sup>-/-</sup> [_n=_5 MNTs; Fig. 3B, one-way ANOVA, _F_(2,87) _=_4.3; wild type vs. ASIC1a <sup>-/-</sup>, wild type + psalmotoxin-1, 10 nM; Bonferroni post hoc test, _P=_0.016]. Moreover, wild type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> ratios were not significantly different (Bonferroni post hoc test, _P=_1.0)."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.2008,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.3117
+        },
+        "text": "Finally, we compared quantal content values using the first EPP of 75 Hz train. We only used one train per MNT to avoid the influence of synaptic plastic changes during repetitive train stimulation (i.e., accumulative depression). Quantal content values showed to be significantly different when comparing ASIC1a <sup>-/-</sup> with wild-type female MNTs (wild type, 10.4 \\(\\pm\\) 1.7, _n=_8 MNTs; ASIC1a <sup>-/-</sup> 20.5 \\(\\pm\\) 3.6, _n=_5 MNTs; Student\u2019s _t_-test, _P\\<_0.01)."
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.5024071020925809,
+          "ymin": 0.3133,
+          "xmax": 0.92794013950539,
+          "ymax": 0.3695
+        },
+        "text": "These results suggested that presynaptic ASIC1a channels are capable of inhibiting spontaneous and nerve-evoked neuromuscular transmission during low- and high-frequency stimulation in female mice."
+      },
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.5064826886493342,
+          "ymin": 0.3711,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.4539
+        },
+        "text": "_ASIC1a-mediated presynaptic effects can be activated during local extracellular acidification._ We continued studying whether local transitory extracellular acidification might affect neuromuscular transmission in female wild-type levator auris longus skeletal muscles. If so, ASIC1a <sup>-/-</sup> MNTs should not present such modulation."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.5024071020925809,
+          "ymin": 0.4547,
+          "xmax": 0.9289851616994294,
+          "ymax": 0.8859
+        },
+        "text": "We recorded levator auris longus muscle fibers visually identified to have superficially accessible MNTs in a HEPES, 2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] saline solution. A puff pipette filled with a HEPES/MES-based saline solution at pH 6.0 was placed at less than 100\\(\\unknown\\)m away from studied MNTs. A 6-s-long pressure application was locally delivered using a Picospritzer (Intracel). Local application of pH 6.0 MES-based solution reduced MEPP frequency (in 1 \\(\\unknown\\)M TTX) in wild-type MNTs (Fig. 4A, wild type), increasing interevent intervals (Fig. 4B). In contrast, no changes in MEPP frequency were observed when acid solution was applied onto ASIC1a <sup>-/-</sup> MNTs (Fig. 4, _C_ and _D_). Local extracellular acidification reduced MEPP amplitudes at wild-type (mean MEPP amplitude at pH 7.4, 1.09 \\(\\pm\\) 0.08 mV; _n=_7 MNTs; pH 6.0-mediated mean reduction, 28 \\(\\pm\\) 7%) and ASIC1a <sup>-/-</sup> MNTs (mean MEPP amplitude at pH 7.4, \\(0.90\\pm\\) 0.05 mV; _n=_6 MNTs; Student\u2019s _t_-test, _P\\>_0.05; pH 6.0-mediated mean reduction, 26 \\(\\pm\\)10%) in a similar way (Student\u2019s _t_-test; _P=_0.3). In all cases, acid-mediated effects were reversible after a 30-s washout with pH 7.4 solution. In addition, local acidification affected 20-Hz paired-pulse stimulation of wild type (_n=_9 MNTs), but not ASIC1a <sup>-/-</sup> (_n=_8 MNTs) (Fig.4_E_). A transient increment of average ratios from 108 \\(\\pm\\) 0.3% to \\(114\\pm\\) 0.8% was observed during local acid application in wild-type MNTs (Fig. 4_F_; Student\u2019s _t_-test, _P\\<_0.01). No changes in paired-pulse ratios were observed at ASIC1a <sup>-/-</sup> MNTs (Fig. 4_G_; 104 \\(\\pm\\) 0.5% to 105 \\(\\pm\\) 0.9% before and after acid puff, respectively; Student\u2019s _t_-test, _P=_0.3). These results suggest that direct activation of presynaptic ASIC1a channels using local acidification is capable of inhibiting both spontaneous and nerve-evoked neuromuscular transmission."
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.8883,
+          "xmax": 0.92794013950539,
+          "ymax": 0.9469
+        },
+        "text": "_Immunolabeling also shows ASIC1a channels to be located presynaptically._ We used immunofluorescence techniques to study the presence of ASIC antigens on neuromuscular junctions (MNTs) from mice levator auris longus muscles. Both"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.0852,
+          "xmax": 0.4962414711477489,
+          "ymax": 0.5445
+        },
+        "ocr_text": "A 5 Wildtype Wildtype W#malmotoxin-1 ASIC1a -/- 4\nMEPP frequency (Hz 3\n(21) 2** #''(32) (22) (35) (40) 1\n(16) 0\nFEMALE MALE B\nFEMALE Wildtype ASIC1a -/- 20 mv 10 ms -70 mV -.70 mV C\n25 (31) (25) 20 Quantal content (Hepes 0.8 mM) 15 10 5\n0WT ASIC1a -/-",
+        "vlm_description": "The image presents a three-panel scientific graph comparing neural responses in different genotypes across male and female subjects. \n\n**Panel A** is a scatter plot titled \"MEPP frequency (Hz)\" along the y-axis and \"FEMALE / MALE\" on the x-axis. It compares three genotypes: wildtype (black circle, labeled with numbers like 16), wildtype + Psalmotoxin-1 (white circle, e.g., 21, marked with **), and ASIC1a-/- (gray circle, e.g., 22, 40). Data points are distributed across genders, with females showing higher frequencies overall. Statistical significance is denoted by asterisks (** for p < 0.01) and numbers in parentheses (e.g., 21 indicates n = 21 samples).\n\n**Panel B** depicts electrophysiological traces labeled \"Wildtype\" (black line) and \"ASIC1a-/-\" (gray line), both recorded at -70 mV. The y-axis shows voltage (-70 mV), while the x-axis measures time (10 ms). The wildtype trace has sharper peaks, whereas the ASIC1a-/- trace displays broader, less distinct responses.\n\n**Panel C** is a bar graph comparing \"Quantal content (Hepes 0.8 mM)\" between wildtype (WT) and ASIC1a-/- (ASIC1a -/-) genotypes. The y-axis ranges from 0 to 25, with WT (black bar, value 25) and ASIC1a-/- (gray bar, value 31) showing statistically significant differences (marked by *), indicating higher quantal content in the knockout genotype.",
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_4_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.06966341154090046,
+          "ymin": 0.5477,
+          "xmax": 0.4911208623969563,
+          "ymax": 0.8109
+        },
+        "text": "Fig. 2. AIC1a channels presynaptically control transmitter release in motor nerve terminals from female mice. _A_: average spontaneous miniature end-plate potential (MEPP) frequencies obtained from female (_left_) and male (_right_) wild-type (filled black circles), wild type + psalmotoxin-1 (10 nM, open black circles), and ASIC1a <sup>-/-</sup> (filled gray circles) levator auris longus muscle motor nerve terminals (MNTs). In female mice, wild-type frequencies were significantly lower compared with both wild type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> [1-way ANOVA, _F_(2,61) = 23.1; Bonferroni post hoc test, _P\\<_0.001]. In turn, wild-type + psalmotoxin-1 (10 nM) frequencies were significantly higher than ASIC1a <sup>-/-</sup> (Bonferroni post hoc test, _P=_0.01). In male mice, frequencies were not significantly different (Bonferroni post hoc test, _P=_0.14). Numbers in parenthesis correspond to the number of MNTs studied at each condition (2-4 levator auris longus muscles/condition). \\*\\*_P\\<_0.001 compared with wild type; #P_\\<_0.05 comparing wild type and ASIC1a <sup>-/-</sup>. _B_: representative end-plate potentials (EPP) from female wild-type (black traces) and ASIC1a <sup>-/-</sup> MNTs (gray traces) during 0.5-Hz nerve stimulation (in the presence of 10 \\(\\unknown\\)M conotoxin GIIIB, to prevent muscle contraction) at a 0.8 mM HEPES and 2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] saline solution. _C_: mean quantal content determined by the direct method (see MATERIALS AND METHODS) was significantly higher in ASIC-1a <sup>-/-</sup> female mice (gray bar, _n=_31 MNTs) compared with wild-type female mice (black bar; _n=_25 MNs, \\*_P\\<_0.05, Student\u2019s _t_-test)."
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.28493798351299937,
+          "ymin": 0.0602,
+          "xmax": 0.9299256816740646,
+          "ymax": 0.0797
+        },
+        "text": "ASIC1a CHANNELS AT PRESYNAptic MOTOR NERVE TERMINALS C399"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.22882029169308815,
+          "ymin": 0.9602,
+          "xmax": 0.758542041851617,
+          "ymax": 0.9953
+        },
+        "text": "_AJP-Cell Physiol_ \\(\\bullet\\) doi:10.1152/ajpcell.00301.2013 \\(\\bullet\\) www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-47d1de81fbd342d6bb7aac2955918fad",
+    "object": "chat.completion",
+    "created": 1764782699,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-99c1dcfc3c494f7d8a9fb4779c57ede9",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.28493798351299937, \"ymin\": 0.0602, \"xmax\": 0.9299256816740646, \"ymax\": 0.0797}, \"text\": \"ASIC1a CHANNELS AT PRESYNAptic MOTOR NERVE TERMINALS C399\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.0625572606214331, \"ymin\": 0.832, \"xmax\": 0.4911208623969563, \"ymax\": 0.9484}, \"text\": \"[Mg<sup>2+</sup>] + 10 \\\\(\\\\unknown\\\\)M \\\\(\\\\unknown\\\\)-conotoxin GIIB), EPP amplitudes from wild type MNTs augmented 15% during the initial 10 stimuli and then underwent depression until reaching a steady state (Fig. 3A). Interestingly, initial facilitation during 75 Hz trains was significantly higher in wild-type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> compared with wild-type MNTs (Fig. 3A). Average EPP amplitude ratios, calculated as [(_n_th stimuli amplitude/1st stimulus amplitude) \\\\(\\\\times\\\\)100] from wild type (_n_=\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5024071020925809, \"ymin\": 0.0859, \"xmax\": 0.92794013950539, \"ymax\": 0.2}, \"text\": \"8 MNTs) were significantly smaller than those from wild type + psalmotoxin-1 (10 nM; _n=_5 MNTs) and ASIC1a <sup>-/-</sup> [_n=_5 MNTs; Fig. 3B, one-way ANOVA, _F_(2,87) _=_4.3; wild type vs. ASIC1a <sup>-/-</sup>, wild type + psalmotoxin-1, 10 nM; Bonferroni post hoc test, _P=_0.016]. Moreover, wild type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> ratios were not significantly different (Bonferroni post hoc test, _P=_1.0).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.2008, \"xmax\": 0.9299256816740646, \"ymax\": 0.3117}, \"text\": \"Finally, we compared quantal content values using the first EPP of 75 Hz train. We only used one train per MNT to avoid the influence of synaptic plastic changes during repetitive train stimulation (i.e., accumulative depression). Quantal content values showed to be significantly different when comparing ASIC1a <sup>-/-</sup> with wild-type female MNTs (wild type, 10.4 \\\\(\\\\pm\\\\) 1.7, _n=_8 MNTs; ASIC1a <sup>-/-</sup> 20.5 \\\\(\\\\pm\\\\) 3.6, _n=_5 MNTs; Student\\u2019s _t_-test, _P\\\\<_0.01).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5024071020925809, \"ymin\": 0.3133, \"xmax\": 0.92794013950539, \"ymax\": 0.3695}, \"text\": \"These results suggested that presynaptic ASIC1a channels are capable of inhibiting spontaneous and nerve-evoked neuromuscular transmission during low- and high-frequency stimulation in female mice.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5064826886493342, \"ymin\": 0.3711, \"xmax\": 0.9299256816740646, \"ymax\": 0.4539}, \"text\": \"_ASIC1a-mediated presynaptic effects can be activated during local extracellular acidification._ We continued studying whether local transitory extracellular acidification might affect neuromuscular transmission in female wild-type levator auris longus skeletal muscles. If so, ASIC1a <sup>-/-</sup> MNTs should not present such modulation.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5024071020925809, \"ymin\": 0.4547, \"xmax\": 0.9289851616994294, \"ymax\": 0.8859}, \"text\": \"We recorded levator auris longus muscle fibers visually identified to have superficially accessible MNTs in a HEPES, 2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] saline solution. A puff pipette filled with a HEPES/MES-based saline solution at pH 6.0 was placed at less than 100\\\\(\\\\unknown\\\\)m away from studied MNTs. A 6-s-long pressure application was locally delivered using a Picospritzer (Intracel). Local application of pH 6.0 MES-based solution reduced MEPP frequency (in 1 \\\\(\\\\unknown\\\\)M TTX) in wild-type MNTs (Fig. 4A, wild type), increasing interevent intervals (Fig. 4B). In contrast, no changes in MEPP frequency were observed when acid solution was applied onto ASIC1a <sup>-/-</sup> MNTs (Fig. 4, _C_ and _D_). Local extracellular acidification reduced MEPP amplitudes at wild-type (mean MEPP amplitude at pH 7.4, 1.09 \\\\(\\\\pm\\\\) 0.08 mV; _n=_7 MNTs; pH 6.0-mediated mean reduction, 28 \\\\(\\\\pm\\\\) 7%) and ASIC1a <sup>-/-</sup> MNTs (mean MEPP amplitude at pH 7.4, \\\\(0.90\\\\pm\\\\) 0.05 mV; _n=_6 MNTs; Student\\u2019s _t_-test, _P\\\\>_0.05; pH 6.0-mediated mean reduction, 26 \\\\(\\\\pm\\\\)10%) in a similar way (Student\\u2019s _t_-test; _P=_0.3). In all cases, acid-mediated effects were reversible after a 30-s washout with pH 7.4 solution. In addition, local acidification affected 20-Hz paired-pulse stimulation of wild type (_n=_9 MNTs), but not ASIC1a <sup>-/-</sup> (_n=_8 MNTs) (Fig.4_E_). A transient increment of average ratios from 108 \\\\(\\\\pm\\\\) 0.3% to \\\\(114\\\\pm\\\\) 0.8% was observed during local acid application in wild-type MNTs (Fig. 4_F_; Student\\u2019s _t_-test, _P\\\\<_0.01). No changes in paired-pulse ratios were observed at ASIC1a <sup>-/-</sup> MNTs (Fig. 4_G_; 104 \\\\(\\\\pm\\\\) 0.5% to 105 \\\\(\\\\pm\\\\) 0.9% before and after acid puff, respectively; Student\\u2019s _t_-test, _P=_0.3). These results suggest that direct activation of presynaptic ASIC1a channels using local acidification is capable of inhibiting both spontaneous and nerve-evoked neuromuscular transmission.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.8883, \"xmax\": 0.92794013950539, \"ymax\": 0.9469}, \"text\": \"_Immunolabeling also shows ASIC1a channels to be located presynaptically._ We used immunofluorescence techniques to study the presence of ASIC antigens on neuromuscular junctions (MNTs) from mice levator auris longus muscles. Both\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.22882029169308815, \"ymin\": 0.9602, \"xmax\": 0.758542041851617, \"ymax\": 0.9953}, \"text\": \"_AJP-Cell Physiol_ \\\\(\\\\bullet\\\\) doi:10.1152/ajpcell.00301.2013 \\\\(\\\\bullet\\\\) www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.0852, \"xmax\": 0.4962414711477489, \"ymax\": 0.5445}, \"text\": \"A 5 Wildtype Wildtype W#malmotoxin-1 ASIC1a -/- 4\\nMEPP frequency (Hz 3\\n(21) 2** #''(32) (22) (35) (40) 1\\n(16) 0\\nFEMALE MALE B\\nFEMALE Wildtype ASIC1a -/- 20 mv 10 ms -70 mV -.70 mV C\\n25 (31) (25) 20 Quantal content (Hepes 0.8 mM) 15 10 5\\n0WT ASIC1a -/-\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.06966341154090046, \"ymin\": 0.5477, \"xmax\": 0.4911208623969563, \"ymax\": 0.8109}, \"text\": \"Fig. 2. AIC1a channels presynaptically control transmitter release in motor nerve terminals from female mice. _A_: average spontaneous miniature end-plate potential (MEPP) frequencies obtained from female (_left_) and male (_right_) wild-type (filled black circles), wild type + psalmotoxin-1 (10 nM, open black circles), and ASIC1a <sup>-/-</sup> (filled gray circles) levator auris longus muscle motor nerve terminals (MNTs). In female mice, wild-type frequencies were significantly lower compared with both wild type + psalmotoxin-1 (10 nM) and ASIC1a <sup>-/-</sup> [1-way ANOVA, _F_(2,61) = 23.1; Bonferroni post hoc test, _P\\\\<_0.001]. In turn, wild-type + psalmotoxin-1 (10 nM) frequencies were significantly higher than ASIC1a <sup>-/-</sup> (Bonferroni post hoc test, _P=_0.01). In male mice, frequencies were not significantly different (Bonferroni post hoc test, _P=_0.14). Numbers in parenthesis correspond to the number of MNTs studied at each condition (2-4 levator auris longus muscles/condition). \\\\*\\\\*_P\\\\<_0.001 compared with wild type; #P_\\\\<_0.05 comparing wild type and ASIC1a <sup>-/-</sup>. _B_: representative end-plate potentials (EPP) from female wild-type (black traces) and ASIC1a <sup>-/-</sup> MNTs (gray traces) during 0.5-Hz nerve stimulation (in the presence of 10 \\\\(\\\\unknown\\\\)M conotoxin GIIIB, to prevent muscle contraction) at a 0.8 mM HEPES and 2 mM [Ca<sup>2+</sup>]/1 mM [Mg<sup>2+</sup>] saline solution. _C_: mean quantal content determined by the direct method (see MATERIALS AND METHODS) was significantly higher in ASIC-1a <sup>-/-</sup> female mice (gray bar, _n=_31 MNTs) compared with wild-type female mice (black bar; _n=_25 MNs, \\\\*_P\\\\<_0.05, Student\\u2019s _t_-test).\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 2444,
+      "completion_tokens": 2439,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

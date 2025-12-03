@@ -1,0 +1,137 @@
+{
+  "page": 7,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_7.png",
+  "status": "success",
+  "element_count": 6,
+  "element_types": {
+    "Page-header": 1,
+    "Text": 2,
+    "Page-footer": 1,
+    "Picture": 1,
+    "Caption": 1
+  },
+  "structured_content": {
+    "titles": [],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.8438,
+          "xmax": 0.4921658845909956,
+          "ymax": 0.9516
+        },
+        "text": "channels on the size of a readily releasable pool of synaptic vesicles or on its refilling have been ruled out in a previous work using hippocampal excitatory synapses from ASIC1a <sup>_-_/+</sup> (12), although they might be affecting endocytosis (55). One possible explanation might be related to the association of ASIC1a to Ca<sup>2+</sup>-dependent K<sup>+</sup> channels, BK (41), that is known to inhibit those channels under physiological extracellular pH"
+      },
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.508468230818009,
+          "ymin": 0.843,
+          "xmax": 0.9320157260621433,
+          "ymax": 0.9484
+        },
+        "text": "while releasing such inhibition during acidification. In this regard, experiments performed in our laboratory using charybdoxin (50 nM; a potent BK and intermediate Ca<sup>2+</sup>-K<sup>+</sup> channel blocker) neither affected EPP amplitudes during high- frequency 75-Hz stimulation nor prevented the reduction in MEPP frequency during local acidification (_n\\>_3 MNTs; data not shown). Such apparent contradiction with a previous work"
+      }
+    ],
+    "tables": [],
+    "pictures": [
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.40542904248573247,
+          "ymin": 0.0844,
+          "xmax": 0.8952309448319594,
+          "ymax": 0.8258
+        },
+        "ocr_text": "A (g\nMERGE WILDTYPE ASIC1a -\nB BASIC1a-natisera Synaptophysin-Rd MERGE WILDTYPE ASIC1a -\nC ASIC VS -BgTx-Pd (14) ASIC vs Sinaptophysin-Rd (30) ** 20 40 60 Immunofluorescence Colocalization (%)",
+        "vlm_description": "**Detailed Description of the Experimental Results:**\n\n**Panel A**  \n- **Structure**: Displays three columns of fluorescence images under \"ASIC1a-antisera,\" \"\u03b1-BgTx-Rd,\" and \"MERGE,\" comparing **WILDTYPE** and **ASIC1a-/-** mutants.  \n  - **ASIC1a-antisera**:  \n    - In **WILDTYPE**, a bright green fluorescent signal is observed, indicating the presence of the ASIC1a protein.  \n    - In **ASIC1a-/-** mutants, the green signal is absent or significantly reduced, confirming that ASIC1a is required for this fluorescence.  \n  - **\u03b1-BgTx-Rd**:  \n    - In both **WILDTYPE** and **ASIC1a-/-** mutants, a red fluorescent signal is present, suggesting that \u03b1-BgTx-Rd (likely a neuronal or synaptic marker) is not dependent on ASIC1a.  \n  - **MERGE**:  \n    - In **WILDTYPE**, green and red signals overlap, resulting in yellow/white regions where channels co-localize.  \n    - In **ASIC1a-/-** mutants, the green signal is absent, leaving only the red \u03b1-BgTx-Rd fluorescence.  \n\n**Panel B**  \n- Adds a third marker, **Synaptophysin-Rd**, to the previous setup.  \n  - **ASIC1a-antisera**:  \n    - In **WILDTYPE**, green fluorescence highlights ASIC1a positive regions, which partially overlap with red Synaptophysin-Rd.  \n    - In **ASIC1a-/-** mutants, the green ASIC1a signal is absent, while red Synaptophysin-Rd signal remains intact, indicating ASIC1a is not required for general synaptic density (marked by Synaptophysin).  \n  - **MERGE**:  \n    - In **WILDTYPE**, yellow/white regions show co-localization of ASIC1a and Synaptophysin-Rd.  \n    - In **ASIC1a-/-** mutants, only red Synaptophysin-Rd signal remains, with no overlap (no yellow).  \n\n**Panel C**  \n- Includes **quantitative data** from immunofluorescence colocalization measurements:  \n  - **ASIC1a vs \u03b1-BgTx-Rd**:  \n    - **14%** overlap in **WILDTYPE** (indicated by the red cyan fluorescent image).  \n    - Significantly lower in **ASIC1a-/-** mutants (not explicitly stated but inferred by colocalization loss).  \n  - **ASIC1a vs Synaptophysin-Rd**:  \n    - **~30%** overlap in **ASIC1a-/-** mutants (shaded area labeled \"ASIC vs Sinaptophysin-Rd\").  \n    - High statistical significance (**p < 0.01**, denoted by \"**\") suggests ASIC1a may regulate a subset of synapses that co-expressing Synaptophysin.  \n  - **Representative MERGE image**: Shows partial overlap of ASIC1a (green) and Synaptophysin-Rd (red) in **WILDTYPE**, confirming partial colocalization.  \n\n**Key Observations**:  \n1. **ASIC1a-dependent vs -independent compartments**:  \n   - ASIC1a is specifically localized to synapse-like structures (ASIC1a-antisera), while \u03b1-BgTx-Rd and Synaptophysin-Rd mark broader neuronal/synaptic regions.  \n2. **Localization dynamics**:  \n   - The reduced overlap of ASIC1a with synaptic markers in mutants suggests ASIC1a modulates synaptic function rather than structural integrity.  \n3. **Immunofluorescence colocalization**:  \n   - ASIC1a shows stronger colocalization with Synaptophysin-Rd (30%) than \u03b1-BgTx-Rd (14%), indicating ASIC1a may preferentially associate with specific synaptic compartments.",
+        "saved_image_path": "output_2/example_pharma/extracted_images/page_7_image_1.png"
+      }
+    ],
+    "captions": [
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.06454280279010781,
+          "ymin": 0.3234,
+          "xmax": 0.38912669625871904,
+          "ymax": 0.5844
+        },
+        "text": "Fig. 5. Immunofluorescence techniques showed ASIC1a channels to be located presynaptically in MNTs from female mice. _A_: double-labeled fluorescence confocal images using postsynaptic bounding marker rhodamine conjugated \\(\\alpha\\)-bungarotoxin (\\(\\alpha\\)-Bgtx-Rd; 1:2,000) and polyclonal rabbit anti-ASIC1a (1:50; secondary Ab anti-rabbit 1:1,000) immunostaining on a permeabilized levator auris longus muscle. _B_: double-labeled fluorescence confocal images using presynaptic anti-synaptophysin (primary Ab: mouse anti- synaptophysin 1:200; secondary Ab anti-mouse rhodamine-conjugated, 1:64) and polyclonal rabbit anti-ASIC1a antibodies (1:50; secondary Ab anti-rabbit Alexa 488-conjugated 1:1,000) on a permeabilized levator auris longus muscle. Scale bars = 10 \\(\\unknown\\)m. Confocal images in _A_ and _B_ represent results obtained in two different levator auris longus muscle preparations. Scale bars = 10 \\(\\unknown\\)m. _C_: bar graph comparing average Manders\u2019 coefficient for either ASIC1a and \\(\\alpha\\)-Bgtx-Rd colocalization (open bar) or ASIC1a and synaptophysin colocalization (hatched bar) using wild-type levator auris longus muscle preparations. Also, representative confocal images are shown as insets in each case. \\*\\*P\\<_0.001 Student\u2019s _t_-test."
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.06861838934686114,
+          "ymin": 0.0664,
+          "xmax": 0.7125610653138871,
+          "ymax": 0.0789
+        },
+        "text": "C402 ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS"
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.23091033608116676,
+          "ymin": 0.9633,
+          "xmax": 0.7697237793278376,
+          "ymax": 0.9984
+        },
+        "text": "_AJP-Cell Physiol \u2022_ doi:10.1152/ajpcell.00301.2013 \\(\\bullet\\) www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025."
+      }
+    ],
+    "footnotes": [],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-bd3257e711154fe1badd8793791f0495",
+    "object": "chat.completion",
+    "created": 1764782748,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-0fead610485b4c84b21bb688f1abcb0e",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.0664, \"xmax\": 0.7125610653138871, \"ymax\": 0.0789}, \"text\": \"C402 ASIC1a CHANNELS AT PRESYNAPTIC MOTOR NERVE TERMINALS\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.06861838934686114, \"ymin\": 0.8438, \"xmax\": 0.4921658845909956, \"ymax\": 0.9516}, \"text\": \"channels on the size of a readily releasable pool of synaptic vesicles or on its refilling have been ruled out in a previous work using hippocampal excitatory synapses from ASIC1a <sup>_-_/+</sup> (12), although they might be affecting endocytosis (55). One possible explanation might be related to the association of ASIC1a to Ca<sup>2+</sup>-dependent K<sup>+</sup> channels, BK (41), that is known to inhibit those channels under physiological extracellular pH\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.508468230818009, \"ymin\": 0.843, \"xmax\": 0.9320157260621433, \"ymax\": 0.9484}, \"text\": \"while releasing such inhibition during acidification. In this regard, experiments performed in our laboratory using charybdoxin (50 nM; a potent BK and intermediate Ca<sup>2+</sup>-K<sup>+</sup> channel blocker) neither affected EPP amplitudes during high- frequency 75-Hz stimulation nor prevented the reduction in MEPP frequency during local acidification (_n\\\\>_3 MNTs; data not shown). Such apparent contradiction with a previous work\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.23091033608116676, \"ymin\": 0.9633, \"xmax\": 0.7697237793278376, \"ymax\": 0.9984}, \"text\": \"_AJP-Cell Physiol \\u2022_ doi:10.1152/ajpcell.00301.2013 \\\\(\\\\bullet\\\\) www.ajpcell.org Downloaded from journals.physiology.org/journal/ajpcell (169.133.032.217) on December 3, 2025.\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.40542904248573247, \"ymin\": 0.0844, \"xmax\": 0.8952309448319594, \"ymax\": 0.8258}, \"text\": \"A (g\\nMERGE WILDTYPE ASIC1a -\\nB BASIC1a-natisera Synaptophysin-Rd MERGE WILDTYPE ASIC1a -\\nC ASIC VS -BgTx-Pd (14) ASIC vs Sinaptophysin-Rd (30) ** 20 40 60 Immunofluorescence Colocalization (%)\", \"type\": \"Picture\"}, {\"bbox\": {\"xmin\": 0.06454280279010781, \"ymin\": 0.3234, \"xmax\": 0.38912669625871904, \"ymax\": 0.5844}, \"text\": \"Fig. 5. Immunofluorescence techniques showed ASIC1a channels to be located presynaptically in MNTs from female mice. _A_: double-labeled fluorescence confocal images using postsynaptic bounding marker rhodamine conjugated \\\\(\\\\alpha\\\\)-bungarotoxin (\\\\(\\\\alpha\\\\)-Bgtx-Rd; 1:2,000) and polyclonal rabbit anti-ASIC1a (1:50; secondary Ab anti-rabbit 1:1,000) immunostaining on a permeabilized levator auris longus muscle. _B_: double-labeled fluorescence confocal images using presynaptic anti-synaptophysin (primary Ab: mouse anti- synaptophysin 1:200; secondary Ab anti-mouse rhodamine-conjugated, 1:64) and polyclonal rabbit anti-ASIC1a antibodies (1:50; secondary Ab anti-rabbit Alexa 488-conjugated 1:1,000) on a permeabilized levator auris longus muscle. Scale bars = 10 \\\\(\\\\unknown\\\\)m. Confocal images in _A_ and _B_ represent results obtained in two different levator auris longus muscle preparations. Scale bars = 10 \\\\(\\\\unknown\\\\)m. _C_: bar graph comparing average Manders\\u2019 coefficient for either ASIC1a and \\\\(\\\\alpha\\\\)-Bgtx-Rd colocalization (open bar) or ASIC1a and synaptophysin colocalization (hatched bar) using wild-type levator auris longus muscle preparations. Also, representative confocal images are shown as insets in each case. \\\\*\\\\*P\\\\<_0.001 Student\\u2019s _t_-test.\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 874,
+      "completion_tokens": 869,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "page": 1,
+  "image_path": "output_2/example_pharma/converted_images/example_pharma_page_1.png",
+  "status": "success",
+  "element_count": 15,
+  "element_types": {
+    "Page-header": 1,
+    "Title": 1,
+    "Text": 8,
+    "Footnote": 1,
+    "Page-footer": 1,
+    "Caption": 3
+  },
+  "structured_content": {
+    "titles": [
+      {
+        "id": 1,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.082,
+          "xmax": 0.8952309448319594,
+          "ymax": 0.1297
+        },
+        "text": "Acid-sensing ion channels 1a (ASIC1a) inhibit neuromuscular transmission in female mice"
+      }
+    ],
+    "section_headers": [],
+    "text_blocks": [
+      {
+        "id": 2,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.2852,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.6297
+        },
+        "text": "**Urbano FJ, Lino NG, Gonz\u00e1lez-Inchauspe CM, Gonz\u00e1lez LE, Collettis N, Vattino LG, Wunsch AM, Wmmie JA, Uchitel OD.** Add- sensing ion channels 1a (ASIC1a) inhibit neuromuscular transmission in female mice. _Am J Physiol Cell Physiol_ 306: C396-C406, 2014. First published December 11, 2013; doi:10.1152/ajpcell.00301.2013.-Acid- sensing ion channels (ASIC) open in response to extracellular acidosis. ASIC1a, a particular subtype of these channels, has been described to have a postsynaptic distribution in the brain, being involved not only in ischemia and epilepsy, but also in fear and psychiatric pathologies. High-frequency stimulation of skeletal motor nerve terminals (MNTs) can induce presynaptic pH changes in combination with an acidification of the synaptic cleft, known to contribute to muscle fatigue. Here, we studied the role of ASIC1a channels on neuromuscular transmission. We combined a behavioral wire hanging test with electrobiology, pharmacological, and immunofluorescence techniques to compare wild-type and ASIC1a lacking mice (ASIC1a <sup>-/-</sup> knockout). Our results showed that _1_) ASIC1a<sup>-/-</sup> female mice were weaker than wild type, presenting shorter times during the wire hanging test; _2_) spontaneous neurotransmitter release was reduced by ASIC1a activation, suggesting a presynaptic location of these channels at individual MNTs; _3_) ASIC1a-mediated effects were emulated by extracellular local application of acid saline solutions (pH = 6.0; HEPES/MES-based solution); and _4_) immunofluorescence techniques revealed the presence of ASIC1a antigens on MNTs. These results suggest that ASIC1a channels might be involved in controlling neuromuscular transmission, muscle contraction and fatigue in female mice."
+      },
+      {
+        "id": 3,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.6414,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.668
+        },
+        "text": "wire hanging; acid-sensing ion channels; motor nerve transmission; presynaptic modulation; extracellular acidosis"
+      },
+      {
+        "id": 4,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.6852,
+          "xmax": 0.49321090678503493,
+          "ymax": 0.8562
+        },
+        "text": "ACID-SENSING ION CHANNELS (ASIC) open in response to extracellular acidosis (47). ASIC are members of the degenerin/ epithelial Na<sup>+</sup> channel protein family, initially described to be blocked by amiloride (29). Four genes generate at least six different subunits after alternative splicing: ASIC1a, -1b, -2a, -2b, -3, and -4. Homomeric or heteromeric tetramers can form functional channels. ASIC pH sensitivity and Ca<sup>2+</sup> permeability depend on their subunit stoichiometry (5, 7, 8, 12, 21, 52). Specific pharmacological tools are available to block ASIC channels (18, 19), some of which have been tested as analgesics (47, 51). Psalmotoxin-1 is widely used to determine the physiological role of homomeric ASIC1a channels (19)."
+      },
+      {
+        "id": 5,
+        "bbox": {
+          "xmin": 0.5043926442612555,
+          "ymin": 0.2828,
+          "xmax": 0.92794013950539,
+          "ymax": 0.3227
+        },
+        "text": "ASIC1a channels have been involved in ischemia and epilepsy (22, 50, 52, 56). In addition, they play a role in fear circuitry and other psychiatric pathologies (13, 47)."
+      },
+      {
+        "id": 6,
+        "bbox": {
+          "xmin": 0.5043926442612555,
+          "ymin": 0.325,
+          "xmax": 0.92794013950539,
+          "ymax": 0.4234
+        },
+        "text": "Using in situ hybridization and immune chemistry techniques, ASIC1a, ASIC-2a, and ASIC-2b subunits have been found in brain tissue, mainly located at postsynaptic terminals (3, 11, 19, 35, 45, 46). ASIC have been suggested to be located on presynaptic terminals because of their ability to inhibit K<sup>+</sup>-Ca<sup>2+</sup>-dependent channels (41) and their effects on frequency of excitatory minis (12)."
+      },
+      {
+        "id": 7,
+        "bbox": {
+          "xmin": 0.5043926442612555,
+          "ymin": 0.4242,
+          "xmax": 0.92794013950539,
+          "ymax": 0.5219
+        },
+        "text": "Transient acidification of the synaptic cleft takes place by the corelease of H<sup>+</sup> and neurotransmitter after fusion of synaptic vesicles with the presynaptic membrane (47). Accordingly, the presence of presynaptic ASIC has been suggested to be a physiological \"break\" of neurotransmitter release-mediated acidification-basification loops (47). However, direct evidence of presynaptic ASIC is lacking."
+      },
+      {
+        "id": 8,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.5234,
+          "xmax": 0.9268951173113507,
+          "ymax": 0.8602
+        },
+        "text": "In MNTs from skeletal muscles, a high vesicular proton concentration has been associated with the transient acidification of the synaptic cleft that would take place during ACh (acetylcholine) release (pH \u0004 5.5; 4, 39). Protons have been described to interact with multiple extracellular sites of nicotinic ACh receptors, decreasing the effective EC<sub>50</sub> of the agonist and accelerating gating kinetics (1). Transgenically expressed pH-sensitive, yellow fluorescent protein in MNT from mouse skeletal muscle levator auris longus allowed Zhang et al. (55) to demonstrate that intracellular acidification (pH range 6.7-6.9, for \u223c10 s) occurs during the initial phase of high-frequency stimulation (55). Afterward, a long-lasting intracellular alkalization was observed in presynaptic MNTs, mediated by the massive incorporation of vesicular H<sup>+</sup>-ATPase into plasma membrane (55). Such alternation in intracellular pH levels has been associated with a massive extrusion of H<sup>+</sup> to the synaptic cleft that can last for a few seconds. In addition, during less physiological (2), too intense activity at high frequency, MNTs activity can induce a pH drop in skeletal muscle environment to values as low as 6.5 (27), contributing to muscle fatigue (20). Although such decrease in pH might activate ASIC (46, 47), little is known about the presynaptic role of ASIC1a during skeletal muscle contraction and fatigue."
+      },
+      {
+        "id": 9,
+        "bbox": {
+          "xmin": 0.5033476220672163,
+          "ymin": 0.8609,
+          "xmax": 0.9268951173113507,
+          "ymax": 0.9477
+        },
+        "text": "Here we tested the role of ASIC1a channels on skeletal motor nerve function and synaptic transmission. We conducted behavioral wire-hanging experiments, comparing wild-type and ASIC1a-lacking mice (ASIC1a <sup>-/-</sup> knockout). We then combined electrosprayology and pharmacological tools to study skeletal motor nerve transmission. Finally, immuno-"
+      }
+    ],
+    "tables": [],
+    "pictures": [],
+    "captions": [
+      {
+        "id": 12,
+        "bbox": {
+          "xmin": 0.1461590361445783,
+          "ymin": 0.1484,
+          "xmax": 0.9044271401395054,
+          "ymax": 0.1828
+        },
+        "text": "**Francisco J. Urbano,**<sup>**1\\***</sup>**Noelia G. Lino, L<sup>1**\\***</sup>** Carlota M. F. Gonz\u00e1lez-Inchauspe,**<sup>**1**</sup> **Laura E. Gonz\u00e1lez,**<sup>**1**</sup> **Natalia Collettis,<sup>**1**</sup> **Lucas G. Vattino,**<sup>**1**</sup> **Amanda M. Wunsch,**<sup>**2**</sup> **John A. Wemmie,2** and **Osvaldo D. Uchitel**<sup>**1**</sup>"
+      },
+      {
+        "id": 13,
+        "bbox": {
+          "xmin": 0.14929410272669627,
+          "ymin": 0.1891,
+          "xmax": 0.9238645529486367,
+          "ymax": 0.2437
+        },
+        "text": "<sup>1</sup>_Laboratorio de Fisiolog\u00eda y Biolog\u00eda Molecular (LFBM), Instituto de Fisiolog\u00eda, Biolog\u00eda Molecular y Neurociencias (IFIBYNE, UBA-CONICET), Intendente G\u00fciraldes 2160, Ciudad Universitaria, Buenos Aires, Argentina; and_ <sup>2</sup>_Department of Psychiatry, Roy J. and Lucille A. Carver College of Medicine, The University of Iowa and Department of Veterans Affairs Medical Center, Iowa City, Iowa_"
+      },
+      {
+        "id": 14,
+        "bbox": {
+          "xmin": 0.14720405833861763,
+          "ymin": 0.2562,
+          "xmax": 0.5472385542168675,
+          "ymax": 0.2672
+        },
+        "text": "Submitted 24 September 2013; accepted in final form 6 December 2013"
+      }
+    ],
+    "formulas": [],
+    "lists": [],
+    "page_headers": [
+      {
+        "id": 0,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.0289,
+          "xmax": 0.4493199746353836,
+          "ymax": 0.0563
+        },
+        "text": "_Am J Physiol Cell Physiol_ 306: C396--C406, 2014. First published December 11, 2013; doi:10.1152/ajpcell.00301.2013."
+      }
+    ],
+    "page_footers": [
+      {
+        "id": 11,
+        "bbox": {
+          "xmin": 0.06663284717818643,
+          "ymin": 0.9555,
+          "xmax": 0.9258500951173113,
+          "ymax": 0.9938
+        },
+        "text": "C396 Licensed under Creative Commons Attribution CC-BY 3.0: the American Physiological Society. ISSN 0363-6143. http://www.ajpcell.org"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 10,
+        "bbox": {
+          "xmin": 0.0675733671528218,
+          "ymin": 0.8828,
+          "xmax": 0.4941514267596702,
+          "ymax": 0.9445
+        },
+        "text": "\\* F. J. Urbano and N. G. Lino contributed equally to this study. Address for reprint requests and other correspondence: F. J. Urbano, Laboratorio de Fisiolog\u00eda y Biolog\u00eda Molecular (LFBM), Instituto de Fisiolog\u00eda, Biolog\u00eda Molecular y Neurociencias (IFIBYNE, UBA-CONICET); Intendente G\u00fciraldes 2160, Pabell\u00f3n 2, Piso 2, Ciudad Universitaria, C1428EHA-Buenos Aires, Argentina (e-mail: fjurbano@fbmc.fccen.uba.ar)."
+      }
+    ],
+    "other": []
+  },
+  "raw_parse_result": {
+    "id": "chatcmpl-b8d9eea5418d45c0a141f9080a75a363",
+    "object": "chat.completion",
+    "created": 1764782669,
+    "model": "nvidia/nemotron-parse",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-245642e4672b4aec9cde2bcfa6736592",
+              "type": "function",
+              "function": {
+                "name": "markdown_bbox",
+                "arguments": "[[{\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.0289, \"xmax\": 0.4493199746353836, \"ymax\": 0.0563}, \"text\": \"_Am J Physiol Cell Physiol_ 306: C396--C406, 2014. First published December 11, 2013; doi:10.1152/ajpcell.00301.2013.\", \"type\": \"Page-header\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.082, \"xmax\": 0.8952309448319594, \"ymax\": 0.1297}, \"text\": \"Acid-sensing ion channels 1a (ASIC1a) inhibit neuromuscular transmission in female mice\", \"type\": \"Title\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.2852, \"xmax\": 0.4941514267596702, \"ymax\": 0.6297}, \"text\": \"**Urbano FJ, Lino NG, Gonz\\u00e1lez-Inchauspe CM, Gonz\\u00e1lez LE, Collettis N, Vattino LG, Wunsch AM, Wmmie JA, Uchitel OD.** Add- sensing ion channels 1a (ASIC1a) inhibit neuromuscular transmission in female mice. _Am J Physiol Cell Physiol_ 306: C396-C406, 2014. First published December 11, 2013; doi:10.1152/ajpcell.00301.2013.-Acid- sensing ion channels (ASIC) open in response to extracellular acidosis. ASIC1a, a particular subtype of these channels, has been described to have a postsynaptic distribution in the brain, being involved not only in ischemia and epilepsy, but also in fear and psychiatric pathologies. High-frequency stimulation of skeletal motor nerve terminals (MNTs) can induce presynaptic pH changes in combination with an acidification of the synaptic cleft, known to contribute to muscle fatigue. Here, we studied the role of ASIC1a channels on neuromuscular transmission. We combined a behavioral wire hanging test with electrobiology, pharmacological, and immunofluorescence techniques to compare wild-type and ASIC1a lacking mice (ASIC1a <sup>-/-</sup> knockout). Our results showed that _1_) ASIC1a<sup>-/-</sup> female mice were weaker than wild type, presenting shorter times during the wire hanging test; _2_) spontaneous neurotransmitter release was reduced by ASIC1a activation, suggesting a presynaptic location of these channels at individual MNTs; _3_) ASIC1a-mediated effects were emulated by extracellular local application of acid saline solutions (pH = 6.0; HEPES/MES-based solution); and _4_) immunofluorescence techniques revealed the presence of ASIC1a antigens on MNTs. These results suggest that ASIC1a channels might be involved in controlling neuromuscular transmission, muscle contraction and fatigue in female mice.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.6414, \"xmax\": 0.4941514267596702, \"ymax\": 0.668}, \"text\": \"wire hanging; acid-sensing ion channels; motor nerve transmission; presynaptic modulation; extracellular acidosis\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.6852, \"xmax\": 0.49321090678503493, \"ymax\": 0.8562}, \"text\": \"ACID-SENSING ION CHANNELS (ASIC) open in response to extracellular acidosis (47). ASIC are members of the degenerin/ epithelial Na<sup>+</sup> channel protein family, initially described to be blocked by amiloride (29). Four genes generate at least six different subunits after alternative splicing: ASIC1a, -1b, -2a, -2b, -3, and -4. Homomeric or heteromeric tetramers can form functional channels. ASIC pH sensitivity and Ca<sup>2+</sup> permeability depend on their subunit stoichiometry (5, 7, 8, 12, 21, 52). Specific pharmacological tools are available to block ASIC channels (18, 19), some of which have been tested as analgesics (47, 51). Psalmotoxin-1 is widely used to determine the physiological role of homomeric ASIC1a channels (19).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5043926442612555, \"ymin\": 0.2828, \"xmax\": 0.92794013950539, \"ymax\": 0.3227}, \"text\": \"ASIC1a channels have been involved in ischemia and epilepsy (22, 50, 52, 56). In addition, they play a role in fear circuitry and other psychiatric pathologies (13, 47).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5043926442612555, \"ymin\": 0.325, \"xmax\": 0.92794013950539, \"ymax\": 0.4234}, \"text\": \"Using in situ hybridization and immune chemistry techniques, ASIC1a, ASIC-2a, and ASIC-2b subunits have been found in brain tissue, mainly located at postsynaptic terminals (3, 11, 19, 35, 45, 46). ASIC have been suggested to be located on presynaptic terminals because of their ability to inhibit K<sup>+</sup>-Ca<sup>2+</sup>-dependent channels (41) and their effects on frequency of excitatory minis (12).\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5043926442612555, \"ymin\": 0.4242, \"xmax\": 0.92794013950539, \"ymax\": 0.5219}, \"text\": \"Transient acidification of the synaptic cleft takes place by the corelease of H<sup>+</sup> and neurotransmitter after fusion of synaptic vesicles with the presynaptic membrane (47). Accordingly, the presence of presynaptic ASIC has been suggested to be a physiological \\\"break\\\" of neurotransmitter release-mediated acidification-basification loops (47). However, direct evidence of presynaptic ASIC is lacking.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.5234, \"xmax\": 0.9268951173113507, \"ymax\": 0.8602}, \"text\": \"In MNTs from skeletal muscles, a high vesicular proton concentration has been associated with the transient acidification of the synaptic cleft that would take place during ACh (acetylcholine) release (pH \\u0004 5.5; 4, 39). Protons have been described to interact with multiple extracellular sites of nicotinic ACh receptors, decreasing the effective EC<sub>50</sub> of the agonist and accelerating gating kinetics (1). Transgenically expressed pH-sensitive, yellow fluorescent protein in MNT from mouse skeletal muscle levator auris longus allowed Zhang et al. (55) to demonstrate that intracellular acidification (pH range 6.7-6.9, for \\u223c10 s) occurs during the initial phase of high-frequency stimulation (55). Afterward, a long-lasting intracellular alkalization was observed in presynaptic MNTs, mediated by the massive incorporation of vesicular H<sup>+</sup>-ATPase into plasma membrane (55). Such alternation in intracellular pH levels has been associated with a massive extrusion of H<sup>+</sup> to the synaptic cleft that can last for a few seconds. In addition, during less physiological (2), too intense activity at high frequency, MNTs activity can induce a pH drop in skeletal muscle environment to values as low as 6.5 (27), contributing to muscle fatigue (20). Although such decrease in pH might activate ASIC (46, 47), little is known about the presynaptic role of ASIC1a during skeletal muscle contraction and fatigue.\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.5033476220672163, \"ymin\": 0.8609, \"xmax\": 0.9268951173113507, \"ymax\": 0.9477}, \"text\": \"Here we tested the role of ASIC1a channels on skeletal motor nerve function and synaptic transmission. We conducted behavioral wire-hanging experiments, comparing wild-type and ASIC1a-lacking mice (ASIC1a <sup>-/-</sup> knockout). We then combined electrosprayology and pharmacological tools to study skeletal motor nerve transmission. Finally, immuno-\", \"type\": \"Text\"}, {\"bbox\": {\"xmin\": 0.0675733671528218, \"ymin\": 0.8828, \"xmax\": 0.4941514267596702, \"ymax\": 0.9445}, \"text\": \"\\\\* F. J. Urbano and N. G. Lino contributed equally to this study. Address for reprint requests and other correspondence: F. J. Urbano, Laboratorio de Fisiolog\\u00eda y Biolog\\u00eda Molecular (LFBM), Instituto de Fisiolog\\u00eda, Biolog\\u00eda Molecular y Neurociencias (IFIBYNE, UBA-CONICET); Intendente G\\u00fciraldes 2160, Pabell\\u00f3n 2, Piso 2, Ciudad Universitaria, C1428EHA-Buenos Aires, Argentina (e-mail: fjurbano@fbmc.fccen.uba.ar).\", \"type\": \"Footnote\"}, {\"bbox\": {\"xmin\": 0.06663284717818643, \"ymin\": 0.9555, \"xmax\": 0.9258500951173113, \"ymax\": 0.9938}, \"text\": \"C396 Licensed under Creative Commons Attribution CC-BY 3.0: the American Physiological Society. ISSN 0363-6143. http://www.ajpcell.org\", \"type\": \"Page-footer\"}, {\"bbox\": {\"xmin\": 0.1461590361445783, \"ymin\": 0.1484, \"xmax\": 0.9044271401395054, \"ymax\": 0.1828}, \"text\": \"**Francisco J. Urbano,**<sup>**1\\\\***</sup>**Noelia G. Lino, L<sup>1**\\\\***</sup>** Carlota M. F. Gonz\\u00e1lez-Inchauspe,**<sup>**1**</sup> **Laura E. Gonz\\u00e1lez,**<sup>**1**</sup> **Natalia Collettis,<sup>**1**</sup> **Lucas G. Vattino,**<sup>**1**</sup> **Amanda M. Wunsch,**<sup>**2**</sup> **John A. Wemmie,2** and **Osvaldo D. Uchitel**<sup>**1**</sup>\", \"type\": \"Caption\"}, {\"bbox\": {\"xmin\": 0.14929410272669627, \"ymin\": 0.1891, \"xmax\": 0.9238645529486367, \"ymax\": 0.2437}, \"text\": \"<sup>1</sup>_Laboratorio de Fisiolog\\u00eda y Biolog\\u00eda Molecular (LFBM), Instituto de Fisiolog\\u00eda, Biolog\\u00eda Molecular y Neurociencias (IFIBYNE, UBA-CONICET), Intendente G\\u00fciraldes 2160, Ciudad Universitaria, Buenos Aires, Argentina; and_ <sup>2</sup>_Department of Psychiatry, Roy J. and Lucille A. Carver College of Medicine, The University of Iowa and Department of Veterans Affairs Medical Center, Iowa City, Iowa_\", \"type\": \"Caption\"}, {\"bbox\": {\"xmin\": 0.14720405833861763, \"ymin\": 0.2562, \"xmax\": 0.5472385542168675, \"ymax\": 0.2672}, \"text\": \"Submitted 24 September 2013; accepted in final form 6 December 2013\", \"type\": \"Caption\"}]]"
+              }
+            }
+          ],
+          "reasoning_content": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "prompt_tokens": 5,
+      "total_tokens": 2125,
+      "completion_tokens": 2120,
+      "prompt_tokens_details": null
+    },
+    "prompt_logprobs": null,
+    "kv_transfer_params": null
+  }
+}
